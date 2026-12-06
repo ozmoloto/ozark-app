@@ -15,10 +15,17 @@ export interface TripPlan {
   month: number | null;
   year: number | null;
   monthAssumed: boolean;
+  weekendRate: boolean;
   budgetCents: number | null;
   dayPlans: PlanDay[];
   lines: CartLine[];
   knownCents: number;
+  knownMaxCents: number;
+  adults: number | null;
+  kids: number | null;
+  ageMin: number | null;
+  ageMax: number | null;
+  agePrompt: string | null;
   quoteCount: number;
   startingCount: number;
   offSeasonCount: number;
@@ -75,15 +82,22 @@ export function planTrip(query: string, catalog: readonly Offering[]): TripPlan 
   }
   return {
     partySize: signals.partySize,
+    adults: signals.adults,
+    kids: signals.kids,
+    ageMin: signals.ageMin,
+    ageMax: signals.ageMax,
+    agePrompt: lines.find((line) => line.agePrompt)?.agePrompt ?? null,
     nights: signals.nights,
     tripDays: signals.tripDays,
     month: signals.month,
     year: signals.year,
     monthAssumed: signals.monthAssumed,
+    weekendRate: signals.weekendRate,
     budgetCents: signals.budgetCents,
     dayPlans: groupItinerary(query, lines, signals),
     lines,
     knownCents: totals.knownCents,
+    knownMaxCents: totals.knownMaxCents,
     quoteCount: totals.quoteCount,
     startingCount: totals.startingCount,
     offSeasonCount,

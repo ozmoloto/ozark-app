@@ -233,8 +233,15 @@ export function parseParty(query: string): PartyCounts {
   const ageMatch =
     query.match(/\b(?:ages?|aged)\s+(\d{1,2})\s+to\s+(\d{1,2})\b/) ??
     query.match(/\b(?:kids?|children|child)\s+(\d{1,2})\s+to\s+(\d{1,2})\b/);
-  const ageMin = ageMatch?.[1] ? countInRange(Number(ageMatch[1])) : null;
-  const ageMax = ageMatch?.[2] ? countInRange(Number(ageMatch[2])) : null;
+  let ageMin = ageMatch?.[1] ? countInRange(Number(ageMatch[1])) : null;
+  let ageMax = ageMatch?.[2] ? countInRange(Number(ageMatch[2])) : null;
+  if (ageMin === null || ageMax === null) {
+    const singleAge = countInRange(Number(query.match(/\bage\s+(\d{1,2})\b/)?.[1]));
+    if (singleAge !== null) {
+      ageMin = singleAge;
+      ageMax = singleAge;
+    }
+  }
   let partySize: number | null = null;
   if (adults !== null && kids !== null) partySize = Math.min(99, adults + kids);
   else if (adults !== null) partySize = adults;

@@ -88,6 +88,8 @@ The text box submits a plain sentence. The app calls `createPlanner()` in `src/p
 
 A party written as “2 adults and 3 kids” is five people. Ages such as “7 to 15” are read too. A stay with no published sleep count says “Confirm it sleeps 5.” A stay whose published capacity is smaller than the party is left out.
 
+When a listing publishes age prices, each person is priced in that band. A range that crosses bands, such as kids 7 to 15 at Bridal Cave, stays a range until each child’s age is entered. The plan asks for those ages and then recomputes. A band is stored only when the source page printed it.
+
 `src/match.ts` still exposes the older matcher seam:
 
 ```ts

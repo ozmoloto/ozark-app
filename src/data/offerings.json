@@ -1331,6 +1331,26 @@
         "cave",
         "cavern",
         "bridal"
+      ],
+      "ageTiers": [
+        {
+          "name": "adult",
+          "label": "adult, ages 13 and up",
+          "minAge": 13,
+          "maxAge": null,
+          "priceCents": 3000,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        },
+        {
+          "name": "child",
+          "label": "child, ages 5–12",
+          "minAge": 5,
+          "maxAge": 12,
+          "priceCents": 1600,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        }
       ]
     },
     {
@@ -1359,6 +1379,35 @@
         "cave",
         "cavern",
         "jacob"
+      ],
+      "ageTiers": [
+        {
+          "name": "adult",
+          "label": "adult",
+          "minAge": null,
+          "maxAge": null,
+          "priceCents": 2600,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        },
+        {
+          "name": "child",
+          "label": "child, ages 5–12",
+          "minAge": 5,
+          "maxAge": 12,
+          "priceCents": 1600,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        },
+        {
+          "name": "child",
+          "label": "child, ages 4 and under",
+          "minAge": null,
+          "maxAge": 4,
+          "priceCents": 0,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        }
       ]
     },
     {
@@ -1381,12 +1430,50 @@
       "name": "Ozark Caverns",
       "category": "activity",
       "area": "Brumley",
-      "description": "One-hour guided tour at Ozark Caverns in Lake of the Ozarks State Park. Teen and child rates are lower on the same fee table.",
+      "description": "One-hour guided tour at Ozark Caverns in Lake of the Ozarks State Park. Regular admission is $13 for adults, $10 for teenagers 13–17, $8 for children 6–12, and free under age 6.",
       "sourceUrl": "https://mostateparks.com/park/lake-ozarks/cave-tours",
       "keywords": [
         "cave",
         "cavern",
         "ozark caverns"
+      ],
+      "ageTiers": [
+        {
+          "name": "adult",
+          "label": "adult",
+          "minAge": null,
+          "maxAge": null,
+          "priceCents": 1300,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        },
+        {
+          "name": "youth",
+          "label": "teenager, ages 13–17",
+          "minAge": 13,
+          "maxAge": 17,
+          "priceCents": 1000,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        },
+        {
+          "name": "child",
+          "label": "child, ages 6–12",
+          "minAge": 6,
+          "maxAge": 12,
+          "priceCents": 800,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        },
+        {
+          "name": "child",
+          "label": "child, under age 6",
+          "minAge": null,
+          "maxAge": 5,
+          "priceCents": 0,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        }
       ]
     },
     {
@@ -1481,6 +1568,35 @@
         "miniature golf",
         "putt putt",
         "minigolf"
+      ],
+      "ageTiers": [
+        {
+          "name": "adult",
+          "label": "adult, ages 10 and up",
+          "minAge": 10,
+          "maxAge": null,
+          "priceCents": 1400,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        },
+        {
+          "name": "child",
+          "label": "child, ages 9 and under",
+          "minAge": null,
+          "maxAge": 9,
+          "priceCents": 1300,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        },
+        {
+          "name": "child",
+          "label": "child, ages 5 and under",
+          "minAge": null,
+          "maxAge": 5,
+          "priceCents": 700,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        }
       ]
     },
     {
@@ -1587,10 +1703,30 @@
       "name": "Old Kinderhook",
       "category": "activity",
       "area": "Camdenton",
-      "description": "Public 18-hole course in Camdenton, par 71, open year-round. The 2026 public rates include green fee, cart, and range. Junior fees are half, with a $45 minimum.",
+      "description": "Public 18-hole course in Camdenton, par 71, open year-round. The 2026 public rates include green fee, cart, and range. Junior green fees for ages 17 and under are half of that rate, with a $45 minimum.",
       "sourceUrl": "https://oldkinderhook.com/golf/",
       "keywords": [
         "golf"
+      ],
+      "ageTiers": [
+        {
+          "name": "adult",
+          "label": "public rate",
+          "minAge": null,
+          "maxAge": null,
+          "priceCents": null,
+          "fractionOfAdult": null,
+          "minimumCents": null
+        },
+        {
+          "name": "junior",
+          "label": "junior, ages 17 and under",
+          "minAge": null,
+          "maxAge": 17,
+          "priceCents": null,
+          "fractionOfAdult": 0.5,
+          "minimumCents": 4500
+        }
       ]
     },
     {

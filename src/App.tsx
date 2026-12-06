@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
+
 import { offerings, catalogNotice } from "./catalog";
-import { cartTotalCents, removeLine, setLineQuantity } from "./cart";
+import { cartTotalCents, lineCharge, removeLine, repriceChildAges, setLineQuantity } from "./cart";
 import { createCheckoutProvider, type CheckoutResult } from "./checkout";
 import { EXAMPLES } from "./examples";
 import { createPlanner, type TripPlan } from "./planner/keywordPlanner";
@@ -39,6 +40,7 @@ export function App() {
   const [receipt, setReceipt] = useState<CheckoutResult | null>(null);
   const [buyerName, setBuyerName] = useState("");
   const [updateReady, setUpdateReady] = useState(false);
+  const [childAges, setChildAges] = useState<(number | null)[]>([]);
 
   useEffect(() => {
     const onUpdate = () => setUpdateReady(true);
@@ -60,6 +62,7 @@ export function App() {
     try {
       const next = await planner.plan(trimmed, offerings);
       setPlan(next);
+      setChildAges(Array.from({ length: next.kids ?? 0 }, () => null));
       setLines(next.lines);
       setSearched(true);
       requestAnimationFrame(() => {
@@ -87,7 +90,21 @@ export function App() {
     setPayError(null);
     setPlanError(null);
     setBuyerName("");
+    setChildAges([]);
   }
+
+  function updateChildAge(index: number, age: number | null) {
+    setChildAges((current) => {
+      const next = current.slice();
+      next[index] = age;
+      return next;
+    });
+  }
+
+  useEffect(() => {
+    if (!plan) return;
+    setLines((current) => repriceChildAges(current.length > 0 ? current : plan.lines, offerings, plan, childAges));
+  }, [childAges, plan]);
 
   return (
     <>
@@ -129,7 +146,13 @@ export function App() {
                 {planError}
               </p>
             ) : null}
-            <ItineraryView plan={plan} searched={searched} lineIds={new Set(lines.map((line) => line.offeringId))} />
+            <ItineraryView
+              plan={plan}
+              searched={searched}
+              lineIds={new Set(lines.map((line) => line.offeringId))}
+              childAges={childAges}
+              onChildAge={updateChildAge}
+            />
           </div>
           <div className="column">
             <CartView
@@ -162,12 +185,16 @@ export function App() {
                   setPayError(null);
                   void checkout
                     .start({
-                      lines: lines.map((line) => ({
-                        offeringId: line.offeringId,
-                        name: line.name,
-                        quantity: line.quantity,
-                        unitPriceCents: line.unitPriceCents,
-                      })),
+                      lines: lines.map((line) => {
+                        const charge = lineCharge(line);
+                        const exact = charge != null && charge.min === charge.max;
+                        return {
+                          offeringId: line.offeringId,
+                          name: line.name,
+                          quantity: exact && line.tierSlices ? 1 : line.quantity,
+                          unitPriceCents: exact ? charge.min : line.unitPriceCents,
+                        };
+                      }),
                       totalCents: cartTotalCents(lines),
                       contact,
                     })

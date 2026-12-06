@@ -5,14 +5,45 @@ interface ItineraryViewProps {
   plan: TripPlan | null;
   searched: boolean;
   lineIds: ReadonlySet<string>;
+  childAges: readonly (number | null)[];
+  onChildAge: (index: number, age: number | null) => void;
 }
 
-export function ItineraryView({ plan, searched, lineIds }: ItineraryViewProps) {
+export function ItineraryView({ plan, searched, lineIds, childAges, onChildAge }: ItineraryViewProps) {
   if (!searched || !plan || plan.lines.length === 0) return null;
   return (
     <section className="itinerary" id="itinerary" data-plan-ready="true" aria-label="Day by day plan">
       <h2>Your plan</h2>
       <p className="plan-meta">{plan.summary}</p>
+      {plan.agePrompt ? (
+        <div className="age-prompt">
+          <p>{plan.agePrompt}</p>
+          <div className="age-fields">
+            {childAges.map((age, index) => (
+              <label key={index}>
+                Child {index + 1}
+                <input
+                  type="number"
+                  inputMode="numeric"
+                  min={0}
+                  max={120}
+                  value={age ?? ""}
+                  aria-label={`Age of child ${index + 1}`}
+                  onChange={(event) => {
+                    const raw = event.target.value;
+                    if (raw.trim() === "") {
+                      onChildAge(index, null);
+                      return;
+                    }
+                    const value = Number(raw);
+                    onChildAge(index, Number.isInteger(value) && value >= 0 && value <= 120 ? value : null);
+                  }}
+                />
+              </label>
+            ))}
+          </div>
+        </div>
+      ) : null}
       {plan.budgetNote ? <p className="season-note">{plan.budgetNote}</p> : null}
       {plan.offSeasonCount > 0 ? (
         <p className="season-note">

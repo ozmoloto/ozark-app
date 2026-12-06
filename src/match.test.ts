@@ -3,6 +3,7 @@ import { offerings } from "./catalog";
 import { cartTotalCents } from "./cart";
 import { EXAMPLE_BACHELORETTE, EXAMPLE_FAMILY, EXAMPLE_FISHING, EXAMPLE_PONTOON } from "./examples";
 import { createMatcher, keywordTripMatcher, matchKeyword, parseParty, parseRequest } from "./match";
+import { repriceChildAges } from "./cart";
 import { planTrip } from "./planner/keywordPlanner";
 import type { Offering } from "./types";
 import { liveAiPlanner } from "./planner/liveAiPlanner";
@@ -165,6 +166,7 @@ function stay(partial: Partial<Offering> & Pick<Offering, "id">): Offering {
     winterCaution: false,
     limited: false,
     keywords: ["stay", "cabin"],
+    ageTiers: null,
     ...partial,
   };
 }
@@ -213,14 +215,32 @@ describe("family plans", () => {
       quantity: 5,
       unitPriceCents: 3000,
       offSeason: false,
+      chargeMinCents: 10800,
+      chargeMaxCents: 15000,
+      tierNote: "$16–$30 per child depending on age, total $108–$150",
+      agePrompt: "Enter each child's age for an exact total.",
     });
     expect(plan.lines.find((item) => item.offeringId === "ha-ha-tonka")).toMatchObject({
       quantity: 1,
       unitPriceCents: null,
       offSeason: false,
     });
-    expect(plan.knownCents).toBe(15000);
+    expect(plan.knownCents).toBe(10800);
+    expect(plan.knownMaxCents).toBe(15000);
+    expect(plan.agePrompt).toBe("Enter each child's age for an exact total.");
     expect(plan.quoteCount).toBe(2);
+    const priced = repriceChildAges(plan.lines, offerings, plan, [7, 11, 15]);
+    const cave = priced.find((item) => item.offeringId === "bridal-cave");
+    expect(cave).toMatchObject({
+      chargeMinCents: 12200,
+      chargeMaxCents: 12200,
+      tierNote: null,
+      agePrompt: null,
+    });
+    expect(cave?.tierSlices).toEqual([
+      { label: "adult, ages 13 and up", quantity: 3, unitPriceCents: 3000 },
+      { label: "child, ages 5–12", quantity: 2, unitPriceCents: 1600 },
+    ]);
     expect(plan.summary).toContain("2 adults and 3 kids");
     expect(plan.summary).toContain("ages 7–15");
     expect(plan.summary).toContain("Dates not named, so this plan uses December 2026");

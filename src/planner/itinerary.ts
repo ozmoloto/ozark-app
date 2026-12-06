@@ -65,6 +65,7 @@ function stopFrom(line: CartLine, part: DayPartName, continuation: boolean): Pla
   const notes = [
     continuation ? "Stay continues" : null,
     continuation ? null : line.fitNote,
+    continuation ? null : line.tierNote,
     continuation ? null : line.offSeasonReason,
     line.limited ? line.seasonalNote : null,
   ];

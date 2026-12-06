@@ -1,5 +1,5 @@
-import { cartSummary, lineSubtotalCents } from "../cart";
-import { capacityLabel, CATEGORY_LABEL, formatUsd, mileLabel } from "../format";
+import { cartSummary, lineCharge } from "../cart";
+import { capacityLabel, CATEGORY_LABEL, formatUsd, formatUsdSpan, mileLabel } from "../format";
 import type { CartLine } from "../types";
 
 interface CartViewProps {
@@ -35,7 +35,7 @@ export function CartView({
       ) : (
         <ul className="lines">
           {lines.map((line) => {
-            const subtotal = lineSubtotalCents(line.unitPriceCents, line.quantity);
+            const charge = lineCharge(line);
             const place = [line.area, mileLabel(line.mileMarker)].filter(Boolean).join(" · ");
             return (
               <li key={line.offeringId} className="line">
@@ -57,6 +57,7 @@ export function CartView({
                   {line.capacity ? ` ${capacityLabel(line.category, line.capacity)}.` : ""}
                 </p>
                 {line.fitNote ? <p className="season-note">{line.fitNote}</p> : null}
+                {line.tierNote ? <p className="season-note">{line.tierNote}</p> : null}
                 {line.seasonalNote ? <p className="season-note">{line.seasonalNote}</p> : null}
                 {line.offSeason ? <p className="season-note">Off-season for the dates in this request.</p> : null}
                 <div className="line-bottom">
@@ -95,7 +96,7 @@ export function CartView({
                     </button>
                   </div>
                   <div className="money">
-                    {subtotal === null ? (
+                    {charge === null ? (
                       <>
                         <p className="subtotal">Quote needed</p>
                         <p className="unit">
@@ -107,23 +108,34 @@ export function CartView({
                       </>
                     ) : (
                       <>
+                        {line.tierSlices && line.tierSlices.length > 0 ? (
+                          <ul className="tier-slices">
+                            {line.tierSlices.map((slice) => (
+                              <li key={slice.label}>
+                                {slice.quantity} × {formatUsd(slice.unitPriceCents)} {slice.label}
+                              </li>
+                            ))}
+                          </ul>
+                        ) : null}
                         <p className="subtotal">
-                          {line.priceKind === "starting" ? "From " : ""}
-                          {formatUsd(subtotal)}
+                          {line.priceKind === "starting" && charge.min === charge.max ? "From " : ""}
+                          {formatUsdSpan(charge.min, charge.max)}
                         </p>
-                        <p className="unit">
-                          {line.priceKind === "starting" ? "From " : ""}
-                          {formatUsd(line.unitPriceCents ?? 0)} {line.priceLabel ?? "published price"}
-                          {line.priceSource ? (
-                            <>
-                              {" "}
-                              ·{" "}
-                              <a href={line.priceSource} rel="noreferrer">
-                                Price source
-                              </a>
-                            </>
-                          ) : null}
-                        </p>
+                        {line.tierSlices && line.tierSlices.length > 0 ? null : (
+                          <p className="unit">
+                            {line.priceKind === "starting" ? "From " : ""}
+                            {formatUsd(line.unitPriceCents ?? 0)} {line.priceLabel ?? "published price"}
+                            {line.priceSource ? (
+                              <>
+                                {" "}
+                                ·{" "}
+                                <a href={line.priceSource} rel="noreferrer">
+                                  Price source
+                                </a>
+                              </>
+                            ) : null}
+                          </p>
+                        )}
                       </>
                     )}
                   </div>
@@ -138,7 +150,7 @@ export function CartView({
         <div className="total-bar">
           <div className="total-row">
             <span>Total of known prices</span>
-            <strong>{formatUsd(summary.knownCents)}</strong>
+            <strong>{formatUsdSpan(summary.knownCents, summary.knownMaxCents)}</strong>
           </div>
           {summary.quoteCount > 0 ? (
             <p className="unit">

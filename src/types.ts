@@ -25,6 +25,30 @@ export interface RateBand {
   label: string;
 }
 
+export const AGE_TIER_NAMES = ["adult", "child", "youth", "senior", "junior"] as const;
+
+export type AgeTierName = (typeof AGE_TIER_NAMES)[number];
+
+/** A price the source published for an age band. Bounds are inclusive. */
+export interface AgeTier {
+  name: AgeTierName;
+  /** Words from the source, such as "child, ages 5–12". */
+  label: string;
+  minAge: number | null;
+  maxAge: number | null;
+  /** Fixed published price. Null when this tier uses the resolved adult rate. */
+  priceCents: number | null;
+  /** When set, the price is this fraction of the adult rate, then at least minimumCents. */
+  fractionOfAdult: number | null;
+  minimumCents: number | null;
+}
+
+export interface TierSlice {
+  label: string;
+  quantity: number;
+  unitPriceCents: number;
+}
+
 export interface Offering {
   id: string;
   name: string;
@@ -61,6 +85,8 @@ export interface Offering {
   /** Closed for renovation or only private access, separate from the calendar season. */
   limited: boolean;
   keywords: string[];
+  /** Published age prices. Null when the source did not list any. */
+  ageTiers: AgeTier[] | null;
   capacity?: number;
   featured?: boolean;
 }
@@ -99,4 +125,13 @@ export interface CartLine {
   limited: boolean;
   /** Shown when a stay has no published sleep count for this party. */
   fitNote: string | null;
+  /** Per-tier counts when ages resolve to published prices. */
+  tierSlices: TierSlice[] | null;
+  /** Line total when age tiers apply. A range when a child's age span crosses tiers. */
+  chargeMinCents: number | null;
+  chargeMaxCents: number | null;
+  /** Explains a per-child range, including the line total. */
+  tierNote: string | null;
+  /** Set when the plan needs each child's age before the total can be exact. */
+  agePrompt: string | null;
 }
