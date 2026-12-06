@@ -1,4 +1,5 @@
-import type { CartLine, MatchLine, Offering } from "./types";
+import type { CartLine, MatchLine, Offering, PriceContext, PriceKind } from "./types";
+import { isOffSeason } from "./planner/season";
 
 function assertCents(unitPriceCents: number): void {
   if (!Number.isInteger(unitPriceCents) || unitPriceCents < 0) {
@@ -12,16 +13,35 @@ function assertQuantity(quantity: number): void {
   }
 }
 
-export function lineSubtotalCents(unitPriceCents: number, quantity: number): number {
+export function lineSubtotalCents(unitPriceCents: number | null, quantity: number): number | null {
+  if (unitPriceCents === null) return null;
   assertCents(unitPriceCents);
   assertQuantity(quantity);
   return unitPriceCents * quantity;
 }
 
 export function cartTotalCents(
-  lines: readonly { unitPriceCents: number; quantity: number }[],
+  lines: readonly { unitPriceCents: number | null; quantity: number }[],
 ): number {
-  return lines.reduce((sum, line) => sum + lineSubtotalCents(line.unitPriceCents, line.quantity), 0);
+  return lines.reduce((sum, line) => sum + (lineSubtotalCents(line.unitPriceCents, line.quantity) ?? 0), 0);
+}
+
+export interface CartSummary {
+  knownCents: number;
+  quoteCount: number;
+  startingCount: number;
+}
+
+export function cartSummary(
+  lines: readonly { unitPriceCents: number | null; quantity: number; priceKind?: PriceKind | null }[],
+): CartSummary {
+  let quoteCount = 0;
+  let startingCount = 0;
+  for (const line of lines) {
+    if (line.unitPriceCents === null) quoteCount += 1;
+    else if (line.priceKind === "starting") startingCount += 1;
+  }
+  return { knownCents: cartTotalCents(lines), quoteCount, startingCount };
 }
 
 export function setLineQuantity<T extends { offeringId: string; quantity: number }>(
@@ -44,23 +64,67 @@ export function removeLine<T extends { offeringId: string }>(
   return lines.filter((line) => line.offeringId !== offeringId);
 }
 
-export function toCartLines(matches: readonly MatchLine[], catalog: readonly Offering[]): CartLine[] {
+export interface ResolvedPrice {
+  cents: number | null;
+  label: string | null;
+  kind: PriceKind | null;
+}
+
+export function resolvePrice(offering: Offering, signals: PriceContext): ResolvedPrice {
+  if (offering.rates && offering.rates.length > 0 && signals.month) {
+    const band = offering.rates.find((item) => item.months.includes(signals.month as number));
+    if (band) {
+      return {
+        cents: signals.weekendRate ? band.weekendCents : band.weekdayCents,
+        label: band.label,
+        kind: "exact",
+      };
+    }
+  }
+  return { cents: offering.unitPriceCents, label: offering.priceLabel, kind: offering.priceKind };
+}
+
+const EMPTY_SIGNALS: PriceContext = {
+  month: null,
+  year: null,
+  weekendRate: false,
+};
+
+export function toCartLines(
+  matches: readonly MatchLine[],
+  catalog: readonly Offering[],
+  signals: PriceContext = EMPTY_SIGNALS,
+): CartLine[] {
   const byId = new Map(catalog.map((offering) => [offering.id, offering]));
   const lines: CartLine[] = [];
   for (const match of matches) {
     const offering = byId.get(match.offeringId);
     if (!offering) continue;
     if (!Number.isInteger(match.quantity) || match.quantity < 1) continue;
-    lines.push({
+    const price = resolvePrice(offering, signals);
+    const season = isOffSeason(offering, signals.month, signals.year);
+    const line: CartLine = {
       offeringId: offering.id,
       name: offering.name,
       description: offering.description,
       category: offering.category,
-      unitPriceCents: offering.unitPriceCents,
+      area: offering.area,
+      mileMarker: offering.mileMarker,
+      sourceUrl: offering.sourceUrl,
+      unitPriceCents: price.cents,
+      priceLabel: price.label,
+      priceSource: price.cents === null ? null : offering.priceSource,
+      priceKind: price.cents === null ? null : price.kind,
+      priceNote: offering.priceNote,
+      seasonalNote: offering.seasonalNote,
       unit: offering.unit,
       quantity: match.quantity,
-      capacity: offering.capacity,
-    });
+      offSeason: season.off,
+      offSeasonReason: season.reason,
+      limited: offering.limited,
+    };
+    if (offering.capacity !== undefined) line.capacity = offering.capacity;
+    lines.push(line);
   }
   return lines;
 }

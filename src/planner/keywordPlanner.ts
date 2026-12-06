@@ -1,0 +1,94 @@
+import { cartSummary, toCartLines } from "../cart";
+import { formatUsd } from "../format";
+import { matchKeyword, parseRequest, type RequestSignals } from "../match";
+import type { CartLine, Offering } from "../types";
+import { groupItinerary, type PlanDay } from "./itinerary";
+
+/**
+ * Local planner. It reads the checked catalog and does not call a network.
+ * src/planner/liveAiPlanner.ts is the unwired replacement that would call xAI.
+ */
+export interface TripPlan {
+  partySize: number | null;
+  nights: number;
+  tripDays: number;
+  month: number | null;
+  year: number | null;
+  budgetCents: number | null;
+  dayPlans: PlanDay[];
+  lines: CartLine[];
+  knownCents: number;
+  quoteCount: number;
+  startingCount: number;
+  offSeasonCount: number;
+  summary: string;
+  budgetNote: string | null;
+}
+
+export interface TripPlanner {
+  readonly id: "keyword" | "live-ai";
+  plan(query: string, catalog: readonly Offering[]): Promise<TripPlan>;
+}
+
+const MONTH_NAMES = [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+];
+
+function summaryFor(signals: RequestSignals): string {
+  const bits: string[] = [];
+  if (signals.partySize) bits.push(`Party of ${signals.partySize}`);
+  bits.push(signals.nights === 1 ? "1 night" : `${signals.nights} nights`);
+  if (signals.month && signals.year) bits.push(`${MONTH_NAMES[signals.month - 1]} ${signals.year}`);
+  if (signals.dayLabels.length > 0) bits.push(signals.dayLabels.join(" · "));
+  return bits.join(" · ");
+}
+
+export function planTrip(query: string, catalog: readonly Offering[]): TripPlan {
+  const signals = parseRequest(query);
+  const matches = matchKeyword(query, catalog);
+  const lines = toCartLines(matches, catalog, signals);
+  const totals = cartSummary(lines);
+  const offSeasonCount = lines.filter((line) => line.offSeason || line.limited).length;
+  let budgetNote: string | null = null;
+  if (signals.budgetCents !== null && totals.knownCents > signals.budgetCents) {
+    budgetNote = `Known prices (${formatUsd(totals.knownCents)}) are above the ${formatUsd(signals.budgetCents)} budget named in the request.`;
+  }
+  return {
+    partySize: signals.partySize,
+    nights: signals.nights,
+    tripDays: signals.tripDays,
+    month: signals.month,
+    year: signals.year,
+    budgetCents: signals.budgetCents,
+    dayPlans: groupItinerary(query, lines, signals),
+    lines,
+    knownCents: totals.knownCents,
+    quoteCount: totals.quoteCount,
+    startingCount: totals.startingCount,
+    offSeasonCount,
+    summary: summaryFor(signals),
+    budgetNote,
+  };
+}
+
+export const keywordTripPlanner: TripPlanner = {
+  id: "keyword",
+  async plan(query, catalog) {
+    return planTrip(query, catalog);
+  },
+};
+
+export function createPlanner(): TripPlanner {
+  return keywordTripPlanner;
+}

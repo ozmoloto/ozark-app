@@ -1,41 +1,42 @@
-import { cartTotalCents, lineSubtotalCents } from "../cart";
-import { capacityLabel, CATEGORY_LABEL, formatUsd, unitLabel } from "../format";
+import { cartSummary, lineSubtotalCents } from "../cart";
+import { capacityLabel, CATEGORY_LABEL, formatUsd, mileLabel } from "../format";
 import type { CartLine } from "../types";
 
 interface CartViewProps {
   lines: readonly CartLine[];
   searched: boolean;
-  showCheckout: boolean;
+  showRequest: boolean;
   locked: boolean;
   onQuantity: (offeringId: string, quantity: number) => void;
   onRemove: (offeringId: string) => void;
-  onCheckout: () => void;
+  onRequest: () => void;
 }
 
 export function CartView({
   lines,
   searched,
-  showCheckout,
+  showRequest,
   locked,
   onQuantity,
   onRemove,
-  onCheckout,
+  onRequest,
 }: CartViewProps) {
-  const total = cartTotalCents(lines);
+  const summary = cartSummary(lines);
 
   return (
     <section className="cart" id="cart" aria-live="polite">
-      <h2>Sample cart</h2>
+      <h2>Itemized list</h2>
       {lines.length === 0 ? (
         <p className="empty">
           {searched
-            ? "Nothing in the sample catalog matched that. Try boats, a place to stay, dinner, or fishing."
-            : "Your cart is empty. Describe a day at the lake and we will line up a sample plan."}
+            ? "Nothing in the catalog matched that. Try a party barge, a place to stay, dinner, golf, or a cave."
+            : "Your list is empty. Describe a day or weekend at the lake and we will build a plan."}
         </p>
       ) : (
         <ul className="lines">
           {lines.map((line) => {
             const subtotal = lineSubtotalCents(line.unitPriceCents, line.quantity);
+            const place = [line.area, mileLabel(line.mileMarker)].filter(Boolean).join(" · ");
             return (
               <li key={line.offeringId} className="line">
                 <div className="line-top">
@@ -50,10 +51,13 @@ export function CartView({
                   </button>
                 </div>
                 <h3>{line.name}</h3>
+                <p className="place">{place}</p>
                 <p className="desc">
                   {line.description}
                   {line.capacity ? ` ${capacityLabel(line.category, line.capacity)}.` : ""}
                 </p>
+                {line.seasonalNote ? <p className="season-note">{line.seasonalNote}</p> : null}
+                {line.offSeason ? <p className="season-note">Off-season for the dates in this request.</p> : null}
                 <div className="line-bottom">
                   <div className="stepper">
                     <button
@@ -83,19 +87,47 @@ export function CartView({
                     <button
                       type="button"
                       aria-label={`Increase quantity of ${line.name}`}
-                      onClick={() => onQuantity(line.offeringId, line.quantity + 1)}
+                      onClick={() => onQuantity(line.offeringId, Math.min(99, line.quantity + 1))}
                       disabled={locked || line.quantity >= 99}
                     >
                       +
                     </button>
                   </div>
                   <div className="money">
-                    <p className="subtotal">{formatUsd(subtotal)}</p>
-                    <p className="unit">
-                      Placeholder · {formatUsd(line.unitPriceCents)} {unitLabel(line.unit)}
-                    </p>
+                    {subtotal === null ? (
+                      <>
+                        <p className="subtotal">Quote needed</p>
+                        <p className="unit">
+                          Price: check with business.{" "}
+                          <a href={line.sourceUrl} rel="noreferrer">
+                            Listing
+                          </a>
+                        </p>
+                      </>
+                    ) : (
+                      <>
+                        <p className="subtotal">
+                          {line.priceKind === "starting" ? "From " : ""}
+                          {formatUsd(subtotal)}
+                        </p>
+                        <p className="unit">
+                          {line.priceKind === "starting" ? "From " : ""}
+                          {formatUsd(line.unitPriceCents ?? 0)} {line.priceLabel ?? "published price"}
+                          {line.priceSource ? (
+                            <>
+                              {" "}
+                              ·{" "}
+                              <a href={line.priceSource} rel="noreferrer">
+                                Price source
+                              </a>
+                            </>
+                          ) : null}
+                        </p>
+                      </>
+                    )}
                   </div>
                 </div>
+                {line.priceNote ? <p className="season-note">{line.priceNote}</p> : null}
               </li>
             );
           })}
@@ -104,13 +136,23 @@ export function CartView({
       {lines.length > 0 ? (
         <div className="total-bar">
           <div className="total-row">
-            <span>Demo total</span>
-            <strong>{formatUsd(total)}</strong>
+            <span>Total of known prices</span>
+            <strong>{formatUsd(summary.knownCents)}</strong>
           </div>
-          <p className="unit">Placeholder prices. Nothing in this cart is a real charge.</p>
-          {showCheckout ? (
-            <button type="button" className="btn" onClick={onCheckout}>
-              Checkout
+          {summary.quoteCount > 0 ? (
+            <p className="unit">
+              Total of known prices; {summary.quoteCount} {summary.quoteCount === 1 ? "item needs" : "items need"} a
+              quote.
+            </p>
+          ) : (
+            <p className="unit">Every line has a price published on its source page.</p>
+          )}
+          {summary.startingCount > 0 ? (
+            <p className="unit">Some known prices are published starting rates and may be higher.</p>
+          ) : null}
+          {showRequest ? (
+            <button type="button" className="btn" onClick={onRequest}>
+              Request this plan
             </button>
           ) : null}
         </div>
