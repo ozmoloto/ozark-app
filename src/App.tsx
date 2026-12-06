@@ -1,19 +1,20 @@
 import { useMemo, useState } from "react";
 import { offerings, catalogNotice } from "./catalog";
-import { cartTotalCents, removeLine, setLineQuantity, toCartLines } from "./cart";
+import { cartTotalCents, removeLine, setLineQuantity } from "./cart";
 import { createCheckoutProvider, type CheckoutResult } from "./checkout";
 import { EXAMPLES } from "./examples";
-import { createMatcher } from "./match";
+import { createPlanner, type TripPlan } from "./planner/keywordPlanner";
 import type { CartLine } from "./types";
 import { CartView } from "./components/CartView";
 import { CheckoutPanel } from "./components/CheckoutPanel";
 import { InstallNote } from "./components/InstallNote";
+import { ItineraryView } from "./components/ItineraryView";
 import { PromptBox } from "./components/PromptBox";
 
 const INITIAL_QUERY = EXAMPLES[0];
 
 export function App() {
-  const matcher = useMemo(() => createMatcher(import.meta.env), []);
+  const planner = useMemo(() => createPlanner(), []);
   const checkout = useMemo(
     () =>
       createCheckoutProvider({
@@ -25,6 +26,7 @@ export function App() {
   );
 
   const [query, setQuery] = useState<string>(INITIAL_QUERY);
+  const [plan, setPlan] = useState<TripPlan | null>(null);
   const [lines, setLines] = useState<CartLine[]>([]);
   const [searched, setSearched] = useState(false);
   const [planning, setPlanning] = useState(false);
@@ -35,10 +37,10 @@ export function App() {
   const [receipt, setReceipt] = useState<CheckoutResult | null>(null);
   const [buyerName, setBuyerName] = useState("");
 
-  async function plan(nextQuery: string) {
+  async function planTrip(nextQuery: string) {
     const trimmed = nextQuery.trim();
     if (!trimmed) {
-      setPlanError("Type what you want to do, then build the cart.");
+      setPlanError("Type what you want to do, then build the plan.");
       return;
     }
     setPlanning(true);
@@ -47,13 +49,14 @@ export function App() {
     setCheckoutOpen(false);
     setPayError(null);
     try {
-      const matches = await matcher.match(trimmed, offerings);
-      setLines(toCartLines(matches, offerings));
+      const next = await planner.plan(trimmed, offerings);
+      setPlan(next);
+      setLines(next.lines);
       setSearched(true);
       requestAnimationFrame(() => {
         if (window.matchMedia("(min-width: 960px)").matches) return;
         const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        document.getElementById("cart")?.scrollIntoView({
+        document.getElementById("itinerary")?.scrollIntoView({
           behavior: reduce ? "auto" : "smooth",
           block: "start",
         });
@@ -67,6 +70,7 @@ export function App() {
 
   function startOver() {
     setQuery(INITIAL_QUERY);
+    setPlan(null);
     setLines([]);
     setSearched(false);
     setCheckoutOpen(false);
@@ -82,7 +86,8 @@ export function App() {
         Skip to the planner
       </a>
       <div className="demo-banner" role="status">
-        Sample demo. Listings and prices are placeholders. Checkout is test mode and does not charge a card.
+        Real businesses, checked Dec 6, 2026. Prices only when a source page published one. Request this plan is a demo
+        and does not book or charge anything.
       </div>
       <div className="wrap">
         <header className="hero">
@@ -91,16 +96,14 @@ export function App() {
             <p className="eyebrow">Lake of the Ozarks</p>
           </div>
           <h1 id="plan-title">What do you want to do at the lake?</h1>
-          <p className="lede">
-            Say it or type it. This demo matches your words to a sample catalog and builds a cart you can edit.
-          </p>
+          <p className="lede">{catalogNotice}</p>
         </header>
         <div className="layout">
           <div className="column">
             <PromptBox
               value={query}
               onChange={setQuery}
-              onSubmit={() => void plan(query)}
+              onSubmit={() => void planTrip(query)}
               busy={planning}
               examples={EXAMPLES}
             />
@@ -109,12 +112,13 @@ export function App() {
                 {planError}
               </p>
             ) : null}
+            <ItineraryView plan={plan} searched={searched} lineIds={new Set(lines.map((line) => line.offeringId))} />
           </div>
           <div className="column">
             <CartView
               lines={lines}
               searched={searched}
-              showCheckout={!checkoutOpen}
+              showRequest={!checkoutOpen}
               locked={receipt !== null}
               onQuantity={(offeringId, quantity) => {
                 setLines((current) => setLineQuantity(current, offeringId, quantity));
@@ -124,7 +128,7 @@ export function App() {
                 setLines((current) => removeLine(current, offeringId));
                 setReceipt(null);
               }}
-              onCheckout={() => {
+              onRequest={() => {
                 setPayError(null);
                 setCheckoutOpen(true);
               }}
@@ -160,9 +164,7 @@ export function App() {
                     })
                     .catch((error: unknown) => {
                       setPayError(
-                        error instanceof Error
-                          ? error.message
-                          : "Checkout did not finish. No charge was attempted.",
+                        error instanceof Error ? error.message : "The request did not finish. Nothing was sent.",
                       );
                     })
                     .finally(() => setPaying(false));
@@ -173,11 +175,10 @@ export function App() {
           </div>
         </div>
         <footer className="foot">
-          <p>{catalogNotice}</p>
           <p>
-            Matching runs in the browser with the{" "}
-            {matcher.id === "grok" ? "configured Grok matcher" : "built-in keyword matcher"}. This demo
-            ships with no API key.
+            Listings checked {offerings[0]?.verifiedOn ?? "2026-12-06"} against each business source. This site does not
+            take bookings. Plans are built in the browser from the checked catalog. A live AI planner is stubbed in
+            the source and is not connected.
           </p>
           <InstallNote />
         </footer>

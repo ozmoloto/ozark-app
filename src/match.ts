@@ -1,11 +1,16 @@
+import { resolvePrice } from "./cart";
+import { isOffSeason, inferYear } from "./planner/season";
 import { CATEGORIES, type Category, type MatchLine, type Offering } from "./types";
 
 /**
- * TripMatcher is the seam between the text box and the cart.
+ * TripMatcher is the seam between a request and catalog ids.
  * keywordTripMatcher runs locally and needs no API key.
  * Set VITE_MATCHER=grok and VITE_MATCHER_URL to a server you control
  * that calls the xAI API and returns { lines: [{ offeringId, quantity }] }.
  * Keep the API key on that server, not in this app.
+ *
+ * A later live web-search planner is stubbed in src/planner/liveAiPlanner.ts
+ * and is not wired in.
  */
 export interface TripMatcher {
   readonly id: "keyword" | "grok";
@@ -30,12 +35,56 @@ const CATEGORY_PHRASES: Record<Category, readonly string[]> = {
     "resort",
     "stay",
   ],
-  boat: ["party barge", "party boat", "jet ski", "jetski", "pontoon", "barge", "boat"],
-  dining: ["on the water", "breakfast", "restaurant", "brunch", "dinner", "lunch", "dining", "eat"],
-  activity: ["kayaking", "fishing", "kayak", "golf", "activities", "activity"],
+  boat: [
+    "party barge",
+    "party boat",
+    "water taxi",
+    "jet ski",
+    "jetski",
+    "waverunner",
+    "pontoon",
+    "tritoon",
+    "barge",
+    "boat",
+    "pwc",
+  ],
+  marina: ["gas dock", "fuel dock", "marina", "fuel"],
+  dining: [
+    "waterfront dinner",
+    "on the water",
+    "breakfast",
+    "restaurant",
+    "brunch",
+    "dinner",
+    "lunch",
+    "waterfront",
+    "dining",
+    "eat",
+  ],
+  activity: [
+    "miniature golf",
+    "mini golf",
+    "minigolf",
+    "go-kart",
+    "go kart",
+    "gokart",
+    "kayaking",
+    "paddleboard",
+    "state park",
+    "parasail",
+    "kayak",
+    "cave",
+    "golf",
+    "hike",
+    "hiking",
+    "winery",
+    "activities",
+    "activity",
+  ],
   nightlife: [
     "bachelorette",
     "bachelor party",
+    "live music",
     "nightlife",
     "night out",
     "bachelor",
@@ -44,18 +93,25 @@ const CATEGORY_PHRASES: Record<Category, readonly string[]> = {
     "bar",
     "party",
   ],
-  ride: ["car service", "transport", "shuttle", "driver", "a ride"],
-  event: ["fireworks", "festival", "concert", "tournament", "cruise", "event"],
+  ride: ["party bus", "limousine", "transport", "shuttle", "driver", "limo", "a ride"],
+  event: ["aquapalooza", "shootout", "fireworks", "festival", "concert", "car show", "cruise", "event"],
 };
 
-const WEEKDAYS = [
-  "monday",
-  "tuesday",
-  "wednesday",
-  "thursday",
-  "friday",
-  "saturday",
-  "sunday",
+const WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"] as const;
+
+const MONTHS = [
+  "january",
+  "february",
+  "march",
+  "april",
+  "may",
+  "june",
+  "july",
+  "august",
+  "september",
+  "october",
+  "november",
+  "december",
 ] as const;
 
 const MAX_QTY = 99;
@@ -65,10 +121,18 @@ interface Span {
   end: number;
 }
 
-interface Signals {
+export interface RequestSignals {
   partySize: number | null;
   nights: number;
-  days: number;
+  tripDays: number;
+  activityDays: number;
+  month: number | null;
+  year: number | null;
+  budgetCents: number | null;
+  weekend: boolean;
+  weekendRate: boolean;
+  dayLabels: string[];
+  normalized: string;
 }
 
 function normalize(input: string): string {
@@ -119,11 +183,14 @@ function phraseHits(query: string, phrase: string): boolean {
   return mentions(query, phrase);
 }
 
+function matchedKeywords(query: string, offering: Offering): string[] {
+  return offering.keywords.filter((keyword) => variants(keyword).some((variant) => findSpans(query, variant).length > 0));
+}
+
 function keywordScore(query: string, offering: Offering): number {
   let score = 0;
-  for (const keyword of offering.keywords) {
-    const options = variants(keyword).sort((a, b) => b.length - a.length);
-    const hit = options.find((variant) => findSpans(query, variant).length > 0);
+  for (const keyword of matchedKeywords(query, offering)) {
+    const hit = variants(keyword).sort((a, b) => b.length - a.length).find((variant) => findSpans(query, variant).length > 0);
     if (hit) score += hit.length;
   }
   return score;
@@ -133,8 +200,9 @@ function clampCount(value: number): number {
   return Math.min(14, Math.max(1, value));
 }
 
-function explicitCount(query: string, unit: "night" | "day"): number | null {
-  const pattern = unit === "night" ? /\b(\d{1,2})\s*nights?\b/ : /\b(\d{1,2})\s*days?\b/;
+function explicitCount(query: string, unit: "night" | "day" | "hour"): number | null {
+  const pattern =
+    unit === "night" ? /\b(\d{1,2})\s*nights?\b/ : unit === "day" ? /\b(\d{1,2})\s*days?\b/ : /\b(\d{1,2})\s*hours?\b/;
   const match = query.match(pattern);
   if (!match?.[1]) return null;
   return clampCount(Number(match[1]));
@@ -144,7 +212,7 @@ function parsePartySize(query: string): number | null {
   const patterns = [
     /\b(?:party of|group of)\s+(\d{1,2})\b/,
     /\b(\d{1,2})\s*(?:people|guests|adults|pax|of us)\b/,
-    /\bfor\s+(\d{1,2})\b(?!\s*nights?\b)(?!\s*days?\b)/,
+    /\bfor\s+(\d{1,2})\b(?!\s*nights?\b)(?!\s*days?\b)(?!\s*hours?\b)/,
   ];
   for (const pattern of patterns) {
     const match = query.match(pattern);
@@ -155,25 +223,74 @@ function parsePartySize(query: string): number | null {
   return null;
 }
 
-function parseSignals(query: string): Signals {
-  const nightsNamed = explicitCount(query, "night");
-  const daysNamed = explicitCount(query, "day");
-  const weekend = mentions(query, "weekend");
-  const week = mentions(query, "week");
-  const namedDays = WEEKDAYS.filter((day) => mentions(query, day)).length;
+function parseBudgetCents(query: string): number | null {
+  const patterns = [
+    /\b(?:budget|under|around|about)\s+\$?\s*(\d{2,6})\b/,
+    /\$\s*(\d{2,6})\b/,
+  ];
+  for (const pattern of patterns) {
+    const match = query.match(pattern);
+    if (!match?.[1]) continue;
+    const dollars = Number(match[1]);
+    if (dollars >= 20 && dollars <= 100000) return dollars * 100;
+  }
+  return null;
+}
+
+function titleDay(day: string): string {
+  return day.charAt(0).toUpperCase() + day.slice(1);
+}
+
+export function parseRequest(query: string): RequestSignals {
+  const normalized = normalize(query);
+  const nightsNamed = explicitCount(normalized, "night");
+  const daysNamed = explicitCount(normalized, "day");
+  const weekend = mentions(normalized, "weekend");
+  const week = mentions(normalized, "week");
+  const named = WEEKDAYS.filter((day) => mentions(normalized, day));
+  const monthIndex = MONTHS.findIndex((month) => mentions(normalized, month));
+  const month = monthIndex >= 0 ? monthIndex + 1 : null;
+  const weekendRate = weekend || named.some((day) => day === "friday" || day === "saturday" || day === "sunday");
 
   let nights = 1;
   if (nightsNamed !== null) nights = nightsNamed;
   else if (weekend) nights = 2;
   else if (week) nights = 7;
 
-  let days = 1;
-  if (daysNamed !== null) days = daysNamed;
-  else if (namedDays > 0) days = Math.min(7, namedDays);
-  else if (weekend) days = 2;
-  else if (week) days = 7;
+  let tripDays = 1;
+  if (weekend) tripDays = 2;
+  else if (named.length > 0) tripDays = named.length;
+  else if (daysNamed !== null) tripDays = daysNamed;
+  else if (week) tripDays = 7;
+  if (nights > tripDays) tripDays = Math.min(7, nights);
 
-  return { partySize: parsePartySize(query), nights, days };
+  const activityDays = named.length === 1 ? 1 : tripDays;
+  let dayLabels: string[];
+  if (weekend || (named.length === 1 && named[0] === "saturday" && tripDays > 1)) {
+    const start = WEEKDAYS.indexOf("saturday");
+    dayLabels = Array.from({ length: tripDays }, (_, index) => titleDay(WEEKDAYS[(start + index) % 7] ?? "saturday"));
+  } else if (named.length > 0) {
+    const start = WEEKDAYS.indexOf(named[0] ?? "monday");
+    dayLabels = Array.from({ length: Math.max(named.length, tripDays) }, (_, index) =>
+      titleDay(WEEKDAYS[(start + index) % 7] ?? "monday"),
+    );
+  } else {
+    dayLabels = Array.from({ length: tripDays }, (_, index) => `Day ${index + 1}`);
+  }
+
+  return {
+    partySize: parsePartySize(normalized),
+    nights,
+    tripDays,
+    activityDays,
+    month,
+    year: month ? inferYear(month) : null,
+    budgetCents: parseBudgetCents(normalized),
+    weekend,
+    weekendRate,
+    dayLabels,
+    normalized,
+  };
 }
 
 function copiesForParty(offering: Offering, partySize: number | null): number {
@@ -181,11 +298,13 @@ function copiesForParty(offering: Offering, partySize: number | null): number {
   return Math.ceil(partySize / offering.capacity);
 }
 
-function quantityFor(offering: Offering, signals: Signals): number {
+export function quantityFor(offering: Offering, signals: RequestSignals): number {
   const copies = copiesForParty(offering, signals.partySize);
+  const hours = explicitCount(signals.normalized, "hour");
   let quantity = copies;
   if (offering.unit === "night") quantity = signals.nights * copies;
-  else if (offering.unit === "day") quantity = signals.days * copies;
+  else if (offering.unit === "day") quantity = signals.activityDays * copies;
+  else if (offering.unit === "hour") quantity = (hours ?? 1) * copies;
   else if (offering.unit === "person") quantity = signals.partySize ?? 1;
   return Math.max(1, Math.min(MAX_QTY, quantity));
 }
@@ -196,15 +315,35 @@ function fitness(offering: Offering, partySize: number | null): number {
   return -1000 - (partySize - offering.capacity);
 }
 
-function pickGeneric(pool: readonly Offering[], partySize: number | null): Offering | null {
+function estimatedCents(offering: Offering, signals: RequestSignals): number | null {
+  const price = resolvePrice(offering, signals);
+  if (price.cents === null) return null;
+  return price.cents * quantityFor(offering, signals);
+}
+
+function budgetRank(offering: Offering, signals: RequestSignals): number {
+  if (signals.budgetCents === null) return 0;
+  const cost = estimatedCents(offering, signals);
+  if (cost === null) return 1;
+  return cost <= signals.budgetCents ? 0 : 2;
+}
+
+function blocked(offering: Offering, signals: RequestSignals): boolean {
+  return offering.limited || isOffSeason(offering, signals.month, signals.year).off;
+}
+
+function pickGeneric(pool: readonly Offering[], signals: RequestSignals): Offering | null {
   if (pool.length === 0) return null;
   const ranked = pool
     .map((offering, index) => ({ offering, index }))
     .sort((left, right) => {
-      const fit = fitness(right.offering, partySize) - fitness(left.offering, partySize);
+      const open = Number(blocked(left.offering, signals)) - Number(blocked(right.offering, signals));
+      if (open !== 0) return open;
+      const budget = budgetRank(left.offering, signals) - budgetRank(right.offering, signals);
+      if (budget !== 0) return budget;
+      const fit = fitness(right.offering, signals.partySize) - fitness(left.offering, signals.partySize);
       if (fit !== 0) return fit;
-      const featured =
-        Number(Boolean(right.offering.featured)) - Number(Boolean(left.offering.featured));
+      const featured = Number(Boolean(right.offering.featured)) - Number(Boolean(left.offering.featured));
       if (featured !== 0) return featured;
       return left.index - right.index;
     });
@@ -215,24 +354,38 @@ function categoryMentioned(query: string, category: Category): boolean {
   return CATEGORY_PHRASES[category].some((phrase) => phraseHits(query, phrase));
 }
 
+function keywordsDisjoint(query: string, first: Offering, other: Offering): boolean {
+  const covered = new Set(matchedKeywords(query, first).map((keyword) => normalize(keyword)));
+  return matchedKeywords(query, other).some((keyword) => !covered.has(normalize(keyword)));
+}
+
 export function matchKeyword(query: string, catalog: readonly Offering[]): MatchLine[] {
-  const normalized = normalize(query);
+  const signals = parseRequest(query);
+  const normalized = signals.normalized;
   if (!normalized) return [];
-  const signals = parseSignals(normalized);
   const lines: MatchLine[] = [];
 
   for (const category of CATEGORIES) {
     const pool = catalog.filter((offering) => offering.category === category);
-    const specific = pool
+    const ranked = pool
       .map((offering, index) => ({ offering, index, score: keywordScore(normalized, offering) }))
       .filter((item) => item.score > 0)
-      .sort((left, right) => right.score - left.score || left.index - right.index)
-      .slice(0, 3)
-      .map((item) => item.offering);
+      .sort((left, right) => {
+        const open = Number(blocked(left.offering, signals)) - Number(blocked(right.offering, signals));
+        if (open !== 0) return open;
+        return right.score - left.score || left.index - right.index;
+      });
 
-    let chosen = specific;
-    if (chosen.length === 0 && categoryMentioned(normalized, category)) {
-      const generic = pickGeneric(pool, signals.partySize);
+    let chosen: Offering[] = [];
+    if (ranked.length > 0) {
+      const first = ranked[0]?.offering;
+      if (first) {
+        chosen = [first];
+        const second = ranked.find((item) => keywordsDisjoint(normalized, first, item.offering));
+        if (second) chosen.push(second.offering);
+      }
+    } else if (categoryMentioned(normalized, category)) {
+      const generic = pickGeneric(pool, signals);
       chosen = generic ? [generic] : [];
     }
 
@@ -262,13 +415,9 @@ function parseGrokLines(body: unknown, catalog: readonly Offering[]): MatchLine[
   const known = new Set(catalog.map((offering) => offering.id));
   const lines: MatchLine[] = [];
   for (const line of body.lines) {
-    if (!isRecord(line) || typeof line.offeringId !== "string" || !known.has(line.offeringId)) {
-      continue;
-    }
+    if (!isRecord(line) || typeof line.offeringId !== "string" || !known.has(line.offeringId)) continue;
     const quantity = line.quantity;
-    if (!Number.isInteger(quantity) || (quantity as number) < 1 || (quantity as number) > MAX_QTY) {
-      continue;
-    }
+    if (!Number.isInteger(quantity) || (quantity as number) < 1 || (quantity as number) > MAX_QTY) continue;
     lines.push({ offeringId: line.offeringId, quantity: quantity as number });
   }
   return lines;
@@ -290,6 +439,7 @@ export function createGrokMatcher(url: string): TripMatcher {
               id: offering.id,
               name: offering.name,
               category: offering.category,
+              area: offering.area,
               description: offering.description,
               unit: offering.unit,
               unitPriceCents: offering.unitPriceCents,

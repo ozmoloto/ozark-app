@@ -1,16 +1,16 @@
 # Lake of the Ozarks trip planner
 
-A small demo of a real website and installable app. A guest describes a day or weekend at Lake of the Ozarks — by typing or by voice — and the app turns that into an editable cart of sample lake offerings, then a test-mode checkout.
+A guest describes a day or weekend at Lake of the Ozarks — by typing or by voice — and the app builds a day-by-day plan from real public listings, plus an itemized list of those stops. Requesting the plan is a test. Nothing is booked, sent, or charged.
 
-It is a static [Progressive Web App](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps): one codebase, installable on iPhone, Android, and desktop, and hostable as a static site. The live demo, once GitHub Pages is enabled, is [https://ozmoloto.github.io/ozark-app/](https://ozmoloto.github.io/ozark-app/).
+It is a static [Progressive Web App](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps): one codebase, installable on iPhone, Android, and desktop. The live site is [https://ozmoloto.github.io/ozark-app/](https://ozmoloto.github.io/ozark-app/). This branch replaces the sample catalog. The live URL keeps serving the previous build until this change is merged.
 
-**Sample data only.** Every listing is a generic placeholder such as “Sample Party Barge Rental (demo)”. Prices are invented for the demo. They are not quotes, and the rows are not real businesses or contact details.
+![Saturday and Sunday plan for a June bachelorette weekend](docs/planner-itinerary.png)
 
-![Sample cart for a bachelorette weekend request](docs/planner-cart.png)
+![Itemized list with one published boat price and three quotes](docs/planner-cart.png)
 
-![Test-mode checkout confirmation, with no card charge](docs/demo-checkout.png)
+![Demo request confirmation, with nothing sent or charged](docs/demo-checkout.png)
 
-![The same cart on a phone-width screen](docs/mobile-cart.png)
+![The same plan on a phone-width screen](docs/mobile-cart.png)
 
 ## Run it
 
@@ -33,17 +33,56 @@ Preview serves the production build at [http://localhost:4173/ozark-app/](http:/
 
 ## Install it as an app
 
-The production build includes a web app manifest, icons, and a service worker, which is what makes the site installable. Use a production build (`npm run preview` or the GitHub Pages URL). The dev server does not register the service worker.
+The production build includes a web app manifest, icons, and a service worker. Use a production build (`npm run preview` or the GitHub Pages URL). The dev server does not register the service worker.
 
 - **Desktop Chrome or Edge:** use the install icon in the address bar. When the browser fires the install prompt, the page also shows an Install app button.
 - **Android Chrome:** open the browser menu and choose Install app (wording varies by version).
 - **iPhone or iPad:** open the site in Safari, tap Share, then Add to Home Screen. Voice input depends on that iOS version’s Web Speech support; typing works either way.
 
-After the first load, the service worker caches the app shell so the installed app can open offline. Planning uses the local catalog, so a built cart does not need a network. Checkout in demo mode also stays on the device.
+After the first load, the service worker caches the app shell so the installed app can open offline. Planning uses the catalog shipped with the app, so a built plan does not need a network. The demo request also stays on the device.
 
-## How a request becomes a cart
+## Listings
 
-The text box submits a plain sentence. `src/match.ts` exposes one interface:
+`src/data/offerings.json` holds the catalog. `demo` is `false`. Every row has a name, category, town or area, a lake mile marker when a source published one, a short description, a `sourceUrl`, and `verifiedOn` of `2026-12-06`. The app refuses to boot if those checks fail, if a row still looks like a placeholder, or if a price is present without a source URL.
+
+Prices are copied only when the source page published a number. A missing price is `null`. The list then says “Quote needed” and “Price: check with business,” with a link to the source. A starting rate is labeled “From” and still counts in the known-price total. A free published admission is `$0`, which is a known price. Extra charges the page called out separately (gas, mileage) stay in a note and are not added into the total.
+
+No phone numbers, email addresses, or street addresses are stored.
+
+### Where the rows came from
+
+Checked on December 6, 2026, from public pages:
+
+- Operator sites (resorts, restaurants, boat rental pages, caves, parks, the Pink Patrol fleet page).
+- [Lake of the Ozarks CVB](https://funlake.com/) business cards and the Hot Summer Nights blog post, used when the card or post named the business.
+- [lozgas.com](https://www.lozgas.com/) for marina names and mile markers. The fuel dollar amounts on that page were marked stale, so they are not stored as prices.
+- [Missouri Golf Trail pass page](https://golfingmissouri.com/trailpass/) for course names. That page’s “regular price” column was not used. Old Kinderhook’s own 2026 rate card is the golf price in the catalog. Osage National’s site says green fees are dynamic, so that course has no price.
+- [Missouri State Parks](https://mostateparks.com/) for Ha Ha Tonka, Lake of the Ozarks State Park, and Ozark Caverns.
+
+Descriptions are short paraphrases of what those pages said. A category URL on the CVB site shows a rotating subset of cards, so a business is not sourced from a category page unless the name was also on a stable page.
+
+### Season
+
+Many lake businesses close in winter. A row can carry `closedMonths`, a `reopenOn` date, or `winterCaution` when the page said it was closed for the season without listing months. If the request names a month, a closed or limited stop stays in the plan with an off-season note. December in a request is December 2026. January through November are the next occurrence, in 2027.
+
+### Refresh the catalog
+
+`scripts/reverify-listings.mjs` opens each `sourceUrl` and checks that the page still contains the business name and, when a single price is stored, that dollar amount (or the word “free” for a `$0` admission).
+
+```bash
+node scripts/reverify-listings.mjs
+node scripts/reverify-listings.mjs --sample 15 --seed 20261206
+```
+
+Read the `check` lines. Update the row from the page, or delete it if the business cannot be confirmed. Set `verifiedOn` to the day you checked. The script always exits 0. It is not part of `npm test`, so a third-party outage does not fail CI.
+
+## How a request becomes a plan
+
+The text box submits a plain sentence. The app calls `createPlanner()` in `src/planner/keywordPlanner.ts`. That planner runs in the browser. It parses party size, nights, named days, a month, and a budget, then `src/match.ts` picks catalog rows. Specific words (“party barge”, “kayak”, “waterfront dinner”) beat a generic category word. Two activities in one sentence can both be included when they match different keywords. A party barge is a boat, not a night out.
+
+`groupItinerary` in `src/planner/itinerary.ts` places each stop in morning, afternoon, or evening across the days the sentence named. The itemized list sits under the plan. Lines with a known price have subtotals. Lines without one say “quote needed” and are left out of the total, with the note “Total of known prices; X items need a quote.”
+
+`src/match.ts` still exposes the older matcher seam:
 
 ```ts
 interface TripMatcher {
@@ -52,37 +91,24 @@ interface TripMatcher {
 }
 ```
 
-The default, `keywordTripMatcher`, is a deterministic keyword and intent matcher. It needs no API key. It looks for stay, boat, food, activity, nightlife, ride, and event language, reads a group size (“for 8”) and rough timing (“weekend”, “Saturday”, “2 nights”), and picks rows from `src/data/offerings.json`. The guest can change quantities or remove lines. Totals are integer cents (`src/cart.ts`).
-
-To swap in Grok later, run a small server you control. That server holds the xAI API key, calls the API, and returns only ids from the catalog. Point the app at it with `.env.local` (see `.env.example`):
+To swap that matcher for Grok later, run a small server you control. That server holds the xAI API key, calls the API, and returns only ids from the catalog. Point the app at it with `.env.local` (see `.env.example`):
 
 ```bash
 VITE_MATCHER=grok
 VITE_MATCHER_URL=https://your-server.example/match
 ```
 
-`POST` body:
+The app does not use that seam today. `createPlanner()` does not read `VITE_MATCHER`. If you wire the grok matcher in, keep the key on the server. Do not put it in any `VITE_` variable. Vite inlines those into the browser bundle.
 
-```json
-{
-  "query": "party boat Saturday for 8",
-  "offerings": [{ "id": "sample-party-barge", "name": "Sample Party Barge Rental (demo)", "category": "boat" }]
-}
-```
+### A later live planner
 
-Response:
+`src/planner/liveAiPlanner.ts` is a stub. The app does not import it. It throws if called. It contains no API key and does not call the network.
 
-```json
-{ "lines": [{ "offeringId": "sample-party-barge", "quantity": 1 }] }
-```
+When a live planner is wanted, run a small serverless endpoint on a host in Mark’s name. Put the xAI API key in that host’s environment, for example `XAI_API_KEY`. The endpoint accepts the guest’s sentence, calls the xAI API with live web search, and returns a plan. The static GitHub Pages site cannot hold that secret. The browser would call only the endpoint.
 
-If `VITE_MATCHER=grok` but `VITE_MATCHER_URL` is empty, the app keeps the keyword matcher. Do not put the xAI key in any `VITE_` variable. Vite inlines those into the browser bundle.
+## Request this plan
 
-Suggested server behavior: send the query plus the catalog to `https://api.x.ai/v1/chat/completions` and ask the model to return JSON in the shape above, using only the supplied offering ids. Unknown ids and quantities outside 1–99 are dropped.
-
-## Test-mode checkout
-
-Demo checkout asks for a name and email, shows an order reference, and **does not charge a card**. It does not send the form anywhere. There is no card field and no payment key in this repo.
+The button is a demo. It asks for a name and email, shows a reference, and does not book, send, or charge anything. There is no card field. The confirmation says the request stayed on the device.
 
 The seam is `createCheckoutProvider` in `src/checkout.ts`. The default mode is `demo`. A later Stripe Checkout integration is the same function with environment variables:
 
@@ -92,27 +118,7 @@ VITE_CHECKOUT_ENDPOINT=https://your-server.example/checkout
 VITE_STRIPE_PUBLISHABLE_KEY=pk_test_...
 ```
 
-`VITE_STRIPE_PUBLISHABLE_KEY` is reserved for a future Stripe.js client and is unused today. The **secret** key stays on `VITE_CHECKOUT_ENDPOINT`. That server should create a [Stripe Checkout Session](https://docs.stripe.com/checkout/quickstart) and return:
-
-```json
-{ "url": "https://checkout.stripe.com/c/pay/cs_test_..." }
-```
-
-The browser `POST`s:
-
-```json
-{
-  "lines": [{ "offeringId": "sample-party-barge", "name": "Sample Party Barge Rental (demo)", "quantity": 1, "unitPriceCents": 89000 }],
-  "totalCents": 89000,
-  "contact": { "name": "Ada", "email": "ada@example.com" }
-}
-```
-
-The app redirects only to an `http` or `https` URL. Allow the Pages origin in that server’s CORS policy. If stripe mode is on and the endpoint is missing, checkout stops and states that no charge was attempted.
-
-## Catalog
-
-`src/data/offerings.json` is the whole catalog: lodging, boat rentals, dining, activities, nightlife, rides, and events. The file is marked `demo: true`, every name includes “(demo)”, and every description says the price is a placeholder. The app refuses to boot a catalog that drops those marks.
+`VITE_STRIPE_PUBLISHABLE_KEY` is reserved for a future Stripe.js client and is unused today. The secret key stays on `VITE_CHECKOUT_ENDPOINT`. That server should create a [Stripe Checkout Session](https://docs.stripe.com/checkout/quickstart) and return `{ "url": "https://checkout.stripe.com/..." }`. The cart total it receives is the sum of known prices only. Lines with a null price contribute nothing to `totalCents`.
 
 ## GitHub Pages
 
@@ -122,7 +128,7 @@ To turn the live URL on, in the GitHub repo:
 
 1. Open **Settings → Pages**.
 2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
-3. Merge this branch to `main`. The workflow publishes `https://ozmoloto.github.io/ozark-app/`.
+3. Merge to `main`. The workflow publishes `https://ozmoloto.github.io/ozark-app/`.
 
 If a deploy ran before Pages was set to GitHub Actions, open the **Actions** tab and re-run **Deploy GitHub Pages**.
 
@@ -132,24 +138,22 @@ If a deploy ran before Pages was set to GitHub Actions, open the **Actions** tab
 npm test
 ```
 
-Vitest covers the matcher (including the sample “bachelorette weekend…” request), cart subtotals and quantity edits, and the demo checkout path (no network, no charge). Stripe mode is tested only against a fake endpoint.
-
-## Roadmap
-
-- Real listings from local partners, with partner-owned prices and availability
-- Real payments through the Stripe Checkout seam above
-- Accounts and saved trips
-- Booking confirmations back to the guest and the partner
-- Store wrappers (a Trusted Web Activity or a thin native shell) if an App Store build is needed later; the PWA is the product either way
+Vitest covers catalog shape, the June bachelorette plan (party, nights, the published barge price, and three quotes), itinerary grouping, null-price totals, and the demo request path (no network, no charge). Stripe mode is tested only against a fake endpoint.
 
 ## Layout
 
 | Path | Role |
 | --- | --- |
-| `src/data/offerings.json` | Sample catalog |
-| `src/match.ts` | Keyword matcher and the Grok replacement seam |
-| `src/cart.ts` | Quantity, subtotal, and total math |
-| `src/checkout.ts` | Demo checkout and the Stripe seam |
+| `src/data/offerings.json` | Checked public listings |
+| `src/catalog.ts` | Loads the catalog and rejects placeholders |
+| `src/match.ts` | Keyword matcher and the unused Grok seam |
+| `src/planner/keywordPlanner.ts` | Turns a sentence into a plan |
+| `src/planner/itinerary.ts` | Morning, afternoon, and evening grouping |
+| `src/planner/season.ts` | Off-season notes from the request month |
+| `src/planner/liveAiPlanner.ts` | Unwired stub for a future xAI web-search planner |
+| `src/cart.ts` | Quantity, subtotal, and known-price total |
+| `src/checkout.ts` | Demo request and the Stripe seam |
+| `scripts/reverify-listings.mjs` | Re-open source pages and flag name or price drift |
 | `src/speech.ts` | Web Speech API, with text as the fallback |
 | `src/App.tsx` | The page |
 | `vite.config.ts` | Base path, PWA manifest, service worker |

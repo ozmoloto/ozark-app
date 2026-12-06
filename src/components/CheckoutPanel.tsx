@@ -30,10 +30,11 @@ export function CheckoutPanel({
 
   return (
     <section className="checkout" id="checkout">
-      <h2>Test-mode checkout</h2>
+      <h2>Request this plan</h2>
       {mode === "demo" ? (
         <p className="mode-note">
-          Demo checkout. Placing an order does not charge a card and does not send payment details anywhere.
+          Test/demo only. Request this plan does not book anything, does not charge a card, and does not send this form
+          anywhere.
         </p>
       ) : (
         <p className="mode-note">
@@ -84,7 +85,7 @@ export function CheckoutPanel({
             </p>
           ) : null}
           <button type="submit" className="btn" disabled={busy}>
-            {busy ? "Working…" : mode === "demo" ? "Place demo order" : "Continue to Stripe"}
+            {busy ? "Working…" : mode === "demo" ? "Request this plan" : "Continue to Stripe"}
           </button>
         </form>
       )}

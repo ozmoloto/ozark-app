@@ -21,7 +21,7 @@ export default defineConfig({
               name: "Lake of the Ozarks Trip Planner",
               short_name: "Ozark Planner",
               description:
-                "Demo trip planner. Describe a Lake of the Ozarks day and get a sample cart of placeholder listings.",
+                "Plan a Lake of the Ozarks trip from real public listings. Requesting a plan is a demo and does not book anything.",
               theme_color: "#0f6e68",
               background_color: "#f3efe6",
               display: "standalone",

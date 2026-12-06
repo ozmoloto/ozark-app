@@ -9,6 +9,7 @@ export function formatUsd(cents: number): string {
 export const CATEGORY_LABEL: Record<Category, string> = {
   lodging: "Stay",
   boat: "Boat",
+  marina: "Marina",
   dining: "Dining",
   activity: "Activity",
   nightlife: "Nightlife",
@@ -18,8 +19,15 @@ export const CATEGORY_LABEL: Record<Category, string> = {
 
 export function unitLabel(unit: Unit): string {
   if (unit === "person") return "per person";
+  if (unit === "hour") return "per hour";
   if (unit === "each") return "each";
   return `per ${unit}`;
+}
+
+export function mileLabel(mileMarker: number | null): string {
+  if (mileMarker === null) return "";
+  const text = Number.isInteger(mileMarker) ? String(mileMarker) : String(mileMarker);
+  return `MM ${text}`;
 }
 
 export function capacityLabel(category: Category, capacity: number): string {

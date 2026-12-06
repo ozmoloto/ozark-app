@@ -86,7 +86,7 @@ export function PromptBox({ value, onChange, onSubmit, busy, examples }: PromptB
       </div>
       {listening ? (
         <p className="hint" role="status">
-          Listening… review the text, then build the cart.
+          Listening… review the text, then build the plan.
         </p>
       ) : null}
       {speechError ? (
@@ -99,7 +99,7 @@ export function PromptBox({ value, onChange, onSubmit, busy, examples }: PromptB
       )}
       <div className="prompt-actions">
         <button type="submit" className="btn" disabled={busy || value.trim() === ""}>
-          {busy ? "Building…" : "Build my cart"}
+          {busy ? "Building…" : "Build my plan"}
         </button>
         <button
           type="button"

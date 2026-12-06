@@ -1,0 +1,60 @@
+import { partLabel, type PlanDay } from "../planner/itinerary";
+import type { TripPlan } from "../planner/keywordPlanner";
+
+interface ItineraryViewProps {
+  plan: TripPlan | null;
+  searched: boolean;
+  lineIds: ReadonlySet<string>;
+}
+
+export function ItineraryView({ plan, searched, lineIds }: ItineraryViewProps) {
+  if (!searched || !plan || plan.lines.length === 0) return null;
+  return (
+    <section className="itinerary" id="itinerary" data-plan-ready="true" aria-label="Day by day plan">
+      <h2>Your plan</h2>
+      <p className="plan-meta">{plan.summary}</p>
+      {plan.budgetNote ? <p className="season-note">{plan.budgetNote}</p> : null}
+      {plan.offSeasonCount > 0 ? (
+        <p className="season-note">
+          {plan.offSeasonCount === 1
+            ? "1 stop looks closed or limited for these dates. It is still listed so you can check with the business."
+            : `${plan.offSeasonCount} stops look closed or limited for these dates. They are still listed so you can check with the business.`}
+        </p>
+      ) : null}
+      {plan.dayPlans.map((day) => (
+        <DayBlock key={day.label} day={day} lineIds={lineIds} />
+      ))}
+    </section>
+  );
+}
+
+function DayBlock({ day, lineIds }: { day: PlanDay; lineIds: ReadonlySet<string> }) {
+  return (
+    <article className="day">
+      <h3>{day.label}</h3>
+      {day.parts.map((part) => {
+        const stops = part.stops.filter((stop) => lineIds.has(stop.offeringId));
+        return (
+          <div key={part.part} className="day-part">
+            <p className="part-label">{partLabel(part.part)}</p>
+            {stops.length === 0 ? (
+              <p className="open-slot">Nothing requested</p>
+            ) : (
+              <ul className="stops">
+                {stops.map((stop) => (
+                  <li key={`${stop.offeringId}-${stop.continuation ? "again" : "once"}`}>
+                    <span className="stop-name">{stop.name}</span>
+                    {stop.continuation ? <span className="pill pill-quiet">Stay continues</span> : null}
+                    {stop.offSeason ? <span className="pill pill-warn">Off-season</span> : null}
+                    {stop.limited ? <span className="pill pill-warn">Limited</span> : null}
+                    {stop.note && !stop.continuation ? <span className="stop-note">{stop.note}</span> : null}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        );
+      })}
+    </article>
+  );
+}

@@ -37,6 +37,16 @@ describe("demo checkout", () => {
     await expect(provider.start({ ...request(), lines: [] })).rejects.toThrow(/empty/i);
     await expect(provider.start({ ...request(1000), totalCents: 50 })).rejects.toThrow(/total/i);
   });
+
+  it("accepts a cart whose only prices are unpublished", async () => {
+    const provider = createCheckoutProvider();
+    const result = await provider.start({
+      lines: [{ offeringId: "stay", name: "A resort", quantity: 2, unitPriceCents: null }],
+      totalCents: 0,
+      contact: { name: "Ada", email: "ada@example.com" },
+    });
+    expect(result.status).toBe("demo-accepted");
+  });
 });
 
 describe("stripe checkout seam", () => {

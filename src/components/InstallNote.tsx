@@ -45,7 +45,7 @@ export function InstallNote() {
 
   return (
     <div className="install">
-      <p>Install this demo on your phone or computer. It works offline after the first load.</p>
+      <p>Install this planner on your phone or computer. The catalog works offline after the first load.</p>
       {promptEvent ? (
         <button type="button" className="btn btn-secondary" onClick={() => void install()}>
           Install app

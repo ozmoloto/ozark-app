@@ -4,7 +4,8 @@ export interface CheckoutLine {
   offeringId: string;
   name: string;
   quantity: number;
-  unitPriceCents: number;
+  /** Null when the business has not published a price. Those lines are left out of totalCents. */
+  unitPriceCents: number | null;
 }
 
 export interface CheckoutContact {
@@ -40,7 +41,7 @@ export interface CheckoutProvider {
 }
 
 export const DEMO_CHECKOUT_MESSAGE =
-  "Demo order accepted. No payment was processed and no card was charged.";
+  "Demo only. This request stays on this device. Nothing was sent, booked, or charged.";
 
 export const STRIPE_ENDPOINT_ERROR =
   "Stripe Checkout is not configured. Set VITE_CHECKOUT_ENDPOINT to your server that creates a Checkout Session. No charge was attempted.";

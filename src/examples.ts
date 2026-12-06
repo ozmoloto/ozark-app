@@ -1,5 +1,5 @@
 export const EXAMPLE_BACHELORETTE =
-  "Bachelorette weekend, party boat Saturday, dinner on the water, somewhere to stay for 8";
+  "Bachelorette weekend for 8 in June, party barge Saturday, waterfront dinner, place to stay";
 
 export const EXAMPLE_FISHING = "Fishing Saturday morning for 4 and a cabin for 2 nights";
 
