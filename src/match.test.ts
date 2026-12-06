@@ -1,9 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { offerings } from "./catalog";
 import { cartTotalCents } from "./cart";
-import { EXAMPLE_BACHELORETTE, EXAMPLE_FISHING, EXAMPLE_PONTOON } from "./examples";
-import { createMatcher, keywordTripMatcher, matchKeyword, parseRequest } from "./match";
+import { EXAMPLE_BACHELORETTE, EXAMPLE_FAMILY, EXAMPLE_FISHING, EXAMPLE_PONTOON } from "./examples";
+import { createMatcher, keywordTripMatcher, matchKeyword, parseParty, parseRequest } from "./match";
 import { planTrip } from "./planner/keywordPlanner";
+import type { Offering } from "./types";
 import { liveAiPlanner } from "./planner/liveAiPlanner";
 import { createPlanner } from "./planner/keywordPlanner";
 
@@ -100,11 +101,16 @@ describe("matchKeyword", () => {
   it("keeps golf and kayaks when both are named", () => {
     const plan = planTrip("golf and kayaks for 3", offerings);
     expect(plan.lines.map((item) => item.offeringId)).toEqual(["single-kayak", "old-kinderhook-golf"]);
+    expect(plan.monthAssumed).toBe(true);
+    expect(plan.month).toBe(12);
     expect(plan.lines.find((item) => item.offeringId === "single-kayak")).toMatchObject({
       quantity: 3,
       unitPriceCents: 2000,
     });
-    expect(plan.lines.find((item) => item.offeringId === "old-kinderhook-golf")?.unitPriceCents).toBeNull();
+    expect(plan.lines.find((item) => item.offeringId === "old-kinderhook-golf")).toMatchObject({
+      quantity: 3,
+      unitPriceCents: 5500,
+    });
   });
 
   it("applies the June weekend golf rate", () => {
@@ -134,6 +140,128 @@ describe("matchKeyword", () => {
   it("returns nothing for a blank or unmatched request", () => {
     expect(matchKeyword("   ", offerings)).toEqual([]);
     expect(matchKeyword("underwater chess", offerings)).toEqual([]);
+  });
+});
+
+function stay(partial: Partial<Offering> & Pick<Offering, "id">): Offering {
+  return {
+    name: partial.id,
+    category: "lodging",
+    area: "Osage Beach",
+    mileMarker: null,
+    description: "A cabin used by the test.",
+    sourceUrl: "https://example.test/stay",
+    verifiedOn: "2026-12-06",
+    unitPriceCents: null,
+    priceSource: null,
+    unit: "night",
+    priceLabel: null,
+    priceKind: null,
+    priceNote: null,
+    rates: null,
+    seasonalNote: null,
+    closedMonths: null,
+    reopenOn: null,
+    winterCaution: false,
+    limited: false,
+    keywords: ["stay", "cabin"],
+    ...partial,
+  };
+}
+
+describe("family plans", () => {
+  it("parses adults, kids, and an age range", () => {
+    expect(parseRequest(EXAMPLE_FAMILY)).toMatchObject({
+      adults: 2,
+      kids: 3,
+      partySize: 5,
+      ageMin: 7,
+      ageMax: 15,
+      nights: 2,
+      month: 12,
+      year: 2026,
+      monthAssumed: true,
+    });
+    expect(parseRequest("weekend for 4 adults and 2 kids ages 10 to 12")).toMatchObject({
+      adults: 4,
+      kids: 2,
+      partySize: 6,
+      ageMin: 10,
+      ageMax: 12,
+    });
+    expect(parseRequest("cabin for 2 adults").partySize).toBe(2);
+    expect(parseRequest("mini golf for 3 kids").partySize).toBe(3);
+    expect(parseParty("party of 8").partySize).toBe(8);
+  });
+
+  it("plans the family weekend with a real stay and open kid activities", () => {
+    const plan = planTrip(EXAMPLE_FAMILY, offerings);
+    expect(plan.lines.map((item) => item.offeringId)).toEqual([
+      "lake-breeze-resort",
+      "bridal-cave",
+      "ha-ha-tonka",
+    ]);
+    expect(plan.lines[0]).toMatchObject({
+      name: "Lake Breeze Resort",
+      quantity: 2,
+      unitPriceCents: null,
+      fitNote: "Confirm it sleeps 5.",
+      offSeason: false,
+    });
+    expect(plan.lines[0]?.name.includes("(demo)")).toBe(false);
+    expect(plan.lines.find((item) => item.offeringId === "bridal-cave")).toMatchObject({
+      quantity: 5,
+      unitPriceCents: 3000,
+      offSeason: false,
+    });
+    expect(plan.lines.find((item) => item.offeringId === "ha-ha-tonka")).toMatchObject({
+      quantity: 1,
+      unitPriceCents: null,
+      offSeason: false,
+    });
+    expect(plan.knownCents).toBe(15000);
+    expect(plan.quoteCount).toBe(2);
+    expect(plan.summary).toContain("2 adults and 3 kids");
+    expect(plan.summary).toContain("ages 7–15");
+    expect(plan.summary).toContain("Dates not named, so this plan uses December 2026");
+    expect(plan.lines.some((item) => item.offeringId === "sugar-creek-mini-golf")).toBe(false);
+    expect(plan.lines.some((item) => item.offeringId === "gran-rally-go-karts")).toBe(false);
+  });
+
+  it("never picks lodging that sleeps fewer people than the party", () => {
+    const small = stay({ id: "sleeps-2", capacity: 2, featured: true });
+    const unknown = stay({ id: "unknown-sleeps" });
+    const fits = stay({ id: "sleeps-8", capacity: 8 });
+    const query = "place to stay for 2 adults and 3 kids";
+    expect(matchKeyword(query, [small, unknown]).map((line) => line.offeringId)).toEqual(["unknown-sleeps"]);
+    expect(matchKeyword(query, [fits, small]).map((line) => line.offeringId)).toEqual(["sleeps-8"]);
+    expect(matchKeyword(query, [unknown, fits]).map((line) => line.offeringId)).toEqual(["sleeps-8"]);
+    expect(matchKeyword(query, [small])).toEqual([]);
+    expect(planTrip(query, [unknown]).lines[0]?.fitNote).toBe("Confirm it sleeps 5.");
+  });
+
+  it("flags winter go-karts and keeps a June request open", () => {
+    const winterQuery = "go-karts in December for 2 kids ages 8 to 12";
+    expect(parseRequest(winterQuery)).toMatchObject({ partySize: 2, ageMin: 8, ageMax: 12, month: 12 });
+    const winter = planTrip(winterQuery, offerings);
+    expect(winter.lines.find((item) => item.offeringId === "gran-rally-go-karts")).toMatchObject({
+      quantity: 2,
+      unitPriceCents: 1400,
+      offSeason: true,
+    });
+    const summer = planTrip("go-karts in June for 2 kids", offerings);
+    expect(summer.monthAssumed).toBe(false);
+    expect(summer.lines.find((item) => item.offeringId === "gran-rally-go-karts")?.offSeason).toBe(false);
+  });
+
+  it("keeps closed mini golf on the plan when that is what was asked", () => {
+    const plan = planTrip("mini golf for 2 adults and 1 kid ages 6 to 9", offerings);
+    expect(plan.partySize).toBe(3);
+    expect(plan.lines.find((item) => item.offeringId === "sugar-creek-mini-golf")).toMatchObject({
+      quantity: 3,
+      unitPriceCents: 1400,
+      offSeason: true,
+    });
   });
 });
 

@@ -5,4 +5,7 @@ export const EXAMPLE_FISHING = "Fishing Saturday morning for 4 and a cabin for 2
 
 export const EXAMPLE_PONTOON = "Pontoon Sunday, lunch for 6, and a shuttle";
 
-export const EXAMPLES = [EXAMPLE_BACHELORETTE, EXAMPLE_FISHING, EXAMPLE_PONTOON] as const;
+export const EXAMPLE_FAMILY =
+  "family weekend for 2 adults and 3 kids 7 to 15. need a place to stay and something to keep the kids happy.";
+
+export const EXAMPLES = [EXAMPLE_BACHELORETTE, EXAMPLE_FISHING, EXAMPLE_PONTOON, EXAMPLE_FAMILY] as const;

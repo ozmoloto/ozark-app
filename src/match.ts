@@ -1,5 +1,5 @@
 import { resolvePrice } from "./cart";
-import { isOffSeason, inferYear } from "./planner/season";
+import { CATALOG_AS_OF, isOffSeason, inferYear } from "./planner/season";
 import { CATEGORIES, type Category, type MatchLine, type Offering } from "./types";
 
 /**
@@ -123,11 +123,17 @@ interface Span {
 
 export interface RequestSignals {
   partySize: number | null;
+  adults: number | null;
+  kids: number | null;
+  ageMin: number | null;
+  ageMax: number | null;
   nights: number;
   tripDays: number;
   activityDays: number;
   month: number | null;
   year: number | null;
+  /** True when the request did not name a month and the plan uses the catalog month. */
+  monthAssumed: boolean;
   budgetCents: number | null;
   weekend: boolean;
   weekendRate: boolean;
@@ -208,19 +214,47 @@ function explicitCount(query: string, unit: "night" | "day" | "hour"): number | 
   return clampCount(Number(match[1]));
 }
 
-function parsePartySize(query: string): number | null {
-  const patterns = [
-    /\b(?:party of|group of)\s+(\d{1,2})\b/,
-    /\b(\d{1,2})\s*(?:people|guests|adults|pax|of us)\b/,
-    /\bfor\s+(\d{1,2})\b(?!\s*nights?\b)(?!\s*days?\b)(?!\s*hours?\b)/,
-  ];
-  for (const pattern of patterns) {
-    const match = query.match(pattern);
-    if (!match?.[1]) continue;
-    const value = Number(match[1]);
-    if (value >= 1 && value <= 99) return value;
-  }
+function countInRange(value: number): number | null {
+  if (value >= 1 && value <= 99) return value;
   return null;
+}
+
+export interface PartyCounts {
+  partySize: number | null;
+  adults: number | null;
+  kids: number | null;
+  ageMin: number | null;
+  ageMax: number | null;
+}
+
+export function parseParty(query: string): PartyCounts {
+  const adults = countInRange(Number(query.match(/\b(\d{1,2})\s*adults?\b/)?.[1]));
+  const kids = countInRange(Number(query.match(/\b(\d{1,2})\s*(?:kids?|children|child)\b/)?.[1]));
+  const ageMatch =
+    query.match(/\b(?:ages?|aged)\s+(\d{1,2})\s+to\s+(\d{1,2})\b/) ??
+    query.match(/\b(?:kids?|children|child)\s+(\d{1,2})\s+to\s+(\d{1,2})\b/);
+  const ageMin = ageMatch?.[1] ? countInRange(Number(ageMatch[1])) : null;
+  const ageMax = ageMatch?.[2] ? countInRange(Number(ageMatch[2])) : null;
+  let partySize: number | null = null;
+  if (adults !== null && kids !== null) partySize = Math.min(99, adults + kids);
+  else if (adults !== null) partySize = adults;
+  else if (kids !== null) partySize = kids;
+  else {
+    const patterns = [
+      /\b(?:party of|group of)\s+(\d{1,2})\b/,
+      /\b(\d{1,2})\s*(?:people|guests|pax|of us)\b/,
+      /\bfor\s+(\d{1,2})\b(?!\s*nights?\b)(?!\s*days?\b)(?!\s*hours?\b)(?!\s*adults?\b)(?!\s*kids?\b)(?!\s*children\b)/,
+    ];
+    for (const pattern of patterns) {
+      const match = query.match(pattern);
+      const value = match?.[1] ? countInRange(Number(match[1])) : null;
+      if (value !== null) {
+        partySize = value;
+        break;
+      }
+    }
+  }
+  return { partySize, adults, kids, ageMin, ageMax };
 }
 
 function parseBudgetCents(query: string): number | null {
@@ -249,7 +283,8 @@ export function parseRequest(query: string): RequestSignals {
   const week = mentions(normalized, "week");
   const named = WEEKDAYS.filter((day) => mentions(normalized, day));
   const monthIndex = MONTHS.findIndex((month) => mentions(normalized, month));
-  const month = monthIndex >= 0 ? monthIndex + 1 : null;
+  const monthAssumed = monthIndex < 0;
+  const month = monthAssumed ? CATALOG_AS_OF.month : monthIndex + 1;
   const weekendRate = weekend || named.some((day) => day === "friday" || day === "saturday" || day === "sunday");
 
   let nights = 1;
@@ -278,13 +313,15 @@ export function parseRequest(query: string): RequestSignals {
     dayLabels = Array.from({ length: tripDays }, (_, index) => `Day ${index + 1}`);
   }
 
+  const party = parseParty(normalized);
   return {
-    partySize: parsePartySize(normalized),
+    ...party,
     nights,
     tripDays,
     activityDays,
     month,
-    year: month ? inferYear(month) : null,
+    year: inferYear(month),
+    monthAssumed,
     budgetCents: parseBudgetCents(normalized),
     weekend,
     weekendRate,
@@ -332,6 +369,67 @@ function blocked(offering: Offering, signals: RequestSignals): boolean {
   return offering.limited || isOffSeason(offering, signals.month, signals.year).off;
 }
 
+function tooSmallToSleep(offering: Offering, partySize: number | null): boolean {
+  return (
+    offering.category === "lodging" &&
+    partySize !== null &&
+    offering.capacity !== undefined &&
+    offering.capacity < partySize
+  );
+}
+
+function kidOuting(query: string): boolean {
+  return /\b(kids?|children|child)\b/.test(query);
+}
+
+function kidFriendly(offering: Offering): boolean {
+  const blob = offering.keywords.map((keyword) => normalize(keyword)).join(" ");
+  return /cave|cavern|mini golf|miniature golf|minigolf|go kart|gokart|state park/.test(blob);
+}
+
+function activityKind(offering: Offering): string {
+  const blob = offering.keywords.map((keyword) => normalize(keyword)).join(" ");
+  if (blob.includes("cave") || blob.includes("cavern")) return "cave";
+  if (blob.includes("mini golf") || blob.includes("miniature golf") || blob.includes("minigolf")) return "minigolf";
+  if (blob.includes("go kart") || blob.includes("gokart") || blob.includes("kart")) return "kart";
+  if (blob.includes("state park") || blob.includes("park")) return "park";
+  return offering.id;
+}
+
+function pickKidActivities(pool: readonly Offering[], signals: RequestSignals): Offering[] {
+  const ranked = pool
+    .filter((offering) => kidFriendly(offering))
+    .map((offering, index) => ({ offering, index }))
+    .sort((left, right) => {
+      const open = Number(blocked(left.offering, signals)) - Number(blocked(right.offering, signals));
+      if (open !== 0) return open;
+      const priced = Number(right.offering.unitPriceCents !== null) - Number(left.offering.unitPriceCents !== null);
+      if (priced !== 0) return priced;
+      const featured = Number(Boolean(right.offering.featured)) - Number(Boolean(left.offering.featured));
+      if (featured !== 0) return featured;
+      return left.index - right.index;
+    });
+  const open = ranked.filter((item) => !blocked(item.offering, signals));
+  const source = open.length > 0 ? open : ranked.slice(0, 1);
+  const chosen: Offering[] = [];
+  for (const item of source) {
+    if (chosen.length === 0) {
+      chosen.push(item.offering);
+      continue;
+    }
+    if (activityKind(item.offering) !== activityKind(chosen[0] as Offering)) {
+      chosen.push(item.offering);
+      break;
+    }
+  }
+  return chosen;
+}
+
+function sleepRank(offering: Offering, partySize: number | null): number {
+  if (offering.category !== "lodging" || partySize === null || offering.capacity === undefined) return 1;
+  return offering.capacity >= partySize ? 0 : 2;
+}
+
 function pickGeneric(pool: readonly Offering[], signals: RequestSignals): Offering | null {
   if (pool.length === 0) return null;
   const ranked = pool
@@ -339,6 +437,8 @@ function pickGeneric(pool: readonly Offering[], signals: RequestSignals): Offeri
     .sort((left, right) => {
       const open = Number(blocked(left.offering, signals)) - Number(blocked(right.offering, signals));
       if (open !== 0) return open;
+      const sleep = sleepRank(left.offering, signals.partySize) - sleepRank(right.offering, signals.partySize);
+      if (sleep !== 0) return sleep;
       const budget = budgetRank(left.offering, signals) - budgetRank(right.offering, signals);
       if (budget !== 0) return budget;
       const fit = fitness(right.offering, signals.partySize) - fitness(left.offering, signals.partySize);
@@ -366,13 +466,17 @@ export function matchKeyword(query: string, catalog: readonly Offering[]): Match
   const lines: MatchLine[] = [];
 
   for (const category of CATEGORIES) {
-    const pool = catalog.filter((offering) => offering.category === category);
+    const pool = catalog.filter(
+      (offering) => offering.category === category && !tooSmallToSleep(offering, signals.partySize),
+    );
     const ranked = pool
       .map((offering, index) => ({ offering, index, score: keywordScore(normalized, offering) }))
       .filter((item) => item.score > 0)
       .sort((left, right) => {
         const open = Number(blocked(left.offering, signals)) - Number(blocked(right.offering, signals));
         if (open !== 0) return open;
+        const sleep = sleepRank(left.offering, signals.partySize) - sleepRank(right.offering, signals.partySize);
+        if (sleep !== 0) return sleep;
         return right.score - left.score || left.index - right.index;
       });
 
@@ -381,9 +485,13 @@ export function matchKeyword(query: string, catalog: readonly Offering[]): Match
       const first = ranked[0]?.offering;
       if (first) {
         chosen = [first];
-        const second = ranked.find((item) => keywordsDisjoint(normalized, first, item.offering));
-        if (second) chosen.push(second.offering);
+        if (category === "activity") {
+          const second = ranked.find((item) => keywordsDisjoint(normalized, first, item.offering));
+          if (second) chosen.push(second.offering);
+        }
       }
+    } else if (category === "activity" && kidOuting(normalized)) {
+      chosen = pickKidActivities(pool, signals);
     } else if (categoryMentioned(normalized, category)) {
       const generic = pickGeneric(pool, signals);
       chosen = generic ? [generic] : [];

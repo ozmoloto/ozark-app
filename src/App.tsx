@@ -1,9 +1,11 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { offerings, catalogNotice } from "./catalog";
 import { cartTotalCents, removeLine, setLineQuantity } from "./cart";
 import { createCheckoutProvider, type CheckoutResult } from "./checkout";
 import { EXAMPLES } from "./examples";
 import { createPlanner, type TripPlan } from "./planner/keywordPlanner";
+import { applyAppUpdate } from "./pwa";
+import { UPDATE_EVENT } from "./pwaPolicy";
 import type { CartLine } from "./types";
 import { CartView } from "./components/CartView";
 import { CheckoutPanel } from "./components/CheckoutPanel";
@@ -36,6 +38,13 @@ export function App() {
   const [payError, setPayError] = useState<string | null>(null);
   const [receipt, setReceipt] = useState<CheckoutResult | null>(null);
   const [buyerName, setBuyerName] = useState("");
+  const [updateReady, setUpdateReady] = useState(false);
+
+  useEffect(() => {
+    const onUpdate = () => setUpdateReady(true);
+    window.addEventListener(UPDATE_EVENT, onUpdate);
+    return () => window.removeEventListener(UPDATE_EVENT, onUpdate);
+  }, []);
 
   async function planTrip(nextQuery: string) {
     const trimmed = nextQuery.trim();
@@ -85,6 +94,14 @@ export function App() {
       <a className="skip" href="#plan">
         Skip to the planner
       </a>
+      {updateReady ? (
+        <div className="update-banner" role="status">
+          <p>A new version is ready.</p>
+          <button type="button" onClick={applyAppUpdate}>
+            New version, tap to update
+          </button>
+        </div>
+      ) : null}
       <div className="demo-banner" role="status">
         Real businesses, checked Dec 6, 2026. Prices only when a source page published one. Request this plan is a demo
         and does not book or charge anything.
