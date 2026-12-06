@@ -1,0 +1,136 @@
+{
+  "demo": true,
+  "notice": "Sample catalog for demonstration only. Business names are generic placeholders. Prices are invented placeholders, not quotes, and these rows are not affiliated with any real operator at Lake of the Ozarks.",
+  "offerings": [
+    {
+      "id": "sample-cabin-eight",
+      "name": "Sample Lake Cabin for Eight (demo)",
+      "category": "lodging",
+      "description": "Placeholder cabin for the demo catalog.",
+      "unitPriceCents": 24000,
+      "unit": "night",
+      "capacity": 8,
+      "featured": true,
+      "keywords": ["cabin", "cottage", "house"]
+    },
+    {
+      "id": "sample-condo-room",
+      "name": "Sample Waterfront Condo Room (demo)",
+      "category": "lodging",
+      "description": "Placeholder condo room for the demo catalog.",
+      "unitPriceCents": 12900,
+      "unit": "night",
+      "capacity": 2,
+      "keywords": ["condo", "hotel", "room"]
+    },
+    {
+      "id": "sample-party-barge",
+      "name": "Sample Party Barge Rental (demo)",
+      "category": "boat",
+      "description": "Placeholder party barge for a group day on the water.",
+      "unitPriceCents": 89000,
+      "unit": "day",
+      "capacity": 14,
+      "featured": true,
+      "keywords": ["party boat", "party barge", "barge"]
+    },
+    {
+      "id": "sample-pontoon",
+      "name": "Sample Pontoon Day Rental (demo)",
+      "category": "boat",
+      "description": "Placeholder pontoon for a relaxed day on the water.",
+      "unitPriceCents": 42500,
+      "unit": "day",
+      "capacity": 10,
+      "keywords": ["pontoon"]
+    },
+    {
+      "id": "sample-jet-ski",
+      "name": "Sample Jet Ski Rental (demo)",
+      "category": "boat",
+      "description": "Placeholder jet ski for the demo catalog.",
+      "unitPriceCents": 18000,
+      "unit": "day",
+      "capacity": 2,
+      "keywords": ["jet ski", "jetski"]
+    },
+    {
+      "id": "sample-water-dinner",
+      "name": "Sample On-the-Water Dinner (demo)",
+      "category": "dining",
+      "description": "Placeholder seated dinner on the water, priced per person.",
+      "unitPriceCents": 4800,
+      "unit": "person",
+      "featured": true,
+      "keywords": ["dinner", "on the water", "restaurant"]
+    },
+    {
+      "id": "sample-lake-grill",
+      "name": "Sample Casual Lake Grill (demo)",
+      "category": "dining",
+      "description": "Placeholder casual meal, priced per person.",
+      "unitPriceCents": 2200,
+      "unit": "person",
+      "keywords": ["lunch", "grill", "breakfast", "brunch"]
+    },
+    {
+      "id": "sample-dockside-night",
+      "name": "Sample Dockside Night Out (demo)",
+      "category": "nightlife",
+      "description": "Placeholder night out, priced per person.",
+      "unitPriceCents": 3500,
+      "unit": "person",
+      "featured": true,
+      "keywords": ["bachelorette", "nightlife", "night out", "bar", "club", "dance"]
+    },
+    {
+      "id": "sample-fishing-morning",
+      "name": "Sample Guided Fishing Morning (demo)",
+      "category": "activity",
+      "description": "Placeholder fishing morning, priced per person.",
+      "unitPriceCents": 7900,
+      "unit": "person",
+      "featured": true,
+      "keywords": ["fishing"]
+    },
+    {
+      "id": "sample-kayak",
+      "name": "Sample Cove Kayak Rental (demo)",
+      "category": "activity",
+      "description": "Placeholder kayak rental.",
+      "unitPriceCents": 4000,
+      "unit": "each",
+      "keywords": ["kayak", "kayaking"]
+    },
+    {
+      "id": "sample-golf-round",
+      "name": "Sample Golf Round (demo)",
+      "category": "activity",
+      "description": "Placeholder round of golf, priced per person.",
+      "unitPriceCents": 6500,
+      "unit": "person",
+      "keywords": ["golf"]
+    },
+    {
+      "id": "sample-lake-shuttle",
+      "name": "Sample Lake Shuttle (demo)",
+      "category": "ride",
+      "description": "Placeholder group shuttle.",
+      "unitPriceCents": 12000,
+      "unit": "each",
+      "capacity": 8,
+      "featured": true,
+      "keywords": ["shuttle", "driver", "transport", "car service"]
+    },
+    {
+      "id": "sample-evening-event",
+      "name": "Sample Lake Evening Event (demo)",
+      "category": "event",
+      "description": "Placeholder evening event, priced per person.",
+      "unitPriceCents": 5500,
+      "unit": "person",
+      "featured": true,
+      "keywords": ["fireworks", "festival", "concert", "cruise"]
+    }
+  ]
+}

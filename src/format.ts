@@ -1,0 +1,28 @@
+import type { Category, Unit } from "./types";
+
+const usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
+
+export function formatUsd(cents: number): string {
+  return usd.format(cents / 100);
+}
+
+export const CATEGORY_LABEL: Record<Category, string> = {
+  lodging: "Stay",
+  boat: "Boat",
+  dining: "Dining",
+  activity: "Activity",
+  nightlife: "Nightlife",
+  ride: "Ride",
+  event: "Event",
+};
+
+export function unitLabel(unit: Unit): string {
+  if (unit === "person") return "per person";
+  if (unit === "each") return "each";
+  return `per ${unit}`;
+}
+
+export function capacityLabel(category: Category, capacity: number): string {
+  if (category === "lodging") return `Sleeps ${capacity}`;
+  return `Up to ${capacity}`;
+}
