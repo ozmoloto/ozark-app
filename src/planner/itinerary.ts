@@ -62,7 +62,12 @@ function dayFor(line: CartLine, query: string, labels: readonly string[]): numbe
 }
 
 function stopFrom(line: CartLine, part: DayPartName, continuation: boolean): PlanStop {
-  const notes = [continuation ? "Stay continues" : null, line.offSeasonReason, line.limited ? line.seasonalNote : null];
+  const notes = [
+    continuation ? "Stay continues" : null,
+    continuation ? null : line.fitNote,
+    continuation ? null : line.offSeasonReason,
+    line.limited ? line.seasonalNote : null,
+  ];
   return {
     offeringId: line.offeringId,
     name: line.name,

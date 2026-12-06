@@ -14,6 +14,7 @@ export interface TripPlan {
   tripDays: number;
   month: number | null;
   year: number | null;
+  monthAssumed: boolean;
   budgetCents: number | null;
   dayPlans: PlanDay[];
   lines: CartLine[];
@@ -47,9 +48,17 @@ const MONTH_NAMES = [
 
 function summaryFor(signals: RequestSignals): string {
   const bits: string[] = [];
-  if (signals.partySize) bits.push(`Party of ${signals.partySize}`);
+  if (signals.adults !== null && signals.kids !== null) {
+    bits.push(`${signals.adults} adults and ${signals.kids} kids`);
+  } else if (signals.partySize) {
+    bits.push(`Party of ${signals.partySize}`);
+  }
+  if (signals.ageMin !== null && signals.ageMax !== null) bits.push(`ages ${signals.ageMin}–${signals.ageMax}`);
   bits.push(signals.nights === 1 ? "1 night" : `${signals.nights} nights`);
-  if (signals.month && signals.year) bits.push(`${MONTH_NAMES[signals.month - 1]} ${signals.year}`);
+  if (signals.month && signals.year) {
+    const when = `${MONTH_NAMES[signals.month - 1]} ${signals.year}`;
+    bits.push(signals.monthAssumed ? `Dates not named, so this plan uses ${when}` : when);
+  }
   if (signals.dayLabels.length > 0) bits.push(signals.dayLabels.join(" · "));
   return bits.join(" · ");
 }
@@ -70,6 +79,7 @@ export function planTrip(query: string, catalog: readonly Offering[]): TripPlan 
     tripDays: signals.tripDays,
     month: signals.month,
     year: signals.year,
+    monthAssumed: signals.monthAssumed,
     budgetCents: signals.budgetCents,
     dayPlans: groupItinerary(query, lines, signals),
     lines,

@@ -41,6 +41,10 @@ The production build includes a web app manifest, icons, and a service worker. U
 
 After the first load, the service worker caches the app shell so the installed app can open offline. Planning uses the catalog shipped with the app, so a built plan does not need a network. The demo request also stays on the device.
 
+The page document is loaded from the network when the phone is online, and the cached copy is used only if that request fails. When a new service worker takes over, the open page reloads once. If a second update arrives in the same visit, the page shows **New version, tap to update**.
+
+A request that does not name a month is planned for December 2026, the month the catalog was checked, and the plan says so. Summer-only stops are marked off-season, and an open stop is chosen when the request did not name a closed one.
+
 ## Listings
 
 `src/data/offerings.json` holds the catalog. `demo` is `false`. Every row has a name, category, town or area, a lake mile marker when a source published one, a short description, a `sourceUrl`, and `verifiedOn` of `2026-12-06`. The app refuses to boot if those checks fail, if a row still looks like a placeholder, or if a price is present without a source URL.
@@ -81,6 +85,8 @@ Read the `check` lines. Update the row from the page, or delete it if the busine
 The text box submits a plain sentence. The app calls `createPlanner()` in `src/planner/keywordPlanner.ts`. That planner runs in the browser. It parses party size, nights, named days, a month, and a budget, then `src/match.ts` picks catalog rows. Specific words (“party barge”, “kayak”, “waterfront dinner”) beat a generic category word. Two activities in one sentence can both be included when they match different keywords. A party barge is a boat, not a night out.
 
 `groupItinerary` in `src/planner/itinerary.ts` places each stop in morning, afternoon, or evening across the days the sentence named. The itemized list sits under the plan. Lines with a known price have subtotals. Lines without one say “quote needed” and are left out of the total, with the note “Total of known prices; X items need a quote.”
+
+A party written as “2 adults and 3 kids” is five people. Ages such as “7 to 15” are read too. A stay with no published sleep count says “Confirm it sleeps 5.” A stay whose published capacity is smaller than the party is left out.
 
 `src/match.ts` still exposes the older matcher seam:
 

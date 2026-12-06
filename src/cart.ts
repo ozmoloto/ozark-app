@@ -90,10 +90,19 @@ const EMPTY_SIGNALS: PriceContext = {
   weekendRate: false,
 };
 
+export function lodgingFitNote(
+  offering: Pick<Offering, "category" | "capacity">,
+  partySize: number | null | undefined,
+): string | null {
+  if (offering.category !== "lodging" || partySize == null) return null;
+  if (offering.capacity === undefined) return `Confirm it sleeps ${partySize}.`;
+  return null;
+}
+
 export function toCartLines(
   matches: readonly MatchLine[],
   catalog: readonly Offering[],
-  signals: PriceContext = EMPTY_SIGNALS,
+  signals: PriceContext & { partySize?: number | null } = EMPTY_SIGNALS,
 ): CartLine[] {
   const byId = new Map(catalog.map((offering) => [offering.id, offering]));
   const lines: CartLine[] = [];
@@ -122,6 +131,7 @@ export function toCartLines(
       offSeason: season.off,
       offSeasonReason: season.reason,
       limited: offering.limited,
+      fitNote: lodgingFitNote(offering, signals.partySize),
     };
     if (offering.capacity !== undefined) line.capacity = offering.capacity;
     lines.push(line);

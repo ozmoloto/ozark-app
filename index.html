@@ -18,6 +18,25 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      (function () {
+        if (!("serviceWorker" in navigator)) return;
+        var key = "ozark-sw-reload";
+        window.addEventListener("load", function () {
+          window.setTimeout(function () {
+            sessionStorage.removeItem(key);
+          }, 4000);
+          navigator.serviceWorker.getRegistration().then(function (registration) {
+            if (registration) registration.update();
+          });
+        });
+        navigator.serviceWorker.addEventListener("controllerchange", function () {
+          if (sessionStorage.getItem(key) === "1") return;
+          sessionStorage.setItem(key, "1");
+          window.location.reload();
+        });
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

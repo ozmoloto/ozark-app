@@ -172,7 +172,8 @@
       "keywords": [
         "cabin",
         "cottage",
-        "resort"
+        "resort",
+        "family"
       ]
     },
     {
@@ -285,7 +286,8 @@
       "keywords": [
         "cabin",
         "cottage",
-        "rv"
+        "rv",
+        "family"
       ]
     },
     {
@@ -1490,10 +1492,10 @@
       "priceKind": "exact",
       "priceNote": null,
       "rates": null,
-      "seasonalNote": null,
+      "seasonalNote": "The track page says hours depend on the weather and it wants the temperature above 50 degrees.",
       "closedMonths": null,
       "reopenOn": null,
-      "winterCaution": false,
+      "winterCaution": true,
       "limited": false,
       "verifiedOn": "2026-12-06",
       "featured": false,

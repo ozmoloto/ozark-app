@@ -40,8 +40,23 @@ export default defineConfig({
               ],
             },
             workbox: {
-              globPatterns: ["**/*.{js,css,html,svg,png,ico,webmanifest}"],
-              navigateFallback: "index.html",
+              // Hashed JS and CSS stay in the precache. index.html is NetworkFirst
+              // below so a phone does not keep serving the previous document.
+              globPatterns: ["**/*.{js,css,svg,png,ico,webmanifest}"],
+              navigateFallback: undefined,
+              cleanupOutdatedCaches: true,
+              skipWaiting: true,
+              clientsClaim: true,
+              runtimeCaching: [
+                {
+                  urlPattern: /\/ozark-app\/?(?:index\.html)?(?:\?.*)?$/,
+                  handler: "NetworkFirst",
+                  options: {
+                    cacheName: "html-pages",
+                    expiration: { maxEntries: 4, maxAgeSeconds: 7 * 24 * 60 * 60 },
+                  },
+                },
+              ],
             },
           }),
         ]),

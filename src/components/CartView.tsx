@@ -56,6 +56,7 @@ export function CartView({
                   {line.description}
                   {line.capacity ? ` ${capacityLabel(line.category, line.capacity)}.` : ""}
                 </p>
+                {line.fitNote ? <p className="season-note">{line.fitNote}</p> : null}
                 {line.seasonalNote ? <p className="season-note">{line.seasonalNote}</p> : null}
                 {line.offSeason ? <p className="season-note">Off-season for the dates in this request.</p> : null}
                 <div className="line-bottom">

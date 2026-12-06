@@ -97,4 +97,6 @@ export interface CartLine {
   offSeason: boolean;
   offSeasonReason: string | null;
   limited: boolean;
+  /** Shown when a stay has no published sleep count for this party. */
+  fitNote: string | null;
 }
