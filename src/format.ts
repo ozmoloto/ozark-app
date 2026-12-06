@@ -6,6 +6,17 @@ export function formatUsd(cents: number): string {
   return usd.format(cents / 100);
 }
 
+/** $16.00 becomes $16. A price with cents keeps them. */
+export function formatUsdCompact(cents: number): string {
+  const text = formatUsd(cents);
+  return text.endsWith(".00") ? text.slice(0, -3) : text;
+}
+
+export function formatUsdSpan(minCents: number, maxCents: number): string {
+  if (minCents === maxCents) return formatUsdCompact(minCents);
+  return `${formatUsdCompact(minCents)}–${formatUsdCompact(maxCents)}`;
+}
+
 export const CATEGORY_LABEL: Record<Category, string> = {
   lodging: "Stay",
   boat: "Boat",

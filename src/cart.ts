@@ -1,3 +1,4 @@
+import { quoteAges, type PartyAges } from "./agePrice";
 import type { CartLine, MatchLine, Offering, PriceContext, PriceKind } from "./types";
 import { isOffSeason } from "./planner/season";
 
@@ -20,28 +21,57 @@ export function lineSubtotalCents(unitPriceCents: number | null, quantity: numbe
   return unitPriceCents * quantity;
 }
 
+export function lineCharge(line: {
+  unitPriceCents: number | null;
+  quantity: number;
+  chargeMinCents?: number | null;
+  chargeMaxCents?: number | null;
+}): { min: number; max: number } | null {
+  if (line.chargeMinCents != null && line.chargeMaxCents != null) {
+    return { min: line.chargeMinCents, max: line.chargeMaxCents };
+  }
+  const subtotal = lineSubtotalCents(line.unitPriceCents, line.quantity);
+  if (subtotal === null) return null;
+  return { min: subtotal, max: subtotal };
+}
+
 export function cartTotalCents(
-  lines: readonly { unitPriceCents: number | null; quantity: number }[],
+  lines: readonly { unitPriceCents: number | null; quantity: number; chargeMinCents?: number | null }[],
 ): number {
-  return lines.reduce((sum, line) => sum + (lineSubtotalCents(line.unitPriceCents, line.quantity) ?? 0), 0);
+  return lines.reduce((sum, line) => sum + (lineCharge(line)?.min ?? 0), 0);
 }
 
 export interface CartSummary {
   knownCents: number;
+  knownMaxCents: number;
   quoteCount: number;
   startingCount: number;
 }
 
 export function cartSummary(
-  lines: readonly { unitPriceCents: number | null; quantity: number; priceKind?: PriceKind | null }[],
+  lines: readonly {
+    unitPriceCents: number | null;
+    quantity: number;
+    priceKind?: PriceKind | null;
+    chargeMinCents?: number | null;
+    chargeMaxCents?: number | null;
+  }[],
 ): CartSummary {
+  let knownCents = 0;
+  let knownMaxCents = 0;
   let quoteCount = 0;
   let startingCount = 0;
   for (const line of lines) {
-    if (line.unitPriceCents === null) quoteCount += 1;
-    else if (line.priceKind === "starting") startingCount += 1;
+    const charge = lineCharge(line);
+    if (!charge) {
+      quoteCount += 1;
+      continue;
+    }
+    knownCents += charge.min;
+    knownMaxCents += charge.max;
+    if (line.priceKind === "starting" && charge.min === charge.max) startingCount += 1;
   }
-  return { knownCents: cartTotalCents(lines), quoteCount, startingCount };
+  return { knownCents, knownMaxCents, quoteCount, startingCount };
 }
 
 export function setLineQuantity<T extends { offeringId: string; quantity: number }>(
@@ -84,11 +114,29 @@ export function resolvePrice(offering: Offering, signals: PriceContext): Resolve
   return { cents: offering.unitPriceCents, label: offering.priceLabel, kind: offering.priceKind };
 }
 
-const EMPTY_SIGNALS: PriceContext = {
+const EMPTY_SIGNALS: PriceContext & PartyAges = {
   month: null,
   year: null,
   weekendRate: false,
+  adults: null,
+  kids: null,
+  ageMin: null,
+  ageMax: null,
+  childAges: null,
 };
+
+export function repriceChildAges(
+  lines: readonly CartLine[],
+  catalog: readonly Offering[],
+  signals: PriceContext & Partial<PartyAges> & { partySize?: number | null },
+  childAges: readonly (number | null)[],
+): CartLine[] {
+  return toCartLines(
+    lines.map((line) => ({ offeringId: line.offeringId, quantity: line.quantity })),
+    catalog,
+    { ...signals, childAges },
+  );
+}
 
 export function lodgingFitNote(
   offering: Pick<Offering, "category" | "capacity">,
@@ -102,7 +150,7 @@ export function lodgingFitNote(
 export function toCartLines(
   matches: readonly MatchLine[],
   catalog: readonly Offering[],
-  signals: PriceContext & { partySize?: number | null } = EMPTY_SIGNALS,
+  signals: PriceContext & Partial<PartyAges> & { partySize?: number | null } = EMPTY_SIGNALS,
 ): CartLine[] {
   const byId = new Map(catalog.map((offering) => [offering.id, offering]));
   const lines: CartLine[] = [];
@@ -132,7 +180,31 @@ export function toCartLines(
       offSeasonReason: season.reason,
       limited: offering.limited,
       fitNote: lodgingFitNote(offering, signals.partySize),
+      tierSlices: null,
+      chargeMinCents: null,
+      chargeMaxCents: null,
+      tierNote: null,
+      agePrompt: null,
     };
+    const ages = quoteAges(offering, price.cents, {
+      adults: signals.adults ?? null,
+      kids: signals.kids ?? null,
+      ageMin: signals.ageMin ?? null,
+      ageMax: signals.ageMax ?? null,
+      childAges: signals.childAges ?? null,
+    });
+    if (ages && ages.mode !== "unpriced") {
+      line.tierSlices = ages.slices;
+      line.chargeMinCents = ages.minCents;
+      line.chargeMaxCents = ages.maxCents;
+      line.tierNote = ages.note;
+      line.agePrompt = ages.prompt;
+    } else if (ages?.mode === "unpriced") {
+      line.unitPriceCents = null;
+      line.priceKind = null;
+      line.tierNote = ages.note;
+      line.agePrompt = ages.prompt;
+    }
     if (offering.capacity !== undefined) line.capacity = offering.capacity;
     lines.push(line);
   }

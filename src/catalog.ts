@@ -1,5 +1,16 @@
 import raw from "./data/offerings.json";
-import { CATEGORIES, UNITS, type Category, type Offering, type PriceKind, type RateBand, type Unit } from "./types";
+import {
+  AGE_TIER_NAMES,
+  CATEGORIES,
+  UNITS,
+  type AgeTier,
+  type AgeTierName,
+  type Category,
+  type Offering,
+  type PriceKind,
+  type RateBand,
+  type Unit,
+} from "./types";
 
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
@@ -155,6 +166,7 @@ function parseOffering(value: unknown, index: number): Offering {
   if (typeof value.limited !== "boolean") throw new Error(`${id} limited must be boolean`);
   const seasonalNote = optionalString(value.seasonalNote);
   const priceNote = optionalString(value.priceNote);
+  const ageTiers = parseAgeTiers(value.ageTiers, id);
 
   const offering: Offering = {
     id,
@@ -178,6 +190,7 @@ function parseOffering(value: unknown, index: number): Offering {
     winterCaution: value.winterCaution,
     limited: value.limited,
     keywords,
+    ageTiers,
   };
   if (value.capacity !== undefined) {
     if (!Number.isInteger(value.capacity) || (value.capacity as number) < 1) {
@@ -190,6 +203,65 @@ function parseOffering(value: unknown, index: number): Offering {
     offering.featured = value.featured;
   }
   return offering;
+}
+
+function parseAgeBound(value: unknown, id: string, field: string): number | null {
+  if (value === null || value === undefined) return null;
+  if (!Number.isInteger(value) || (value as number) < 0 || (value as number) > 120) {
+    throw new Error(`${id} ${field} must be an age from 0 to 120 or null`);
+  }
+  return value as number;
+}
+
+function parseAgeTiers(value: unknown, id: string): AgeTier[] | null {
+  if (value === null || value === undefined) return null;
+  if (!Array.isArray(value) || value.length === 0) throw new Error(`${id} ageTiers must list at least one tier`);
+  return value.map((tier) => {
+    if (!isRecord(tier)) throw new Error(`${id} has a bad age tier`);
+    if (typeof tier.name !== "string" || !AGE_TIER_NAMES.includes(tier.name as AgeTierName)) {
+      throw new Error(`${id} has an unknown age tier`);
+    }
+    const label = optionalString(tier.label);
+    if (!label) throw new Error(`${id} age tier needs a label`);
+    const minAge = parseAgeBound(tier.minAge, id, "minAge");
+    const maxAge = parseAgeBound(tier.maxAge, id, "maxAge");
+    if (minAge !== null && maxAge !== null && minAge > maxAge) {
+      throw new Error(`${id} age tier has a reversed age span`);
+    }
+    let priceCents: number | null = null;
+    if (tier.priceCents !== null && tier.priceCents !== undefined) {
+      if (!Number.isInteger(tier.priceCents) || (tier.priceCents as number) < 0) {
+        throw new Error(`${id} age tier price must be a non-negative integer or null`);
+      }
+      priceCents = tier.priceCents as number;
+    }
+    let fractionOfAdult: number | null = null;
+    if (tier.fractionOfAdult !== null && tier.fractionOfAdult !== undefined) {
+      if (typeof tier.fractionOfAdult !== "number" || tier.fractionOfAdult <= 0 || tier.fractionOfAdult > 1) {
+        throw new Error(`${id} age tier fraction must be between 0 and 1`);
+      }
+      fractionOfAdult = tier.fractionOfAdult;
+    }
+    let minimumCents: number | null = null;
+    if (tier.minimumCents !== null && tier.minimumCents !== undefined) {
+      if (!Number.isInteger(tier.minimumCents) || (tier.minimumCents as number) < 0) {
+        throw new Error(`${id} age tier minimum must be a non-negative integer`);
+      }
+      minimumCents = tier.minimumCents as number;
+    }
+    if (priceCents === null && fractionOfAdult === null && tier.name !== "adult") {
+      throw new Error(`${id} age tier needs a published price`);
+    }
+    return {
+      name: tier.name as AgeTierName,
+      label,
+      minAge,
+      maxAge,
+      priceCents,
+      fractionOfAdult,
+      minimumCents,
+    };
+  });
 }
 
 export function parseCatalog(data: unknown): { notice: string; offerings: Offering[] } {

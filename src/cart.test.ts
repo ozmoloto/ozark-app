@@ -24,6 +24,7 @@ const sample: Offering = {
   winterCaution: false,
   limited: false,
   keywords: ["boat"],
+  ageTiers: null,
   capacity: 4,
 };
 
@@ -71,7 +72,7 @@ describe("cartSummary", () => {
         { unitPriceCents: null, quantity: 2, priceKind: null },
         { unitPriceCents: null, quantity: 1, priceKind: null },
       ]),
-    ).toEqual({ knownCents: 85000, quoteCount: 2, startingCount: 1 });
+    ).toEqual({ knownCents: 85000, knownMaxCents: 85000, quoteCount: 2, startingCount: 1 });
   });
 });
 
