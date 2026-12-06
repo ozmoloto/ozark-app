@@ -248,6 +248,7 @@ export function parseParty(query: string): PartyCounts {
   else if (kids !== null) partySize = kids;
   else {
     const patterns = [
+      /\b(\d{1,2})\s+(?:rowdy\s+)?(?:guys?|men|dudes|buddies)\b/,
       /\b(?:party of|group of)\s+(\d{1,2})\b/,
       /\b(\d{1,2})\s*(?:people|guests|pax|of us)\b/,
       /\bfor\s+(\d{1,2})\b(?!\s*nights?\b)(?!\s*days?\b)(?!\s*hours?\b)(?!\s*adults?\b)(?!\s*kids?\b)(?!\s*children\b)/,
@@ -385,6 +386,93 @@ function tooSmallToSleep(offering: Offering, partySize: number | null): boolean 
   );
 }
 
+function tooSmallToCarry(offering: Offering, partySize: number | null): boolean {
+  return (
+    offering.category === "ride" &&
+    partySize !== null &&
+    offering.capacity !== undefined &&
+    offering.capacity < partySize
+  );
+}
+
+function hasKeyword(offering: Offering, word: string): boolean {
+  return offering.keywords.some((keyword) => normalize(keyword) === word);
+}
+
+/** Strip order, then Osage Beach waterfront, then the optional clubs. */
+const NIGHT_ROUTE = [
+  "roxies-roadhouse",
+  "santa-monkey",
+  "dog-days",
+  "backwater-jacks",
+  "club-gq",
+  "flirt",
+] as const;
+
+function routeIndex(offering: Offering): number {
+  const index = NIGHT_ROUTE.indexOf(offering.id as (typeof NIGHT_ROUTE)[number]);
+  return index < 0 ? NIGHT_ROUTE.length : index;
+}
+
+function nightOut(query: string): boolean {
+  if (/\b(rowdy|booze|drinks|nightlife|women|ladies|bachelor|bachelors)\b/.test(query)) return true;
+  if (
+    query.includes("paint the town") ||
+    query.includes("bar crawl") ||
+    query.includes("guys night") ||
+    query.includes("night out")
+  ) {
+    return true;
+  }
+  return /\bbars\b/.test(query);
+}
+
+function wantsCrowd(query: string): boolean {
+  return /\b(women|ladies|dance|dancing)\b/.test(query);
+}
+
+function socialSpot(offering: Offering): boolean {
+  const blob = offering.keywords.map((keyword) => normalize(keyword)).join(" ");
+  return /\b(dance|dj|crowd)\b/.test(blob);
+}
+
+function nightStopRank(offering: Offering | undefined): number {
+  if (!offering) return 9;
+  if (offering.category === "ride") return 0;
+  if (hasKeyword(offering, "optional")) return 2;
+  return 1;
+}
+
+function pickNightVenues(pool: readonly Offering[], signals: RequestSignals, query: string): Offering[] {
+  const bars = pool.filter((offering) => hasKeyword(offering, "crawl"));
+  const optional = pool.filter((offering) => hasKeyword(offering, "optional"));
+  const crowd = wantsCrowd(query);
+  const ranked = [...bars].sort((left, right) => {
+    const open = Number(blocked(left, signals)) - Number(blocked(right, signals));
+    if (open !== 0) return open;
+    if (crowd) {
+      const social = Number(socialSpot(right)) - Number(socialSpot(left));
+      if (social !== 0) return social;
+    }
+    return routeIndex(left) - routeIndex(right);
+  });
+  const chosen: Offering[] = [];
+  for (const offering of ranked.filter((item) => !blocked(item, signals))) {
+    if (chosen.length >= 4) break;
+    chosen.push(offering);
+  }
+  for (const offering of ranked.filter((item) => blocked(item, signals))) {
+    if (chosen.length >= 5) break;
+    chosen.push(offering);
+  }
+  const extras = [...optional].sort((left, right) => routeIndex(left) - routeIndex(right));
+  for (const offering of extras) {
+    if (chosen.filter((item) => hasKeyword(item, "optional")).length >= 2) break;
+    if (!chosen.includes(offering)) chosen.push(offering);
+  }
+  return chosen;
+}
+
 function kidOuting(query: string): boolean {
   return /\b(kids?|children|child)\b/.test(query);
 }
@@ -474,7 +562,10 @@ export function matchKeyword(query: string, catalog: readonly Offering[]): Match
 
   for (const category of CATEGORIES) {
     const pool = catalog.filter(
-      (offering) => offering.category === category && !tooSmallToSleep(offering, signals.partySize),
+      (offering) =>
+        offering.category === category &&
+        !tooSmallToSleep(offering, signals.partySize) &&
+        !tooSmallToCarry(offering, signals.partySize),
     );
     const ranked = pool
       .map((offering, index) => ({ offering, index, score: keywordScore(normalized, offering) }))
@@ -488,7 +579,9 @@ export function matchKeyword(query: string, catalog: readonly Offering[]): Match
       });
 
     let chosen: Offering[] = [];
-    if (ranked.length > 0) {
+    if (category === "nightlife" && nightOut(normalized)) {
+      chosen = pickNightVenues(pool, signals, normalized);
+    } else if (ranked.length > 0) {
       const first = ranked[0]?.offering;
       if (first) {
         chosen = [first];
@@ -507,6 +600,11 @@ export function matchKeyword(query: string, catalog: readonly Offering[]): Match
     for (const offering of chosen) {
       lines.push({ offeringId: offering.id, quantity: quantityFor(offering, signals) });
     }
+  }
+
+  if (nightOut(normalized)) {
+    const byId = new Map(catalog.map((offering) => [offering.id, offering]));
+    lines.sort((left, right) => nightStopRank(byId.get(left.offeringId)) - nightStopRank(byId.get(right.offeringId)));
   }
 
   return lines;
