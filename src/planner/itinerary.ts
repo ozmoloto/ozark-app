@@ -31,7 +31,9 @@ function partFor(line: CartLine, query: string): DayPartName {
     case "marina":
       return "afternoon";
     case "ride":
-      return /bachelorette|nightlife|bar|night/.test(asked) ? "evening" : "afternoon";
+      return /bachelorette|nightlife|bar|night|booze|rowdy|paint the town|bar crawl|guys night/.test(asked)
+        ? "evening"
+        : "afternoon";
     case "event":
       if (/shootout|race/.test(blob)) return "morning";
       if (/music|night|fireworks|new year|cruise/.test(blob)) return "evening";

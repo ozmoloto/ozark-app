@@ -147,6 +147,22 @@ export function lodgingFitNote(
   return null;
 }
 
+export function stopFitNote(
+  offering: Pick<Offering, "category" | "capacity" | "keywords">,
+  partySize: number | null | undefined,
+): string | null {
+  const lodging = lodgingFitNote(offering, partySize);
+  if (lodging) return lodging;
+  if (offering.category === "ride" && partySize != null) {
+    if (offering.capacity === undefined) return `Confirm it seats ${partySize}.`;
+    if (offering.capacity >= partySize) return `Seats ${offering.capacity}, which covers a group of ${partySize}.`;
+  }
+  if (offering.keywords.some((keyword) => keyword.trim().toLowerCase() === "optional")) {
+    return "Optional 21+ stop. Cover: quote needed.";
+  }
+  return null;
+}
+
 export function toCartLines(
   matches: readonly MatchLine[],
   catalog: readonly Offering[],
@@ -179,7 +195,7 @@ export function toCartLines(
       offSeason: season.off,
       offSeasonReason: season.reason,
       limited: offering.limited,
-      fitNote: lodgingFitNote(offering, signals.partySize),
+      fitNote: stopFitNote(offering, signals.partySize),
       tierSlices: null,
       chargeMinCents: null,
       chargeMaxCents: null,

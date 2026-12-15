@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { offerings } from "./catalog";
 import { cartTotalCents } from "./cart";
-import { EXAMPLE_BACHELORETTE, EXAMPLE_FAMILY, EXAMPLE_FISHING, EXAMPLE_PONTOON } from "./examples";
+import { EXAMPLE_BACHELORETTE, EXAMPLE_FAMILY, EXAMPLE_FISHING, EXAMPLE_NIGHT_OUT, EXAMPLE_PONTOON } from "./examples";
 import { createMatcher, keywordTripMatcher, matchKeyword, parseParty, parseRequest } from "./match";
 import { repriceChildAges } from "./cart";
 import { planTrip } from "./planner/keywordPlanner";
@@ -74,6 +74,56 @@ describe("matchKeyword", () => {
 
   it("does not treat a party barge as nightlife", () => {
     expect(ids("party boat Saturday")).toEqual(["social-barge-tritoon"]);
+  });
+
+  it("plans a night out for 14 with open bars, a bus that seats them, and optional clubs", () => {
+    expect(parseRequest(EXAMPLE_NIGHT_OUT).partySize).toBe(14);
+    expect(parseRequest(EXAMPLE_NIGHT_OUT).month).toBe(12);
+    expect(parseRequest(EXAMPLE_NIGHT_OUT).monthAssumed).toBe(true);
+    const plan = planTrip(EXAMPLE_NIGHT_OUT, offerings);
+    expect(plan.lines.map((item) => item.offeringId)).toEqual([
+      "pink-patrol",
+      "roxies-roadhouse",
+      "santa-monkey",
+      "dog-days",
+      "backwater-jacks",
+      "club-gq",
+      "flirt",
+    ]);
+    const nightlife = plan.lines.filter((item) => item.category === "nightlife");
+    expect(nightlife.length).toBeGreaterThanOrEqual(3);
+    const ride = plan.lines.find((item) => item.category === "ride");
+    const seats = offerings.find((item) => item.id === ride?.offeringId)?.capacity ?? 0;
+    expect(seats).toBeGreaterThanOrEqual(14);
+    expect(ride?.quantity).toBe(1);
+    expect(ride?.fitNote).toBe("Seats 23, which covers a group of 14.");
+    expect(plan.lines.find((item) => item.offeringId === "santa-monkey")?.offSeason).toBe(false);
+    expect(plan.lines.find((item) => item.offeringId === "backwater-jacks")?.offSeason).toBe(true);
+    expect(plan.lines.find((item) => item.offeringId === "club-gq")).toMatchObject({
+      unitPriceCents: null,
+      fitNote: "Optional 21+ stop. Cover: quote needed.",
+    });
+    expect(plan.lines.find((item) => item.offeringId === "flirt")?.fitNote).toBe(
+      "Optional 21+ stop. Cover: quote needed.",
+    );
+    const evening = plan.dayPlans[0]?.parts.find((part) => part.part === "evening")?.stops.map((stop) => stop.offeringId);
+    expect(evening).toEqual([
+      "pink-patrol",
+      "roxies-roadhouse",
+      "santa-monkey",
+      "dog-days",
+      "backwater-jacks",
+      "club-gq",
+      "flirt",
+    ]);
+  });
+
+  it("plans a bar crawl as several nightlife stops and does not add a ride", () => {
+    expect(parseRequest("bar crawl on the strip for 6").partySize).toBe(6);
+    const plan = planTrip("bar crawl on the strip for 6", offerings);
+    expect(plan.lines.filter((item) => item.category === "nightlife").length).toBeGreaterThanOrEqual(3);
+    expect(plan.lines.some((item) => item.category === "ride")).toBe(false);
+    expect(plan.lines.map((item) => item.offeringId)).toContain("roxies-roadhouse");
   });
 
   it("pairs a fishing boat with a cabin", () => {

@@ -84,6 +84,8 @@ Read the `check` lines. Update the row from the page, or delete it if the busine
 
 The text box submits a plain sentence. The app calls `createPlanner()` in `src/planner/keywordPlanner.ts`. That planner runs in the browser. It parses party size, nights, named days, a month, and a budget, then `src/match.ts` picks catalog rows. Specific words (“party barge”, “kayak”, “waterfront dinner”) beat a generic category word. Two activities in one sentence can both be included when they match different keywords. A party barge is a boat, not a night out.
 
+A guys’ night (“14 rowdy guys”, “paint the town”, “booze”, “bar crawl”) is read as a night out. The party size includes “14 rowdy guys.” The plan adds one ride whose published capacity covers the group, then three to five bars in strip order, keeping a waterfront stop that is closed for the season and marking it off-season. Club GQ on the Strip and Flirt are optional 21+ stops after the bars. Cover and hours stay “quote needed” or “confirm hours” when the source page did not print them. A bachelorette weekend still picks Dog Days only.
+
 `groupItinerary` in `src/planner/itinerary.ts` places each stop in morning, afternoon, or evening across the days the sentence named. The itemized list sits under the plan. Lines with a known price have subtotals. Lines without one say “quote needed” and are left out of the total, with the note “Total of known prices; X items need a quote.”
 
 A party written as “2 adults and 3 kids” is five people. Ages such as “7 to 15” are read too. A stay with no published sleep count says “Confirm it sleeps 5.” A stay whose published capacity is smaller than the party is left out.
