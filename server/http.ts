@@ -7,6 +7,7 @@ import {
   counts,
   exportDatabase,
   importDatabase,
+  findCatalogOffering,
   loadOfferings,
   offeringJson,
   planFromCatalog,
@@ -164,7 +165,7 @@ export async function handleRequest(ctx: AppContext, request: Request): Promise<
           id: row.vendorId,
           name: row.name,
           category: row.category,
-          source_url: row.sourceUrl,
+          source_url: /^https?:\/\//i.test(row.sourceUrl) ? row.sourceUrl : null,
           last_checked: row.lastChecked,
           stale: row.stale === true,
           verification_status: row.verificationStatus,
@@ -184,16 +185,30 @@ export async function handleRequest(ctx: AppContext, request: Request): Promise<
     const vendorMatch = pathname.match(/^\/v1\/vendors\/([^/]+)$/);
     if (vendorMatch && request.method === "GET") {
       const id = decodeURIComponent(vendorMatch[1] ?? "");
-      const rows = publicOfferings(ctx.offerings).filter((row) => row.vendorId === id || row.id === id);
-      if (rows.length === 0) return cors(json({ error: "Not found" }, 404));
-      return cors(json({ vendorId: rows[0]?.vendorId, offerings: rows.map(offeringJson) }));
+      const found = findCatalogOffering(ctx.offerings, id);
+      if (!found) return cors(json({ error: "Not found" }, 404));
+      const rows = ctx.offerings.filter((row) => row.vendorId === found.offering.vendorId);
+      return cors(
+        json({
+          vendorId: found.offering.vendorId,
+          redirected_from: found.redirectedFrom,
+          same_vendor_as: found.offering.sameVendorAs,
+          offerings: rows.map(offeringJson),
+        }),
+      );
     }
     const offeringMatch = pathname.match(/^\/v1\/offerings\/([^/]+)$/);
     if (offeringMatch && request.method === "GET") {
       const id = decodeURIComponent(offeringMatch[1] ?? "");
-      const row = publicOfferings(ctx.offerings).find((item) => item.id === id);
-      if (!row) return cors(json({ error: "Not found" }, 404));
-      return cors(json(offeringJson(row)));
+      const found = findCatalogOffering(ctx.offerings, id);
+      if (!found) return cors(json({ error: "Not found" }, 404));
+      return cors(
+        json({
+          ...offeringJson(found.offering),
+          redirected_from: found.redirectedFrom,
+          same_vendor_as: found.offering.sameVendorAs,
+        }),
+      );
     }
     if (pathname === "/v1/plan" && request.method === "POST") {
       const body = (await request.json()) as unknown;

@@ -63,10 +63,16 @@ export function CartView({
                   <p className="season-note">Capacity unconfirmed. This plan does not claim it fits the group.</p>
                 ) : null}
                 <p className="unit">
-                  Source:{" "}
-                  <a href={line.sourceUrl} rel="noreferrer">
-                    {line.sourceUrl}
-                  </a>
+                  {/^https?:\/\//i.test(line.sourceUrl) ? (
+                    <>
+                      Source:{" "}
+                      <a href={line.sourceUrl} rel="noreferrer">
+                        {line.sourceUrl}
+                      </a>
+                    </>
+                  ) : (
+                    "Source: Call to confirm. No source page is published."
+                  )}
                   {line.lastChecked ? ` · Checked ${line.lastChecked}` : " · Call to confirm the check date"}
                 </p>
                 {line.hoursText ? <p className="season-note">{line.hoursText}</p> : null}
@@ -114,10 +120,17 @@ export function CartView({
                       <>
                         <p className="subtotal">Quote needed</p>
                         <p className="unit">
-                          Price: check with business.{" "}
-                          <a href={line.sourceUrl} rel="noreferrer">
-                            Listing
-                          </a>
+                          Price: check with business.
+                          {/^https?:\/\//i.test(line.sourceUrl) ? (
+                            <>
+                              {" "}
+                              <a href={line.sourceUrl} rel="noreferrer">
+                                Listing
+                              </a>
+                            </>
+                          ) : (
+                            " Call to confirm. No source page is published."
+                          )}
                         </p>
                       </>
                     ) : (

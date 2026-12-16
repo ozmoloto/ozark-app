@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import pg from "pg";
 
@@ -81,7 +81,13 @@ export async function openDatabase(databaseUrl: string | undefined, dataDir: str
 }
 
 export async function migrate(db: Db, root: string): Promise<void> {
-  const sql = readFileSync(path.join(root, "migrations", "001_init.sql"), "utf8");
-  await db.exec(sql);
-  await db.query("INSERT INTO schema_migrations (id) VALUES ('001_init') ON CONFLICT DO NOTHING");
+  const dir = path.join(root, "migrations");
+  const files = readdirSync(dir)
+    .filter((name) => name.endsWith(".sql"))
+    .sort();
+  for (const file of files) {
+    await db.exec(readFileSync(path.join(dir, file), "utf8"));
+    const id = file.replace(/\.sql$/, "");
+    await db.query("INSERT INTO schema_migrations (id) VALUES ($1) ON CONFLICT DO NOTHING", [id]);
+  }
 }

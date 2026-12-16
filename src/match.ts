@@ -593,11 +593,13 @@ export function matchKeyword(query: string, catalog: readonly Offering[]): Match
       .map((offering, index) => ({ offering, index, score: keywordScore(normalized, offering) }))
       .filter((item) => item.score > 0)
       .sort((left, right) => {
+        const score = right.score - left.score;
+        if (score !== 0) return score;
         const open = Number(blocked(left.offering, signals)) - Number(blocked(right.offering, signals));
         if (open !== 0) return open;
         const sleep = sleepRank(left.offering, signals.partySize) - sleepRank(right.offering, signals.partySize);
         if (sleep !== 0) return sleep;
-        return right.score - left.score || left.index - right.index;
+        return left.index - right.index;
       });
 
     let chosen: Offering[] = [];

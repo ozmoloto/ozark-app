@@ -39,7 +39,10 @@
     "live_music_nights": "GDG: Wednesday Trivia Night at 6:30 PM (September–May). Outdoor tiki bar + sports HQ marketed in GDG p.23.",
     "seasonality": "year-round open claim; trivia Sep–May",
     "verification_status": "confirmed",
-    "verification_note": "Official homepage re-fetched: open 11:00 AM daily, 1263 Bagnell Dam Blvd, 573-964-5559. Close time and Wed trivia (GDG claim) not on site."
+    "verification_note": "Official homepage re-fetched: open 11:00 AM daily, 1263 Bagnell Dam Blvd, 573-964-5559. Close time and Wed trivia (GDG claim) not on site.",
+    "same_vendor_as": [
+      "eats--alley-cats-pizzeria"
+    ]
   },
   {
     "id": "backwater-jack-s",
@@ -84,7 +87,11 @@
     "live_music_nights": "unpublished on fetched official pages this pass (weekly drink/food specials published in GDG).",
     "seasonality": "Closed for the season as of 2026-12-15 (official site). Site says sushi is May–September.",
     "verification_status": "updated",
-    "verification_note": "Official site footer now shows Restaurant, Sushi and Level5 'Closed for the Season'; summer hours table no longer displayed. MM 17.7 and phone 573-348-6639 confirmed."
+    "verification_note": "Official site footer now shows Restaurant, Sushi and Level5 'Closed for the Season'; summer hours table no longer displayed. MM 17.7 and phone 573-348-6639 confirmed.",
+    "same_vendor_as": [
+      "eats--backwater-jack-s",
+      "live--backwater-jacks"
+    ]
   },
   {
     "id": "bear-bottom",
@@ -126,7 +133,12 @@
     "live_music_nights": "GDG: Booze N Bingo, karaoke and live music (advertising). Confirm current nights on bearbottomresort.com.",
     "seasonality": "Closed for the season as of 2026-12-15; reopening date not published (official site says 'See you in 2027').",
     "verification_status": "updated",
-    "verification_note": "Official site banner: 'CLOSED FOR THE SEASON! THANK YOU FOR A GREAT 2026 SEASON! SEE YOU IN 2027!' Waterslides, Black Bear Restaurant and Bear Den Pub all listed closed for the season. Summer hours table no longer displayed."
+    "verification_note": "Official site banner: 'CLOSED FOR THE SEASON! THANK YOU FOR A GREAT 2026 SEASON! SEE YOU IN 2027!' Waterslides, Black Bear Restaurant and Bear Den Pub all listed closed for the season. Summer hours table no longer displayed.",
+    "same_vendor_as": [
+      "eats--bear-bottom-resort-black-bear-restaurant-bear-den-pub-da-pub",
+      "live--bear-bottom",
+      "stays--bear-bottom-resort"
+    ]
   },
   {
     "id": "brick-house-gastropub",
@@ -168,7 +180,10 @@
     "live_music_nights": "Official marketing: live entertainment (no fixed weekly calendar captured this pass). High-level only.",
     "seasonality": "year-round",
     "verification_status": "updated",
-    "verification_note": "Official site confirms 7 days 11:00am–12:00am, weekend breakfast from 9:00am, 573-693-9775. Fixed location.road (was 'MO 65049') to 1333 Bagnell Dam Boulevard per official site. Eats and Nights hours now agree."
+    "verification_note": "Official site confirms 7 days 11:00am–12:00am, weekend breakfast from 9:00am, 573-693-9775. Fixed location.road (was 'MO 65049') to 1333 Bagnell Dam Boulevard per official site. Eats and Nights hours now agree.",
+    "same_vendor_as": [
+      "eats--brick-house-gastropub"
+    ]
   },
   {
     "id": "bulldogs-beachhouse",
@@ -210,7 +225,10 @@
     "live_music_nights": "GDG: live music (advertising). Reviews on official site mention live band. Confirm current nights on site/social.",
     "seasonality": "Official hours table is the current (winter) schedule; no seasonal statement on site.",
     "verification_status": "updated",
-    "verification_note": "Official site hours changed: now Thu–Sun only, Mon–Wed closed (prior record said Fri–Sat 11–1, Sun–Thu 11–11). MM 33 is not stated on the official site; kept from prior catalog, not re-verified."
+    "verification_note": "Official site hours changed: now Thu–Sun only, Mon–Wed closed (prior record said Fri–Sat 11–1, Sun–Thu 11–11). MM 33 is not stated on the official site; kept from prior catalog, not re-verified.",
+    "same_vendor_as": [
+      "live--bulldogs-beachhouse"
+    ]
   },
   {
     "id": "casablanca",
@@ -252,7 +270,11 @@
     "live_music_nights": "Official: live entertainment / music schedule page promoted. High-level only.",
     "seasonality": "Open year-round per official site; closed Thanksgiving, Christmas Eve and Christmas Day.",
     "verification_status": "updated",
-    "verification_note": "Official site hours changed: restaurant closes 9 PM Mon–Wed, 11 PM Thu–Sun (prior: 9 PM weekdays / midnight weekends). Closed Thanksgiving, Christmas Eve, Christmas Day. Eats record still shows the old midnight weekend close; used the official site."
+    "verification_note": "Official site hours changed: restaurant closes 9 PM Mon–Wed, 11 PM Thu–Sun (prior: 9 PM weekdays / midnight weekends). Closed Thanksgiving, Christmas Eve, Christmas Day. Eats record still shows the old midnight weekend close; used the official site.",
+    "same_vendor_as": [
+      "eats--casablanca-pub-grill",
+      "live--casablanca-pub-grill"
+    ]
   },
   {
     "id": "club-byrde",
@@ -297,7 +319,11 @@
     "live_music_nights": "GDG 2026 p.139 nightlife ad (OCR): Tue Karaoke Night 8 PM; Wed Ladies Night; Thu Throwback Thurs; Fri–Sat dance/DJ programming; Sun Sunday Funday open session — advertising claim. Official Marty Byrde’s site markets Music · DJs · Themed Nights / Live Events Nightly.",
     "seasonality": "unknown",
     "verification_status": "unconfirmed",
-    "verification_note": "martybyrde.com does not publish Club Byrde separately (no hours, nights or cover); only the GDG 2026 p.139 ad names it. Same address/phone as Marty Byrde's. Parent-site hours conflict persists (see marty-byrdes)."
+    "verification_note": "martybyrde.com does not publish Club Byrde separately (no hours, nights or cover); only the GDG 2026 p.139 ad names it. Same address/phone as Marty Byrde's. Parent-site hours conflict persists (see marty-byrdes).",
+    "same_vendor_as": [
+      "eats--marty-byrdes",
+      "live--marty-byrdes"
+    ]
   },
   {
     "id": "coconuts",
@@ -339,7 +365,11 @@
     "live_music_nights": "unpublished on fetched homepage; pool/daytime party venue per GDG.",
     "seasonality": "Off-season notice on official homepage as of 2026-12-15; reopening date not published.",
     "verification_status": "updated",
-    "verification_note": "Official homepage (webfetch) shows 'Stay tuned for 2027 updates!' (off-season) and no hours. Phone 573-372-6500 confirmed on official contact page. Direct browser-style fetch returned 403, so street address and MM 7 / Gravois Arm are kept from the prior record and not re-verified."
+    "verification_note": "Official homepage (webfetch) shows 'Stay tuned for 2027 updates!' (off-season) and no hours. Phone 573-372-6500 confirmed on official contact page. Direct browser-style fetch returned 403, so street address and MM 7 / Gravois Arm are kept from the prior record and not re-verified.",
+    "same_vendor_as": [
+      "eats--coconuts-at-the-lake",
+      "live--coconuts-caribbean"
+    ]
   },
   {
     "id": "docknocker-s-docknockers-original",
@@ -429,7 +459,11 @@
     "live_music_nights": "Official: live music all summer long; events calendar promoted. High-level only.",
     "seasonality": "Closed for the season as of 2026-12-15 (official site); reopening date not published.",
     "verification_status": "updated",
-    "verification_note": "Official site hours block now reads 'CLOSED FOR THE SEASON'. MM 19 ('19-mile marker'), 1232 Jeffries Road, 573 348-9797 confirmed."
+    "verification_note": "Official site hours block now reads 'CLOSED FOR THE SEASON'. MM 19 ('19-mile marker'), 1232 Jeffries Road, 573 348-9797 confirmed.",
+    "same_vendor_as": [
+      "eats--dog-days-bar-and-grill",
+      "live--dog-days"
+    ]
   },
   {
     "id": "franky-and-louie-s-beachfront-bar-and-grill",
@@ -473,7 +507,11 @@
     "live_music_nights": "unpublished on this pass.",
     "seasonality": "Seasonal; closed for the off-season as of 2026-12-15 per official homepage.",
     "verification_status": "updated",
-    "verification_note": "Resolves the labeled hours conflict: official homepage banner now says 'CLOSED UNTIL NEXT SUMMER' and posts an end-of-season thank-you. Seasonal date range (Eats: Apr 10–mid-Oct) not on the page I read; reopening date unpublished. Address/phone re-matched on site."
+    "verification_note": "Resolves the labeled hours conflict: official homepage banner now says 'CLOSED UNTIL NEXT SUMMER' and posts an end-of-season thank-you. Seasonal date range (Eats: Apr 10–mid-Oct) not on the page I read; reopening date unpublished. Address/phone re-matched on site.",
+    "same_vendor_as": [
+      "eats--franky-and-louies-sunrise-beach",
+      "live--franky-and-louies"
+    ]
   },
   {
     "id": "h-toad-s-horny-toad-entertainment-complex",
@@ -519,7 +557,11 @@
     "live_music_nights": "Official: live music venue with national/regional acts; event calendar promoted on htoads.com. High-level only.",
     "seasonality": "unknown",
     "verification_status": "updated",
-    "verification_note": "Official contact page now publishes full hours (resolves 'unpublished'). Official address is 2325 Bittersweet Rd (record and Live had 2359) and the site says '7 Mile Marker', phone (573) 365-5620. Conflict for Eats/Live: their 2359 address disagrees with the official site."
+    "verification_note": "Official contact page now publishes full hours (resolves 'unpublished'). Official address is 2325 Bittersweet Rd (record and Live had 2359) and the site says '7 Mile Marker', phone (573) 365-5620. Conflict for Eats/Live: their 2359 address disagrees with the official site.",
+    "same_vendor_as": [
+      "eats--h-toads-lake-ozark",
+      "live--h-toads"
+    ]
   },
   {
     "id": "lake-house-13",
@@ -559,47 +601,10 @@
     "cover": "unpublished",
     "visitor_fact": "Eclectic lakeside food + entertainment on west lake (Pointe Oasis circle).",
     "verification_status": "confirmed",
-    "verification_note": "Official site re-fetched: 98 Oasis Circle, Sunrise Beach, MO 65079, 573-372-8339. No hours published (Eats notes third-party hours conflict, not used)."
-  },
-  {
-    "id": "landshark-bar-and-grill-tiki-hut",
-    "category": "nights",
-    "record_type": "place",
-    "name": "LandShark Bar & Grill / Tiki Hut",
-    "source_url": "https://lakeoftheozarks.landsharkbarandgrill.com/",
-    "last_checked": "2026-12-15",
-    "location": {
-      "mile_marker": "26",
-      "arm": null,
-      "road": "494 Tan Tar A Drive (Margaritaville)",
-      "town": "Osage Beach",
-      "detail": null
-    },
-    "address": "494 Tan Tar A Drive (Margaritaville)",
-    "phone": "(573) 348-8593",
-    "website": "https://lakeoftheozarks.landsharkbarandgrill.com/",
-    "email": null,
-    "hours": "Official homepage: Friday–Saturday 11AM–10PM; Sunday–Thursday 11AM–9PM.",
-    "price_range": null,
-    "status": "verified",
-    "bookability": null,
-    "tags": [],
-    "notes": null,
-    "source_files": [
-      "ozarks-nights/venues/landshark.md",
-      "ozarks-nights/refresh-2026-12-15/nights.json"
-    ],
-    "sources": [
-      "landshark site — 2026-09-05",
-      "https://lakeoftheozarks.landsharkbarandgrill.com/",
-      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
-    ],
-    "vibe_type": "beach_bar",
-    "boat_up": "yes — free docking per FAQ",
-    "verification_status": "updated",
-    "verification_note": "Official homepage now shows Fri–Sat 11AM–10pm, Sun–Thu 11am–9pm (prior record: 11 AM–midnight). MM 26 and (573) 348-8593 confirmed. Homepage lists a Dec 30 'License to Chill' show 'no cover charge' (event-specific; standing cover still unpublished). Duplicate of record 'landshark'.",
-    "seasonality": "Open in December per official hours and event listings (Dec 30 and Dec 31 events); no winter closure stated.",
-    "cover": "unpublished"
+    "verification_note": "Official site re-fetched: 98 Oasis Circle, Sunrise Beach, MO 65079, 573-372-8339. No hours published (Eats notes third-party hours conflict, not used).",
+    "same_vendor_as": [
+      "eats--lake-house-13"
+    ]
   },
   {
     "id": "landshark",
@@ -624,10 +629,12 @@
     "status": "operating",
     "bookability": null,
     "tags": [],
-    "notes": null,
+    "notes": "Merged 2026-12-16 with former record landshark-bar-and-grill-tiki-hut (name 'LandShark Bar & Grill / Tiki Hut', source ozarks-nights/venues/landshark.md). Its extra fact: official homepage listed a Dec 30 'License to Chill' show with 'no cover charge' (event-specific; standing cover unpublished).",
     "source_files": [
       "ozarks-nights/starter-catalog.json",
-      "ozarks-nights/refresh-2026-12-15/nights.json"
+      "ozarks-nights/refresh-2026-12-15/nights.json",
+      "ozarks-nights/venues/landshark.md",
+      "ozarks-nights/dupes-2026-12-16/merged-away/landshark-bar-and-grill-tiki-hut.json"
     ],
     "sources": [
       "https://lakeoftheozarks.landsharkbarandgrill.com/",
@@ -635,7 +642,8 @@
       "https://www.margaritavilleresortlakeoftheozarks.com/dine",
       "Get Down Guide 2026 p.133",
       "Ozarks Eats starter-catalog (overlap)",
-      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)",
+      "landshark site — 2026-09-05"
     ],
     "vibe_type": "beach_bar",
     "boat_up": "yes — Official FAQ/homepage: accessible by boat; free docking available (per Eats-verified LandShark FAQ copy).",
@@ -643,7 +651,15 @@
     "live_music_nights": "Official upcoming events list live music at Tiki Hut / pool DJ (e.g. Labor Day weekend 2026 listings on homepage as of 2026-09-05). GDG: live music all summer via resort entertainment schedule. High-level only.",
     "seasonality": "Open in December per official hours and event listings; no winter closure stated.",
     "verification_status": "updated",
-    "verification_note": "Official homepage now shows Fri–Sat 11AM–10pm, Sun–Thu 11am–9pm (prior record: 11 AM–midnight; the Sep 12 bachelorette plan used midnight). MM 26 confirmed. Duplicate of record 'landshark-bar-and-grill-tiki-hut'; late-night happy hour 9–midnight not on current page."
+    "verification_note": "Official homepage now shows Fri–Sat 11AM–10pm, Sun–Thu 11am–9pm (prior record: 11 AM–midnight; the Sep 12 bachelorette plan used midnight). MM 26 confirmed. Merged 2026-12-16 with duplicate 'landshark-bar-and-grill-tiki-hut' (see merged_from); late-night happy hour 9–midnight not on current page.",
+    "same_vendor_as": [
+      "eats--landshark-bar-and-grill-margaritaville-lake-resort",
+      "live--landshark-margaritaville"
+    ],
+    "merged_from": [
+      "landshark",
+      "landshark-bar-and-grill-tiki-hut"
+    ]
   },
   {
     "id": "level5-at-backwater-jack-s",
@@ -812,7 +828,11 @@
     "live_music_nights": "Official: Live Events Nightly — Music · DJs · Themed Nights. GDG: live music on scenic lake-view patio. See also club-byrde.",
     "seasonality": "Year-round; separate April–Sept and Oct–Mar tables on official site (tables partly conflict).",
     "verification_status": "updated",
-    "verification_note": "Official site re-fetched. Happy hour now Tue–Fri 3pm–6pm (was Mon–Thu). Hours conflict persists on the site itself: homepage says 'Open Daily', contact page also lists 'Kitchen closes at 8pm daily'; several tables. Recorded the Oct–March table as most relevant to December. Phone (573) 302-5151 and 1286 Bagnell Dam Blvd confirmed."
+    "verification_note": "Official site re-fetched. Happy hour now Tue–Fri 3pm–6pm (was Mon–Thu). Hours conflict persists on the site itself: homepage says 'Open Daily', contact page also lists 'Kitchen closes at 8pm daily'; several tables. Recorded the Oct–March table as most relevant to December. Phone (573) 302-5151 and 1286 Bagnell Dam Blvd confirmed.",
+    "same_vendor_as": [
+      "eats--marty-byrdes",
+      "live--marty-byrdes"
+    ]
   },
   {
     "id": "nautifish-rum-bar",
@@ -857,7 +877,11 @@
     "live_music_nights": "GDG: live music weekends; Sunday Rumdays (advertising). Confirm Facebook for current nights.",
     "seasonality": "year-round (official: open all winter long)",
     "verification_status": "unconfirmed",
-    "verification_note": "Official homepage shows '3.5 mm' and 573 410 9211 but no hours, no street address, and no 'open all winter long' text (page mentions hiring for the 2026 season). Contact subpage returned an error. MM conflict: Eats 3.2, Live 3.3, Nights/official 3.5 (official wins). Street address (Rutledge vs Nautica Rd) unresolved."
+    "verification_note": "Official homepage shows '3.5 mm' and 573 410 9211 but no hours, no street address, and no 'open all winter long' text (page mentions hiring for the 2026 season). Contact subpage returned an error. MM conflict: Eats 3.2, Live 3.3, Nights/official 3.5 (official wins). Street address (Rutledge vs Nautica Rd) unresolved.",
+    "same_vendor_as": [
+      "eats--nautifish-rum-bar",
+      "live--nautifish-rum-bar"
+    ]
   },
   {
     "id": "neon-taco",
@@ -897,7 +921,11 @@
     "cover": "unpublished",
     "visitor_fact": "Strip weekend kickoff spot with DJ Z summer vibes + events calendar.",
     "verification_status": "unconfirmed",
-    "verification_note": "Official homepage (Wix) confirms 1076 Bagnell Dam Blvd and (573) 964-6064 but publishes no standing hours; only dated social posts (e.g., Mon–Fri 11AM–2PM lunch special). Prior hours conflict (Nights 'weekends only' vs Eats '7 days') cannot be resolved from the site; neither re-confirmed."
+    "verification_note": "Official homepage (Wix) confirms 1076 Bagnell Dam Blvd and (573) 964-6064 but publishes no standing hours; only dated social posts (e.g., Mon–Fri 11AM–2PM lunch special). Prior hours conflict (Nights 'weekends only' vs Eats '7 days') cannot be resolved from the site; neither re-confirmed.",
+    "same_vendor_as": [
+      "eats--neon-taco",
+      "live--neon-taco"
+    ]
   },
   {
     "id": "papa-chubby-s-restaurant-nightlife-live",
@@ -937,7 +965,12 @@
     "visitor_fact": "Seasonal live music + lakefront dining at RV/cabin resort.",
     "verification_status": "confirmed",
     "verification_note": "Official site: 9 Peace Maker Drive, Sunrise Beach, (573) 374-8000; events page says live bands Thursday–Sunday during peak season; resort markets year-round operation; office hours Mon–Sun 9 AM–5 PM (not restaurant hours). Restaurant hours page could not be fetched after two tries; hours remain unpublished/call.",
-    "cover": "unpublished"
+    "cover": "unpublished",
+    "same_vendor_as": [
+      "eats--papa-chubby-s-restaurant",
+      "live--papa-chubbys",
+      "stays--papa-chubby-s-lakeside-resort"
+    ]
   },
   {
     "id": "paradise-tropical",
@@ -979,7 +1012,10 @@
     "live_music_nights": "GDG: live music (advertising). Confirm current nights on paradiseatthelake.com.",
     "seasonality": "unknown",
     "verification_status": "unconfirmed",
-    "verification_note": "Official Wix homepage re-fetched: confirms 'Mile Marker 24' and (573) 374-4777 but no hours are rendered (prior record Mon–Sun 11am–10pm could not be re-confirmed). GDG 74 MM remains treated as an ad error."
+    "verification_note": "Official Wix homepage re-fetched: confirms 'Mile Marker 24' and (573) 374-4777 but no hours are rendered (prior record Mon–Sun 11am–10pm could not be re-confirmed). GDG 74 MM remains treated as an ad error.",
+    "same_vendor_as": [
+      "eats--paradise-tropical-restaurant-and-bar"
+    ]
   },
   {
     "id": "roxies-roadhouse",
@@ -1022,7 +1058,10 @@
     "live_music_nights": "GDG ad: DJ Supe Thu–Sat (May–Sept); Zach Simpson Wednesdays (June–Aug) — advertising claim. Official site markets live entertainment; confirm current calendar on site/social.",
     "seasonality": "year-round (hours published without seasonal close; GDG DJ windows are seasonal)",
     "verification_status": "updated",
-    "verification_note": "Official site: header Sun–Thu 11am–9pm / Fri–Sat 11am–1am (kitchen closes 9). Homepage body text additionally says 'CLOSED on Tues', which conflicts with the 'Sun–Thurs' header. 1289 Bagnell Dam Blvd and (573) 723-4959 confirmed on contact page."
+    "verification_note": "Official site: header Sun–Thu 11am–9pm / Fri–Sat 11am–1am (kitchen closes 9). Homepage body text additionally says 'CLOSED on Tues', which conflicts with the 'Sun–Thurs' header. 1289 Bagnell Dam Blvd and (573) 723-4959 confirmed on contact page.",
+    "same_vendor_as": [
+      "eats--roxie-s-roadhouse-grill"
+    ]
   },
   {
     "id": "shady-gators",
@@ -1066,7 +1105,11 @@
     "live_music_nights": "Official site: premier event/live music schedule; Lazy Gators concert series & events calendar published on homepage (e.g. Sep 2026 listings visible 2026-09-05). Ozarks Live owns full calendars — high-level only.",
     "seasonality": "Closed for the season as of 2026-12-15 (official homepage banner).",
     "verification_status": "updated",
-    "verification_note": "Official homepage banner: 'CLOSED for the season!'. The same site still publishes multiple conflicting hour tables (incl. dated 2023 blocks) and 'Open Everyday!'; no current-season table identified. 132 Sweet William Rd and (573) 365-6464 confirmed."
+    "verification_note": "Official homepage banner: 'CLOSED for the season!'. The same site still publishes multiple conflicting hour tables (incl. dated 2023 blocks) and 'Open Everyday!'; no current-season table identified. 132 Sweet William Rd and (573) 365-6464 confirmed.",
+    "same_vendor_as": [
+      "eats--shady-gators-lake-ozark",
+      "live--shady-gators"
+    ]
   },
   {
     "id": "shorty-pants",
@@ -1110,7 +1153,11 @@
     "live_music_nights": "GDG: live entertainment (advertising). Confirm current nights on shortypantslounge.com / social. High-level only.",
     "seasonality": "Closed for the season as of 2026-12-15 (official site).",
     "verification_status": "updated",
-    "verification_note": "Official site hours block now shows Restaurant and Marina 'CLOSED FOR THE SEASON'. Phone (573) 302-1745 confirmed."
+    "verification_note": "Official site hours block now shows Restaurant and Marina 'CLOSED FOR THE SEASON'. Phone (573) 302-1745 confirmed.",
+    "same_vendor_as": [
+      "eats--shorty-pants",
+      "marinas--shorty-pants-marina"
+    ]
   },
   {
     "id": "blue-cat-lounge",
@@ -1153,7 +1200,11 @@
     "live_music_nights": "Official: live music all summer long — Memorial Day through Labor Day, nearly every weekend (pool deck / by the water). High-level only.",
     "seasonality": "Closed for the winter; returning March 2027 per official page. Live music Memorial Day through Labor Day per site.",
     "verification_status": "updated",
-    "verification_note": "Official page: 'Returning in MARCH 2027'; all days listed Closed. Phone corrected to (573) 365-2634 (record had 2635; Live had 2634). Address 677 Outer Dr, Lake Ozark; '8 mile marker on Horseshoe Bend' (Workman's Hollow Cove) confirmed."
+    "verification_note": "Official page: 'Returning in MARCH 2027'; all days listed Closed. Phone corrected to (573) 365-2634 (record had 2635; Live had 2634). Address 677 Outer Dr, Lake Ozark; '8 mile marker on Horseshoe Bend' (Workman's Hollow Cove) confirmed.",
+    "same_vendor_as": [
+      "eats--blue-cat-lounge-alhonna-resort",
+      "live--blue-cat-lounge"
+    ]
   },
   {
     "id": "the-cave-bar-and-grill",
@@ -1197,7 +1248,10 @@
     "live_music_nights": "Official: live entertainment / live music every weekend in summer (pool and cave). High-level only.",
     "seasonality": "Live entertainment 'every weekend in summer' per site; December hours as published above.",
     "verification_status": "updated",
-    "verification_note": "Official site hours changed: Sun & Thu 11AM–8PM, Fri & Sat 11AM–9PM, Mon–Wed closed (prior: Sun–Thu 11–9, Fri–Sat 11–10; Eats says 7 days). Site says '3MM Big Niangua', 130 boat slips; 573-502-CAVE. Street address (220 Forever Dr) not on the pages read. Used the official site over Eats."
+    "verification_note": "Official site hours changed: Sun & Thu 11AM–8PM, Fri & Sat 11AM–9PM, Mon–Wed closed (prior: Sun–Thu 11–9, Fri–Sat 11–10; Eats says 7 days). Site says '3MM Big Niangua', 130 boat slips; 573-502-CAVE. Street address (220 Forever Dr) not on the pages read. Used the official site over Eats.",
+    "same_vendor_as": [
+      "eats--cave-bar-and-grill"
+    ]
   },
   {
     "id": "encore-sky-bar",
@@ -1239,7 +1293,11 @@
     "live_music_nights": "Official site promotes Live Events / Music; GDG cites 2026 entertainment schedule. High-level only.",
     "seasonality": "year-round with May–Sept breakfast buffet note",
     "verification_status": "updated",
-    "verification_note": "Official site re-fetched: hours unchanged. Fixed location.road (was 'MO 65049') to 3076 Bagnell Dam Boulevard, Lake Ozark. Weekend breakfast buffet (May–Sept) is not on the current hours block."
+    "verification_note": "Official site re-fetched: hours unchanged. Fixed location.road (was 'MO 65049') to 3076 Bagnell Dam Boulevard, Lake Ozark. Weekend breakfast buffet (May–Sept) is not on the current hours block.",
+    "same_vendor_as": [
+      "eats--the-encore-lakeside-grill-and-sky-bar",
+      "live--encore-lakeside-grill"
+    ]
   },
   {
     "id": "the-office-neighborhood-pub",
@@ -1280,7 +1338,10 @@
     "live_music_nights": "GDG: karaoke Friday; Xtreme Bar Bingo Tue/Sun; Ladies’ Night Thursday (advertising claim).",
     "seasonality": "unknown",
     "verification_status": "unconfirmed",
-    "verification_note": "No official site. Found a Facebook page URL via search (not opened: fetch timed out twice). Address 4460 Horseshoe Bend Pkwy / phone (573) 693-1555 match Eats; third-party hours (Restaurantji ~11AM–1AM) conflict and are not used."
+    "verification_note": "No official site. Found a Facebook page URL via search (not opened: fetch timed out twice). Address 4460 Horseshoe Bend Pkwy / phone (573) 693-1555 match Eats; third-party hours (Restaurantji ~11AM–1AM) conflict and are not used.",
+    "same_vendor_as": [
+      "eats--the-office-neighborhood-pub"
+    ]
   },
   {
     "id": "tirebiters-peanut-pub",
@@ -1321,7 +1382,10 @@
     "live_music_nights": "GDG ad: live music Thursday, Friday and Saturday (advertising claim; no official calendar verified).",
     "seasonality": "unknown",
     "verification_status": "unconfirmed",
-    "verification_note": "No official site (tirebiterspeanutpub.com errored earlier). Official Facebook page exists (facebook.com/845258982251473, fetch timed out twice). Lake of the Ozarks CVB (funlake.com) listing, © 2023 and undated, gives Mon–Sat 11 am–1:30 am, Sun 11 am–midnight, Happy Hour Mon–Fri 4–6, 4704 Jayhawk St, 573-552-8842; not current-dated so not confirmed."
+    "verification_note": "No official site (tirebiterspeanutpub.com errored earlier). Official Facebook page exists (facebook.com/845258982251473, fetch timed out twice). Lake of the Ozarks CVB (funlake.com) listing, © 2023 and undated, gives Mon–Sat 11 am–1:30 am, Sun 11 am–midnight, Happy Hour Mon–Fri 4–6, 4704 Jayhawk St, 573-552-8842; not current-dated so not confirmed.",
+    "same_vendor_as": [
+      "eats--tirebiters-peanut-pub"
+    ]
   },
   {
     "id": "tucker-s-shuckers-oysters-and-tap",
@@ -1365,7 +1429,11 @@
     "live_music_nights": "Official copy: live music and sports TVs enhance ambiance; calendar widget on site. High-level only.",
     "seasonality": "Year-round per official site.",
     "verification_status": "updated",
-    "verification_note": "Official site hours changed: Sun–Thu 11:00am–9:00pm (prior 11–11); Fri & Sat printed as '11:00am – 10:00am' (apparent site typo; not guessed). Happy Hour Mon–Fri 3–5pm, 'Open 7 Days a Week, Year Round'. 573-365-9769 confirmed."
+    "verification_note": "Official site hours changed: Sun–Thu 11:00am–9:00pm (prior 11–11); Fri & Sat printed as '11:00am – 10:00am' (apparent site typo; not guessed). Happy Hour Mon–Fri 3–5pm, 'Open 7 Days a Week, Year Round'. 573-365-9769 confirmed.",
+    "same_vendor_as": [
+      "eats--tucker-s-shuckers-oysters-and-tap",
+      "live--tuckers-shuckers"
+    ]
   },
   {
     "id": "wicked-willies",
@@ -1408,6 +1476,9 @@
     "live_music_nights": "unpublished (sports / virtual golf focus on official site).",
     "seasonality": "year-round (hours published without seasonal close)",
     "verification_status": "confirmed",
-    "verification_note": "Official homepage footer 'Open Hours' re-fetched directly: Monday 4 PM–10 PM; Tuesday–Sunday 11 AM–10 PM."
+    "verification_note": "Official homepage footer 'Open Hours' re-fetched directly: Monday 4 PM–10 PM; Tuesday–Sunday 11 AM–10 PM.",
+    "same_vendor_as": [
+      "eats--wicked-willie-s-sports-grill"
+    ]
   }
 ]

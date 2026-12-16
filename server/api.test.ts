@@ -54,16 +54,27 @@ describe("catalog API", () => {
       }[];
     };
     expect(body.offerings.length).toBeGreaterThan(100);
-    expect(body.offerings.every((item) => typeof item.source_url === "string" && item.source_url.startsWith("http"))).toBe(
-      true,
-    );
+    for (const item of body.offerings) {
+      if (item.source_url) expect(item.source_url.startsWith("http")).toBe(true);
+      else expect(item.unconfirmed).toBe(true);
+    }
     expect(body.offerings.every((item) => item.last_checked)).toBe(true);
     expect(body.offerings.some((item) => item.unconfirmed && item.verificationStatus === "unconfirmed")).toBe(true);
     expect(body.offerings.some((item) => item.closed)).toBe(true);
     expect(body.offerings.some((item) => /demo|placeholder|sample listing|test item/i.test(item.name))).toBe(false);
-    const missing = ctx.offerings.filter((item) => !item.sourceUrl);
-    expect(missing.length).toBeGreaterThan(0);
-    expect(body.offerings.some((item) => missing.some((row) => row.id === item.id))).toBe(false);
+    const unsourced = [
+      "eats--branding-iron-restaurant-and-saloon",
+      "eats--dry-dockz-bar-and-grill",
+      "eats--little-vinny-s-cafe-and-lounge",
+      "eats--maggie-s-on-the-lake",
+      "eats--the-hideout",
+    ];
+    for (const id of unsourced) {
+      const item = body.offerings.find((row) => row.id === id);
+      expect(item?.source_url ?? null).toBeNull();
+      expect(item?.unconfirmed).toBe(true);
+    }
+    expect(body.offerings.some((item) => item.id === "events--masada-on-water-golf-gdg-2026-09-13")).toBe(false);
   });
 
   it("hides past events and keeps a vendor detail", async () => {
@@ -138,7 +149,8 @@ describe("night-out plans", () => {
       ctx.offerings.filter((item) => item.verificationStatus === "unconfirmed").map((item) => item.id),
     );
     for (const line of body.plan.lines) {
-      expect(line.sourceUrl.startsWith("http")).toBe(true);
+      if (line.sourceUrl) expect(line.sourceUrl.startsWith("http")).toBe(true);
+      else expect(line.verificationStatus).toBe("unconfirmed");
       expect(line.lastChecked).toBeTruthy();
       expect(closed.has(line.offeringId)).toBe(false);
       if (unconfirmed.has(line.offeringId)) expect(line.verificationStatus).toBe("unconfirmed");
@@ -241,5 +253,64 @@ describe("night-out plans", () => {
     expect(dinner).toBeTruthy();
     expect(dinner?.unitPriceCents).toBeNull();
     expect(dinner?.tierNote).toMatch(/Quote needed for kids/);
+  });
+
+  it("keeps 447 hub vendors and resolves merged ids without folding same-vendor links", async () => {
+    const allowed = await call("/admin/export", { headers: { authorization: `Bearer ${token}` } });
+    const dump = (await allowed.json()) as {
+      tables: { vendors: { origin: string; same_vendor_as?: string[]; merged_from?: string[] }[] };
+    };
+    expect(dump.tables.vendors.filter((row) => row.origin === "hub")).toHaveLength(447);
+    const merged = await call("/v1/vendors/boats--captain-bobs-captained");
+    expect(merged.status).toBe(200);
+    const mergedBody = (await merged.json()) as { vendorId: string; redirected_from: string | null };
+    expect(mergedBody.vendorId).toBe("boats:captain-bobs");
+    expect(mergedBody.redirected_from).toBe("boats--captain-bobs-captained");
+    const linked = await call("/v1/vendors/nights--landshark");
+    const linkedBody = (await linked.json()) as { vendorId: string; same_vendor_as: string[] };
+    expect(linkedBody.same_vendor_as.some((id) => id.startsWith("eats--"))).toBe(true);
+    const eats = await call("/v1/vendors/eats--landshark-bar-and-grill-margaritaville-lake-resort");
+    expect(eats.status).toBe(200);
+    const eatsBody = (await eats.json()) as { vendorId: string };
+    expect(eatsBody.vendorId).not.toBe(linkedBody.vendorId);
+  });
+
+  it("points the replaced app rows at the reviewed hub records", async () => {
+    const captain = ctx.offerings.find((item) => item.id === "captain-rons");
+    expect(captain?.sourceUrl).toBe("https://captainronsatthelake.com/");
+    const paradise = await call("/v1/offerings/paradise-restaurant");
+    const paradiseBody = (await paradise.json()) as { id: string; source_url: string | null };
+    expect(paradiseBody.id).toBe("eats--paradise-tropical-restaurant-and-bar");
+    expect(paradiseBody.source_url).toBe("https://www.paradiseatthelake.com/");
+    const shootout = await call("/v1/offerings/shootout");
+    const shootoutBody = (await shootout.json()) as { id: string; name: string; past: boolean };
+    expect(shootoutBody.id).toBe("events--38th-annual-lake-of-the-ozarks-shootout-race-days");
+    expect(shootoutBody.name).toMatch(/Shootout 39/);
+    const santa = await call("/v1/offerings/santa-monkey");
+    const santaBody = (await santa.json()) as { id: string; source_url: string | null };
+    expect(santaBody.id).toBe("eats--malted-monkey-lake-ozark");
+    expect(santaBody.source_url).toMatch(/maltedmonkey\.com/);
+    const summer = await call("/v1/offerings/hot-summer-nights");
+    const summerBody = (await summer.json()) as { id: string; past: boolean };
+    expect(summerBody.id).toBe("events--hot-summer-nights-finale-2026-09-11");
+    expect(summerBody.past).toBe(true);
+    const catalog = (await (await call("/v1/catalog")).json()) as { offerings: { id: string }[] };
+    expect(catalog.offerings.some((item) => item.id === summerBody.id || item.id === "hot-summer-nights")).toBe(false);
+  });
+
+  it("does not size groups with Captain Bob's unsourced capacity and labels Breezes off-season", async () => {
+    const bob = ctx.offerings.find((item) => item.id === "boats--captain-bobs");
+    expect(bob?.capacity).toBeUndefined();
+    const breezes = ctx.offerings.find((item) => item.id === "eats--breezes-lake-ozark");
+    expect(breezes?.winterCaution).toBe(true);
+    expect(breezes?.closed).toBe(false);
+    const response = await call("/v1/plan", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ text: "dinner at Breezes for 4 adults this Saturday" }),
+    });
+    const body = (await response.json()) as { plan: { lines: { name: string; offSeason?: boolean }[] } };
+    const line = body.plan.lines.find((item) => /breezes/i.test(item.name));
+    expect(line?.offSeason).toBe(true);
   });
 });

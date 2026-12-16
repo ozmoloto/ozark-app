@@ -462,57 +462,12 @@
     "verification_note": "NEW (added 2026-12-15): date, hours and venues on the official CVB Eagle Days page."
   },
   {
-    "id": "fall-harbor-hop-captain-rons-2026",
-    "category": "events",
-    "record_type": "event",
-    "name": "41st Annual Fall Harbor Hop",
-    "source_url": "https://captainronsatthelake.com/events/",
-    "last_checked": "2026-09-05",
-    "location": {
-      "mile_marker": null,
-      "arm": null,
-      "road": null,
-      "town": "Sunrise Beach",
-      "detail": "Captain Ron's (listed stop/host on venue calendar)"
-    },
-    "address": null,
-    "phone": null,
-    "website": "https://captainronsatthelake.com/events/",
-    "email": null,
-    "hours": null,
-    "price_range": null,
-    "status": "past",
-    "bookability": "unknown — listed on Captain Ron's events calendar",
-    "tags": [],
-    "notes": "Captain Ron's Oct calendar: Sat Oct 10 — 41st Annual Fall Harbor Hop.",
-    "source_files": [
-      "ozarks-events/starter-catalog.json"
-    ],
-    "sources": [
-      "https://captainronsatthelake.com/events/",
-      "https://funlake.com/events/harbor-hop"
-    ],
-    "dates": [
-      "2026-10-10"
-    ],
-    "start_date": "2026-10-10",
-    "end_date": "2026-10-10",
-    "venue": "Captain Ron's (listed stop/host on venue calendar)",
-    "tickets": "unknown — listed on Captain Ron's events calendar",
-    "rain_plan": "unknown",
-    "verification": "verified",
-    "event_kind": "festival",
-    "verification_status": "unconfirmed",
-    "verification_note": "Past (Oct 10, 2026). funlake.com Harbor Hop page says Fall Harbor Hop is held the second Saturday in October but publishes no specific 2027 fall date (spring 2027 date is May 1, added as new record). Captain Ron's events page lists no 2027 date.",
-    "new_record": false
-  },
-  {
     "id": "41st-annual-fall-harbor-hop-2026-enriched",
     "category": "events",
     "record_type": "event",
-    "name": "41st Annual Fall Harbor Hop 2026 (enriched)",
+    "name": "41st Annual Fall Harbor Hop",
     "source_url": "https://funlake.com/harborhop",
-    "last_checked": "2026-10-05",
+    "last_checked": "2026-12-16",
     "location": {
       "mile_marker": null,
       "arm": null,
@@ -525,17 +480,20 @@
     "website": "https://funlake.com/harborhop",
     "email": null,
     "hours": "9:00 am – 7:00 pm (FunLake Oct 2026 flier)",
-    "price_range": null,
+    "price_range": "$25 donation per seven-card hand (funlake.com/harborhop, checked 2026-12-16)",
     "status": "past",
-    "bookability": null,
+    "bookability": "Buy a hand at any Harbor Hop checkpoint on the day; hands turned in by 7:00 pm",
     "tags": [],
-    "notes": "Supplements prior Captain Ron's calendar entry with lake-wide FunLake listing.",
+    "notes": "Lake-wide poker-hand hop (40+ checkpoints, per FunLake). Captain Ron's (Sunrise Beach) listed it on its Oct 2026 calendar as a stop. Merged 2026-12-16 with the Captain Ron's calendar record.",
     "source_files": [
-      "ozarks-events/events/fall-harbor-hop-2026-enriched.md"
+      "ozarks-events/events/fall-harbor-hop-2026-enriched.md",
+      "ozarks-events/starter-catalog.json"
     ],
     "sources": [
       "FunLake Oct 2026 flier; funlake.com/harborhop — 2026-10-05",
-      "https://funlake.com/events/harbor-hop"
+      "https://funlake.com/events/harbor-hop",
+      "https://funlake.com/harborhop",
+      "https://captainronsatthelake.com/events/"
     ],
     "dates": [
       "2026-10-10"
@@ -546,8 +504,14 @@
     "verification": "verified",
     "event_kind": "festival / boating hop",
     "verification_status": "unconfirmed",
-    "verification_note": "Past (Oct 10, 2026). funlake.com Harbor Hop page publishes the rule (second Saturday in October) but no specific fall 2027 date; not guessed. Spring Harbor Hop May 1, 2027 added as new record.",
-    "new_record": false
+    "verification_note": "Past (Oct 10, 2026). funlake.com Harbor Hop page publishes the rule (second Saturday in October) but no specific fall 2027 date; not guessed. Spring Harbor Hop May 1, 2027 added as new record. Merged 2026-12-16 with fall-harbor-hop-captain-rons-2026 (same event, same date); both sources rechecked 2026-12-16.",
+    "new_record": false,
+    "merged_from": [
+      "41st-annual-fall-harbor-hop-2026-enriched",
+      "fall-harbor-hop-captain-rons-2026"
+    ],
+    "tickets": "Buy a hand at any Harbor Hop checkpoint on the day; hands turned in by 7:00 pm",
+    "rain_plan": "unknown"
   },
   {
     "id": "dam-putt-putt-tournament-2027",

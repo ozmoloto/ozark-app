@@ -6,6 +6,7 @@ import { groupItinerary } from "../src/planner/itinerary";
 import { planTrip, type TripPlan } from "../src/planner/keywordPlanner";
 import type { Db } from "./db";
 import {
+  APP_ID_ALIASES,
   buildSeed,
   chicagoToday,
   demoName,
@@ -25,6 +26,8 @@ export interface CatalogOffering extends Offering {
   origin: "hub" | "app";
   past: boolean;
   listed: boolean;
+  mergedFrom: string[];
+  sameVendorAs: string[];
 }
 
 export interface PlanResult {
@@ -92,19 +95,19 @@ async function insertVendor(db: Db, row: VendorRow): Promise<void> {
       id, name, category, record_type, bookability_text, phone, email, website, booking_url,
       address, town, road, arm, mile_marker_text, mile_marker, location_detail, hours_text,
       status, notes, tags, source_url, last_checked, extra, verification_status, verification_note,
-      closed, new_record, merged_from, origin, listed, raw
+      closed, new_record, merged_from, same_vendor_as, origin, listed, raw
     ) VALUES (
       $1,$2,$3,$4,$5,$6,$7,$8,$9,
       $10,$11,$12,$13,$14,$15,$16,$17,
       $18,$19,$20::jsonb,$21,$22,$23::jsonb,$24,$25,
-      $26,$27,$28::jsonb,$29,$30,$31::jsonb
+      $26,$27,$28::jsonb,$29::jsonb,$30,$31,$32::jsonb
     )`,
     [
       row.id, row.name, row.category, row.record_type, row.bookability_text, row.phone, row.email, row.website,
       row.booking_url, row.address, row.town, row.road, row.arm, row.mile_marker_text, row.mile_marker,
       row.location_detail, row.hours_text, row.status, row.notes, json(row.tags), row.source_url, row.last_checked,
       json(row.extra), row.verification_status, row.verification_note, row.closed, row.new_record, json(row.merged_from),
-      row.origin, row.listed, json(row.raw),
+      json(row.same_vendor_as), row.origin, row.listed, json(row.raw),
     ],
   );
 }
@@ -217,6 +220,8 @@ interface JoinedOffering {
   closed: boolean;
   listed: boolean;
   mile_marker: unknown;
+  merged_from: unknown;
+  same_vendor_as: unknown;
   rates_kids: string | null;
 }
 
@@ -263,6 +268,8 @@ function toOffering(row: JoinedOffering, tiers: AgeTier[], bands: RateBand[], to
     past: row.past === true,
     origin: row.origin,
     listed: row.listed === true,
+    mergedFrom: asArray<string>(row.merged_from).filter((item) => typeof item === "string"),
+    sameVendorAs: asArray<string>(row.same_vendor_as).filter((item) => typeof item === "string"),
   };
   const capacity = intOrNull(row.capacity);
   if (capacity !== null && row.capacity_source_url) offering.capacity = capacity;
@@ -272,7 +279,7 @@ function toOffering(row: JoinedOffering, tiers: AgeTier[], bands: RateBand[], to
 
 export async function loadOfferings(db: Db, today = chicagoToday()): Promise<CatalogOffering[]> {
   const rows = await db.query<JoinedOffering>(
-    `SELECT o.*, v.listed, v.mile_marker
+    `SELECT o.*, v.listed, v.mile_marker, v.merged_from, v.same_vendor_as
      FROM offerings o
      JOIN vendors v ON v.id = o.vendor_id
      ORDER BY o.app_category, o.name`,
@@ -310,7 +317,42 @@ export async function loadOfferings(db: Db, today = chicagoToday()): Promise<Cat
 }
 
 export function publicOfferings(rows: readonly CatalogOffering[]): CatalogOffering[] {
-  return rows.filter((row) => row.listed && row.sourceUrl && !row.past && !demoName(row.name));
+  return rows.filter((row) => {
+    if (!row.listed || row.past || demoName(row.name)) return false;
+    if (row.sourceUrl) return true;
+    return row.verificationStatus === "unconfirmed";
+  });
+}
+
+function aliasKeys(row: CatalogOffering): string[] {
+  const hub = row.vendorId.includes(":") ? row.vendorId.slice(0, row.vendorId.indexOf(":")) : "";
+  const keys: string[] = [];
+  for (const oldId of row.mergedFrom) {
+    if (!oldId) continue;
+    keys.push(oldId);
+    if (hub && !oldId.includes("--") && !oldId.includes(":")) {
+      keys.push(`${hub}--${oldId}`);
+      keys.push(`${hub}:${oldId}`);
+    }
+  }
+  return keys;
+}
+
+/** Resolve a current id or a merged_from / app alias. same_vendor_as ids are not folded in. */
+export function findCatalogOffering(
+  rows: readonly CatalogOffering[],
+  requested: string,
+): { offering: CatalogOffering; redirectedFrom: string | null } | null {
+  const direct = rows.find((row) => row.id === requested || row.vendorId === requested);
+  if (direct) return { offering: direct, redirectedFrom: null };
+  const mapped = APP_ID_ALIASES[requested];
+  if (mapped) {
+    const target = rows.find((row) => row.id === mapped || row.vendorId === mapped);
+    if (target) return { offering: target, redirectedFrom: requested };
+  }
+  const hit = rows.find((row) => aliasKeys(row).includes(requested) && row.id !== requested && row.vendorId !== requested);
+  if (!hit) return null;
+  return { offering: hit, redirectedFrom: requested };
 }
 
 function nightRank(name: string): number {
@@ -555,6 +597,7 @@ function vendorFromExport(row: Record<string, unknown>): VendorRow {
     closed: row.closed === true,
     new_record: row.new_record === true,
     merged_from: asArray<string>(row.merged_from),
+    same_vendor_as: asArray<string>(row.same_vendor_as),
     origin: row.origin === "app" ? "app" : "hub",
     listed: row.listed !== false,
     raw: row.raw ?? {},
@@ -609,6 +652,7 @@ export async function counts(db: Db): Promise<{ vendors: number; offerings: numb
 }
 
 export function offeringJson(row: CatalogOffering): Record<string, unknown> {
+  const source = /^https?:\/\//i.test(row.sourceUrl) ? row.sourceUrl : null;
   return {
     id: row.id,
     vendorId: row.vendorId,
@@ -617,14 +661,15 @@ export function offeringJson(row: CatalogOffering): Record<string, unknown> {
     area: row.area,
     mileMarker: row.mileMarker,
     description: row.description,
-    sourceUrl: row.sourceUrl,
-    source_url: row.sourceUrl,
+    sourceUrl: source,
+    source_url: source,
     lastChecked: row.lastChecked,
     last_checked: row.lastChecked,
     stale: row.stale === true,
     verificationStatus: row.verificationStatus,
     unconfirmed: row.verificationStatus === "unconfirmed",
     closed: row.closed === true,
+    past: row.past === true,
     unitPriceCents: row.unitPriceCents,
     priceLabel: row.priceLabel,
     priceKind: row.priceKind,

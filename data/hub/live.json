@@ -370,7 +370,11 @@
       }
     ],
     "verification_status": "updated",
-    "verification_note": "Official music and events pages (checked 2026-12-15) say 'There are no upcoming events at this time'; last officially listed shows are Oct 10, 17, 24, 2026. 17.7 MM, address and phone match backwaterjacks.com. No winter closure statement found, so none recorded."
+    "verification_note": "Official music and events pages (checked 2026-12-15) say 'There are no upcoming events at this time'; last officially listed shows are Oct 10, 17, 24, 2026. 17.7 MM, address and phone match backwaterjacks.com. No winter closure statement found, so none recorded.",
+    "same_vendor_as": [
+      "eats--backwater-jack-s",
+      "nights--backwater-jack-s"
+    ]
   },
   {
     "id": "bear-bottom",
@@ -416,7 +420,12 @@
     "verification_status": "updated",
     "verification_note": "Official homepage banner (checked 2026-12-15): 'CLOSED FOR THE SEASON! THANK YOU FOR A GREAT 2026 SEASON!' Same page still advertises 'live music every weekend, from karaoke to classic rock and country hits' and boat docks. Address and phone match. No dated band schedule is published.",
     "cross_category_note": "Live + Stays. Phone is the same number, (573) 374-6905, in both; only formatting differs. Official site advertises live music every weekend; closed for the season.",
-    "schedule": []
+    "schedule": [],
+    "same_vendor_as": [
+      "eats--bear-bottom-resort-black-bear-restaurant-bear-den-pub-da-pub",
+      "nights--bear-bottom",
+      "stays--bear-bottom-resort"
+    ]
   },
   {
     "id": "bulldogs-beachhouse",
@@ -623,7 +632,10 @@
       }
     ],
     "verification_status": "updated",
-    "verification_note": "Official site (checked 2026-12-15) lists address 121 Teton Lane, Camdenton and hours; official Facebook intro says '33 mile marker by water' (MM now source-backed). The site publishes no band schedule, so the Sep 2026 acts (from the GDG ad) remain unconfirmed past shows."
+    "verification_note": "Official site (checked 2026-12-15) lists address 121 Teton Lane, Camdenton and hours; official Facebook intro says '33 mile marker by water' (MM now source-backed). The site publishes no band schedule, so the Sep 2026 acts (from the GDG ad) remain unconfirmed past shows.",
+    "same_vendor_as": [
+      "nights--bulldogs-beachhouse"
+    ]
   },
   {
     "id": "captain-rons",
@@ -861,7 +873,10 @@
     ],
     "verification_status": "updated",
     "verification_note": "Official events page (checked 2026-12-15): fall/winter calendar shows Fri-Sun opening from Oct 5, 'Nov 1 final day of the regular season', Nov 25 Blackout Wednesday, and Dec 5 and Dec 12 Pop-Up Christmas Parties (5-9 pm); no live music listed after Oct 31 (The Nobodies, 7-11 pm). Homepage hours still read 'Open Thu - Sun at 11AM'. MM 34.5 is not published on the official site (kept from earlier catalog, unconfirmed). Address matches official '82 Aloha Ln. Sunrise Beach, MO'; ZIP 65079 not on the official page.",
-    "cross_category_note": "Also in Eats. Address agrees with official '82 Aloha Ln. Sunrise Beach, MO' (only the ZIP differs by formatting); live-music calendar kept here, food/hours in Eats."
+    "cross_category_note": "Also in Eats. Address agrees with official '82 Aloha Ln. Sunrise Beach, MO' (only the ZIP differs by formatting); live-music calendar kept here, food/hours in Eats.",
+    "same_vendor_as": [
+      "eats--captain-ron-s-lakefront-restaurant-and-resort"
+    ]
   },
   {
     "id": "casablanca-pub-grill",
@@ -1160,7 +1175,11 @@
       }
     ],
     "verification_status": "updated",
-    "verification_note": "Official site and official live-music page (checked 2026-12-15) list upcoming live shows with times, Dec 16 through Jan 15. Open daily except Thanksgiving, Christmas Eve and Christmas Day. Address and phone match. MM not published (Strip, off-water)."
+    "verification_note": "Official site and official live-music page (checked 2026-12-15) list upcoming live shows with times, Dec 16 through Jan 15. Open daily except Thanksgiving, Christmas Eve and Christmas Day. Address and phone match. MM not published (Strip, off-water).",
+    "same_vendor_as": [
+      "eats--casablanca-pub-grill",
+      "nights--casablanca"
+    ]
   },
   {
     "id": "coconuts-caribbean",
@@ -1205,7 +1224,11 @@
     "socials": "—",
     "verification_status": "updated",
     "verification_note": "Official homepage (checked 2026-12-15) shows a 'Stay tuned for 2027 updates!' banner and still advertises live music and events every week; no dated schedule, address or phone text on the page fetched, so earlier address/phone are carried over unconfirmed. Banner does not say closed; none recorded.",
-    "schedule": []
+    "schedule": [],
+    "same_vendor_as": [
+      "eats--coconuts-at-the-lake",
+      "nights--coconuts"
+    ]
   },
   {
     "id": "dog-days",
@@ -1395,7 +1418,11 @@
       }
     ],
     "verification_status": "updated",
-    "verification_note": "Official homepage (checked 2026-12-15) states 'located at the 19-mile marker' and 'Dock your boat at one of our spacious slips' (MM and boat-up now source-backed); arm not stated. Official events page lists no dated shows (describes Shootout, boat shows, Canine Cannonball, White Party only). No closure/season statement found. Sep entries are past."
+    "verification_note": "Official homepage (checked 2026-12-15) states 'located at the 19-mile marker' and 'Dock your boat at one of our spacious slips' (MM and boat-up now source-backed); arm not stated. Official events page lists no dated shows (describes Shootout, boat shows, Canine Cannonball, White Party only). No closure/season statement found. Sep entries are past.",
+    "same_vendor_as": [
+      "eats--dog-days-bar-and-grill",
+      "nights--dog-days-bar-and-grill"
+    ]
   },
   {
     "id": "franky-and-louies",
@@ -1441,7 +1468,12 @@
     "verification_status": "updated",
     "verification_note": "Official homepage (checked 2026-12-15): 'CLOSED UNTIL NEXT SUMMER'; end-of-season thank-you post. Address 1028 Deer Valley Rd, Sunrise Beach, MO 65079 and phone (573) 374-5750 match. MM 10 is not on the official site (kept, unconfirmed). Both https://frankyandlouies.com/ and https://www.frankyandlouies.com/ load the same site.",
     "cross_category_note": "Eats + Live + Nights. Official site prints 1028 Deer Valley Rd, Sunrise Beach, MO 65079; both www and non-www load the same site; standardized to https://www.frankyandlouies.com/ (matches Eats/Nights). Closed until next summer per official site.",
-    "schedule": []
+    "schedule": [],
+    "same_vendor_as": [
+      "boats--franky-and-louies-boat-rentals",
+      "eats--franky-and-louies-sunrise-beach",
+      "nights--franky-and-louie-s-beachfront-bar-and-grill"
+    ]
   },
   {
     "id": "h-toads",
@@ -1624,7 +1656,11 @@
     ],
     "verification_status": "updated",
     "verification_note": "Official sites (checked 2026-12-15): htoads.com shows '7 Mile Marker' and lists only New Year's Eve; camdenonthelake.com/live-music-concerts lists New Year's Eve 2026 (Dec 31) with 'Bad Habit' on the event card, details/time 'coming soon', and a Jan 15-17 yoga retreat (not music). Address: htoads.com prints 2325 Bittersweet Rd, camdenonthelake.com prints 2359 Bittersweet Rd., Lake Ozark, MO 65049; both official, so both recorded (2359 kept as the resort/complex address). Toad Island is seasonal; Sep shows are past.",
-    "cross_category_note": "Eats + Live + Nights. Official htoads.com prints 2325 Bittersweet Rd, camdenonthelake.com prints 2359 Bittersweet Rd., Lake Ozark, MO 65049; both official, conflict stays flagged for HQ. Official fact placing it in Live: resort page lists live music/concerts as the venue's main draw (national acts, Fri/Sat headliners)."
+    "cross_category_note": "Eats + Live + Nights. Official htoads.com prints 2325 Bittersweet Rd, camdenonthelake.com prints 2359 Bittersweet Rd., Lake Ozark, MO 65049; both official, conflict stays flagged for HQ. Official fact placing it in Live: resort page lists live music/concerts as the venue's main draw (national acts, Fri/Sat headliners).",
+    "same_vendor_as": [
+      "eats--h-toads-lake-ozark",
+      "nights--h-toad-s-horny-toad-entertainment-complex"
+    ]
   },
   {
     "id": "landshark-margaritaville",
@@ -1682,6 +1718,11 @@
         "source_url": "https://lakeoftheozarks.landsharkbarandgrill.com/",
         "verification_status": "confirmed"
       }
+    ],
+    "same_vendor_as": [
+      "eats--landshark-bar-and-grill-margaritaville-lake-resort",
+      "nights--landshark",
+      "nights--landshark-bar-and-grill-tiki-hut"
     ]
   },
   {
@@ -1763,7 +1804,10 @@
     ],
     "verification_status": "updated",
     "verification_note": "Official lazygators.com/events (checked 2026-12-15) shows 'No items found' (no concerts listed); site prints '7MM' and 'Adjacent to Shady Gators, Sweet William Rd, Lake Ozark, MO 65049'; street number 132 is taken from shadygators.com. Sep entries are past.",
-    "cross_category_note": "Same campus as Shady Gators (132 Sweet William Rd); official lazygators.com says 'Adjacent to Shady Gators'."
+    "cross_category_note": "Same campus as Shady Gators (132 Sweet William Rd); official lazygators.com says 'Adjacent to Shady Gators'.",
+    "same_vendor_as": [
+      "eats--lazy-gators"
+    ]
   },
   {
     "id": "level-5",
@@ -2019,7 +2063,12 @@
     ],
     "verification_status": "updated",
     "verification_note": "Official martybyrde.com (checked 2026-12-15) says 'Live Events Nightly - Music, DJs, Themed Nights' with no dated schedule, and publishes Oct-Mar hours. Duane Ramelot / Sep 19 acts come from the GDG ad and are not on the official site (past, unconfirmed). Address and phone match.",
-    "cross_category_note": "Eats + Nights (Club Byrde) overlap. Official site lists 'Live Events Nightly - Music, DJs, Themed Nights' so Live keeps the venue; Club Byrde stays with Nights."
+    "cross_category_note": "Eats + Nights (Club Byrde) overlap. Official site lists 'Live Events Nightly - Music, DJs, Themed Nights' so Live keeps the venue; Club Byrde stays with Nights.",
+    "same_vendor_as": [
+      "eats--marty-byrdes",
+      "nights--club-byrde",
+      "nights--marty-byrdes"
+    ]
   },
   {
     "id": "nautifish-rum-bar",
@@ -2212,7 +2261,11 @@
     ],
     "verification_status": "updated",
     "verification_note": "Official site (checked 2026-12-15) prints 'Lake Of The Ozarks 3.5 mm' and phone 573 410 9211, resolving the MM conflict (Eats 3.2, Live 3.3, Nights 3.5) to 3.5. The site gives no street address, schedule or season dates (page footer 2023; 'hiring for the upcoming 2026 season'), so address 1022 Nautica Rd is carried over unconfirmed (Nights lists 1022 N. Rutledge Rd, also unconfirmed). Sep entries are past.",
-    "cross_category_note": "Eats + Live + Nights. MM decided by the official site: 3.5 (Eats 3.2 and Live 3.3 superseded). Phone 573 410 9211 official (573-286-2226 not supported). Street address not on official site."
+    "cross_category_note": "Eats + Live + Nights. MM decided by the official site: 3.5 (Eats 3.2 and Live 3.3 superseded). Phone 573 410 9211 official (573-286-2226 not supported). Street address not on official site.",
+    "same_vendor_as": [
+      "eats--nautifish-rum-bar",
+      "nights--nautifish-rum-bar"
+    ]
   },
   {
     "id": "neon-taco",
@@ -2372,7 +2425,11 @@
     ],
     "verification_status": "updated",
     "verification_note": "Official site (checked 2026-12-15): address 1076 Bagnell Dam Blvd, Lake Ozark, MO 65049 and tel (573) 964-6064 match; homepage says 'Live Music ft DJ Z ... all summer long'; an official post says boats can dock (reservation-only new dock plus two first-come docks), so boat-up is published. No mile marker is published, and Live (0) and Eats (1.5) disagree, so MM is cleared to null. Calendar button is not readable (404 on /calendar); Facebook fetch timed out twice. Sep acts are past.",
-    "cross_category_note": "Eats + Live. MM conflict (Live 0 vs Eats 1.5): official site publishes no MM, so left blank in Live; Eats should not keep 1.5 without a source either."
+    "cross_category_note": "Eats + Live. MM conflict (Live 0 vs Eats 1.5): official site publishes no MM, so left blank in Live; Eats should not keep 1.5 without a source either.",
+    "same_vendor_as": [
+      "eats--neon-taco",
+      "nights--neon-taco"
+    ]
   },
   {
     "id": "ozarks-amphitheater",
@@ -2692,7 +2749,12 @@
       }
     ],
     "verification_status": "confirmed",
-    "verification_note": "Official events and home pages (checked 2026-12-15): 'During peak season, live bands take the stage Thursday through Sunday'; resort open year-round; address '9 Peace Maker Drive, Sunrise Beach, MO 65079' and phone match. No dated schedule published. Sep entries are past."
+    "verification_note": "Official events and home pages (checked 2026-12-15): 'During peak season, live bands take the stage Thursday through Sunday'; resort open year-round; address '9 Peace Maker Drive, Sunrise Beach, MO 65079' and phone match. No dated schedule published. Sep entries are past.",
+    "same_vendor_as": [
+      "eats--papa-chubby-s-restaurant",
+      "nights--papa-chubby-s-restaurant-nightlife-live",
+      "stays--papa-chubby-s-lakeside-resort"
+    ]
   },
   {
     "id": "shady-gators",
@@ -2772,7 +2834,11 @@
     ],
     "verification_status": "updated",
     "verification_note": "Official homepage (checked 2026-12-15) banner: 'CLOSED for the season!'. The page also carries stale/template content (2024 event listings, a 2027 copyright, placeholder text), so treat other details on it with caution. Address 132 Sweet William Rd, Lake Ozark, MO 65049 and phone confirmed, resolving the Eats address conflict.",
-    "cross_category_note": "Eats + Live. Official shadygators.com: 132 Sweet William Rd, Lake Ozark, MO 65049 (Live's address is right; Eats' 'campus' wording can be replaced)."
+    "cross_category_note": "Eats + Live. Official shadygators.com: 132 Sweet William Rd, Lake Ozark, MO 65049 (Live's address is right; Eats' 'campus' wording can be replaced).",
+    "same_vendor_as": [
+      "eats--shady-gators-lake-ozark",
+      "nights--shady-gators"
+    ]
   },
   {
     "id": "blue-cat-lounge",
@@ -2818,7 +2884,12 @@
     "verification_status": "updated",
     "verification_note": "Official page (checked 2026-12-15): 'Returning in MARCH 2027'; all weekday hours show Closed; 'Live music all summer long ... Memorial Day through Labor Day ... nearly every weekend'; dock at 'Workman's Hollow Cove at the 8 mile marker on Horseshoe Bend'; phone (573) 365-2634 (Nights' 365-2635 is wrong); 677 Outer Dr.",
     "cross_category_note": "Eats/Nights + Live. Official page: phone (573) 365-2634 (Live correct; Nights' 365-2635 wrong). Official page also lists 'Live music ... Memorial Day through Labor Day', which places it in Live; closed until March 2027.",
-    "schedule": []
+    "schedule": [],
+    "same_vendor_as": [
+      "eats--blue-cat-lounge-alhonna-resort",
+      "nights--blue-cat-lounge",
+      "stays--alhonna-resort"
+    ]
   },
   {
     "id": "encore-lakeside-grill",
@@ -3202,7 +3273,11 @@
     ],
     "verification_status": "updated",
     "verification_note": "Official events page (checked 2026-12-15) lists dated live music Dec 15 through Mar 28, 2027; street address 3076 Bagnell Dam Boulevard (previously blank). Same operator/page as The Resort at Lake of the Ozarks (theresortlakeozark.com events page is identical), so not counted as a separate venue. NYE: a package is required for the Sky Bar and live music.",
-    "cross_category_note": "Eats + Live. Official events page at theencoregrill.com/the-encore-events/ is the live-music source; both www and non-www load, standardized to https://www.theencoregrill.com/. Same page is mirrored at theresortlakeozark.com (The Resort at Lake of the Ozarks)."
+    "cross_category_note": "Eats + Live. Official events page at theencoregrill.com/the-encore-events/ is the live-music source; both www and non-www load, standardized to https://www.theencoregrill.com/. Same page is mirrored at theresortlakeozark.com (The Resort at Lake of the Ozarks).",
+    "same_vendor_as": [
+      "eats--the-encore-lakeside-grill-and-sky-bar",
+      "nights--encore-sky-bar"
+    ]
   },
   {
     "id": "trophy-room-old-kinderhook",
@@ -3248,7 +3323,10 @@
     "verification_status": "unconfirmed",
     "verification_note": "Could not re-confirm live entertainment: oldkinderhook.com home and dining pages (checked 2026-12-15) mention no live music or schedule. Address 678 Old Kinderhook Drive, Camdenton is official (Eats' 56 Club Place conflicts and is not supported); resort phone is 573-317-3500, while (573) 317-3560 is not on the pages read. MM 12 not published. The live-entertainment claim rests on the GDG ad only.",
     "cross_category_note": "Eats + Live. Official oldkinderhook.com contact/footer: 678 Old Kinderhook Drive, Camdenton, MO 65020 (Live's address correct; Eats' 56 Club Place unsupported). Resort phone 573-317-3500; neither 317-3560 value is on the official pages read.",
-    "schedule": []
+    "schedule": [],
+    "same_vendor_as": [
+      "eats--the-trophy-room-at-old-kinderhook"
+    ]
   },
   {
     "id": "tuckers-shuckers",
@@ -3293,6 +3371,10 @@
     "socials": "—",
     "verification_status": "updated",
     "verification_note": "Official site (checked 2026-12-15): 'Open 7 Days a Week, Year Round'; Sun-Thu 11 AM-9 PM; page text says 'Live music ... enhance the energetic ambiance' but publishes no schedule. Address 1339 Bagnell Dam Blvd and phone 573-365-9769 match; the site shows ZIP both 65049 and 65064.",
-    "schedule": []
+    "schedule": [],
+    "same_vendor_as": [
+      "eats--tucker-s-shuckers-oysters-and-tap",
+      "nights--tucker-s-shuckers-oysters-and-tap"
+    ]
   }
 ]

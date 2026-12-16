@@ -75,7 +75,10 @@
     "indoor_outdoor": "Indoor cave (~60°F) + outdoor trail",
     "uncertainty": "Special tours/events may have different hours; call 573-346-2676. Lantern tours run Memorial Day–Labor Day Saturdays so not available in December.",
     "verification_status": "updated",
-    "verification_note": "CONFLICT RESOLVED: homepage (earlier 9–5 through late Oct) and Hours & Rates now agree: 9–5 through Oct 30, 9–4 from Oct 31. Play MM 10 vs weddings ~10½: Bridal Cave's own blog (2016-06-16, 2017, 2019) says 10.5 MM Big Niangua Arm, so MM updated to 10.5 (bridalcave.com itself states no MM). Open year round; closed Dec 25."
+    "verification_note": "CONFLICT RESOLVED: homepage (earlier 9–5 through late Oct) and Hours & Rates now agree: 9–5 through Oct 30, 9–4 from Oct 31. Play MM 10 vs weddings ~10½: Bridal Cave's own blog (2016-06-16, 2017, 2019) says 10.5 MM Big Niangua Arm, so MM updated to 10.5 (bridalcave.com itself states no MM). Open year round; closed Dec 25.",
+    "same_vendor_as": [
+      "weddings--bridal-cave-and-thunder-mountain-park"
+    ]
   },
   {
     "id": "camdenton-aquatic-center",
@@ -224,7 +227,11 @@
     "subcategory": "Combo (bowling + arcade + billiards)",
     "indoor_outdoor": "Indoor",
     "verification_status": "updated",
-    "verification_note": "CONFLICT RESOLVED: one official Fin City page (checked 2026-12-15) gives per-activity hours: bowling 'open daily, hours vary', arcade 10am–10pm, billiards 7am–10pm. The earlier 'arcade 10–10 vs activities page hours vary' clash is just different scopes (the resort activities page says 'open daily; hours vary'). Third-party bowling directory weekday 2–10/weekend 12–10 not adopted. Phone 573-348-3131 (resort main)."
+    "verification_note": "CONFLICT RESOLVED: one official Fin City page (checked 2026-12-15) gives per-activity hours: bowling 'open daily, hours vary', arcade 10am–10pm, billiards 7am–10pm. The earlier 'arcade 10–10 vs activities page hours vary' clash is just different scopes (the resort activities page says 'open daily; hours vary'). Third-party bowling directory weekday 2–10/weekend 12–10 not adopted. Phone 573-348-3131 (resort main).",
+    "same_vendor_as": [
+      "stays--margaritaville-lake-resort-lake-of-the-ozarks",
+      "weddings--margaritaville-lake-resort-lake-of-the-ozarks-formerly-tan-tar-a"
+    ]
   },
   {
     "id": "gran-rally-go-karts",
@@ -714,7 +721,10 @@
     "subcategory": "golf (Weiskopf championship)",
     "visitor_fact": "Public 18-hole par-71 at gated lakeside resort (12 MM Big Niangua).",
     "verification_status": "updated",
-    "verification_note": "Official golf page (2026-12-15) gave addresses/phones (previously blank): two official addresses (golf shop 58 Club Place; footer 678 Old Kinderhook Dr). Green fees and tee-time hours still not published; December golf availability unconfirmed (weather-dependent outdoor). Resort's outdoor ice rink is listed as a separate new record."
+    "verification_note": "Official golf page (2026-12-15) gave addresses/phones (previously blank): two official addresses (golf shop 58 Club Place; footer 678 Old Kinderhook Dr). Green fees and tee-time hours still not published; December golf availability unconfirmed (weather-dependent outdoor). Resort's outdoor ice rink is listed as a separate new record.",
+    "same_vendor_as": [
+      "weddings--old-kinderhook"
+    ]
   },
   {
     "id": "osage-beach-city-park",
@@ -787,7 +797,10 @@
     "subcategory": "golf",
     "visitor_fact": "Destination golf resort with multi-nine layout under renovation phases.",
     "verification_status": "confirmed",
-    "verification_note": "Official site (2026-12-15): 400 Osage Hills Rd, (573) 365-1950 confirmed; Links Nine third-phase renovation, scheduled to reopen April 2027 (matches). Rates remain quote-based/unpublished. Outdoor golf — December play weather-dependent, call."
+    "verification_note": "Official site (2026-12-15): 400 Osage Hills Rd, (573) 365-1950 confirmed; Links Nine third-phase renovation, scheduled to reopen April 2027 (matches). Rates remain quote-based/unpublished. Outdoor golf — December play weather-dependent, call.",
+    "same_vendor_as": [
+      "weddings--osage-national-golf-resort"
+    ]
   },
   {
     "id": "ozark-caverns-lotosp",
@@ -1051,7 +1064,10 @@
     "subcategory": "spa",
     "indoor_outdoor": "Indoor",
     "verification_status": "updated",
-    "verification_note": "Official spa page 2026-12-15: hours unchanged and holiday hours added; phone 573-365-8108 added. Price correction: the prior 'Swedish 50 min $130/$145' is not on the current menu — the nearest is Signature Koi Massage (Swedish strokes) 50 min $145/$160; amenity pass $45 Mon–Thu unchanged. Indoor, open in December."
+    "verification_note": "Official spa page 2026-12-15: hours unchanged and holiday hours added; phone 573-365-8108 added. Price correction: the prior 'Swedish 50 min $130/$145' is not on the current menu — the nearest is Signature Koi Massage (Swedish strokes) 50 min $145/$160; amenity pass $45 Mon–Thu unchanged. Indoor, open in December.",
+    "same_vendor_as": [
+      "stays--the-lodge-of-four-seasons"
+    ]
   },
   {
     "id": "sugar-creek-mini-golf",
@@ -1208,7 +1224,10 @@
     "indoor_outdoor": "Mixed (open deck + climate salon)",
     "uncertainty": "Confirm boarding point per booking.",
     "verification_status": "updated",
-    "verification_note": "BOATS CONFLICT RESOLVED: official page 2026-12-15 says both narrated cruises are 1.5 h and booked by demand (minimum passengers) — boats record's 'demand-based' wording is consistent with play's board/depart times (kept as prior-check, not shown as text now). Boarding = Margaritaville Resort, Osage Beach; the Bagnell Dam mention refers to the sister Celebration Cruises location. Prices unchanged; phone/email added. December sailings not confirmed (demand/seasonal) — call."
+    "verification_note": "BOATS CONFLICT RESOLVED: official page 2026-12-15 says both narrated cruises are 1.5 h and booked by demand (minimum passengers) — boats record's 'demand-based' wording is consistent with play's board/depart times (kept as prior-check, not shown as text now). Boarding = Margaritaville Resort, Osage Beach; the Bagnell Dam mention refers to the sister Celebration Cruises location. Prices unchanged; phone/email added. December sailings not confirmed (demand/seasonal) — call.",
+    "same_vendor_as": [
+      "boats--tropic-island"
+    ]
   },
   {
     "id": "willmore-lodge-museum-visitor-center",
@@ -1244,7 +1263,10 @@
     "subcategory": "Self-guided museum / visitor center (not a dam plant tour)",
     "indoor_outdoor": "Indoor + grounds",
     "verification_status": "unconfirmed",
-    "verification_note": "Official willmorelodge.com (museum.html, /, general_info) returned HTTP 500 on 2026-12-15 after 2 tries per rule; not re-confirmed. Third-party (bestlakeattractions.com, not adopted) agrees on address 1 Willmore Lane, free admission, closed Sundays/holidays, phone (573) 964-1008 (unverified). Prior hours kept as of Sep 2026 check. Indoor museum likely open in December Mon–Sat but unconfirmed."
+    "verification_note": "Official willmorelodge.com (museum.html, /, general_info) returned HTTP 500 on 2026-12-15 after 2 tries per rule; not re-confirmed. Third-party (bestlakeattractions.com, not adopted) agrees on address 1 Willmore Lane, free admission, closed Sundays/holidays, phone (573) 964-1008 (unverified). Prior hours kept as of Sep 2026 check. Indoor museum likely open in December Mon–Sat but unconfirmed.",
+    "same_vendor_as": [
+      "weddings--willmore-lodge"
+    ]
   },
   {
     "id": "winner-s-circle-go-karts",
@@ -1434,7 +1456,10 @@
     "verification_status": "confirmed",
     "verification_note": "NEW venue (not in prior 34). Official page 2026-12-15: 'The Ice is now open for Winter 2026-2027'. Season dates on page conflict by a day (Dec 2/3 start; Feb 28/Mar 1 end); weather-dependent.",
     "new": true,
-    "new_record": true
+    "new_record": true,
+    "same_vendor_as": [
+      "weddings--old-kinderhook"
+    ]
   },
   {
     "category": "play",

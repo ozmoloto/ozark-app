@@ -124,7 +124,10 @@
     "boat_up_notes": "Strip land address; no boat-dock claim found on official homepage.",
     "operating_status": "Operating (official site live 2026-09-05)",
     "verification_status": "confirmed",
-    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted."
+    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted.",
+    "same_vendor_as": [
+      "nights--alley-cats"
+    ]
   },
   {
     "id": "andy-s-frozen-custard",
@@ -285,7 +288,11 @@
     "boat_up_notes": "Official menu footer: 17.7 MM Lake of the Ozarks. Waterfront bar & grill; treat as boat-up. Slip-count/public-dock rules not published on the fetched menu page.",
     "operating_status": "Closed for the season (official site, checked 2026-12-15)",
     "verification_status": "updated",
-    "verification_note": "Seasonal closure posted on official site: Restaurant Closed for the Season; Sushi Closed for the Season"
+    "verification_note": "Seasonal closure posted on official site: Restaurant Closed for the Season; Sushi Closed for the Season",
+    "same_vendor_as": [
+      "live--backwater-jacks",
+      "nights--backwater-jack-s"
+    ]
   },
   {
     "id": "bandana-s-bar-b-q",
@@ -415,7 +422,12 @@
     "boat_up_notes": "Official bearbottomresort.com: resort docks / covered slips.",
     "operating_status": "Closed for the season (official site, checked 2026-12-15)",
     "verification_status": "updated",
-    "verification_note": "Seasonal closure posted on official site: CLOSED FOR THE SEASON! THANK YOU FOR A GREAT 2026 SEASON! SEE YOU IN 2027! (Black Bear Restaurant and Bear Den Pub closed for the season)"
+    "verification_note": "Seasonal closure posted on official site: CLOSED FOR THE SEASON! THANK YOU FOR A GREAT 2026 SEASON! SEE YOU IN 2027! (Black Bear Restaurant and Bear Den Pub closed for the season)",
+    "same_vendor_as": [
+      "live--bear-bottom",
+      "nights--bear-bottom",
+      "stays--bear-bottom-resort"
+    ]
   },
   {
     "id": "bentley-s-restaurant",
@@ -544,7 +556,12 @@
     "boat_up_notes": "Official: tie up at dock; Workman's Hollow Cove 8 MM Horseshoe Bend. GDG claim (labeled): enclosed fishing dock.",
     "operating_status": "Operating (official Alhonna Blue Cat page live)",
     "verification_status": "updated",
-    "verification_note": "Official Alhonna page: \"Returning in MARCH 2027\"; every day currently shown Closed. Was Sun–Wed 8–8, Thu–Sat 8–10."
+    "verification_note": "Official Alhonna page: \"Returning in MARCH 2027\"; every day currently shown Closed. Was Sun–Wed 8–8, Thu–Sat 8–10.",
+    "same_vendor_as": [
+      "live--blue-cat-lounge",
+      "nights--blue-cat-lounge",
+      "stays--alhonna-resort"
+    ]
   },
   {
     "id": "boathouse-lakeside-bar-and-grill-village-marina",
@@ -668,7 +685,7 @@
     "record_type": "place",
     "name": "Breezes",
     "source_url": "https://4seasonsresort.com/breezes-casual-dining/",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-16",
     "location": {
       "mile_marker": null,
       "arm": null,
@@ -687,11 +704,13 @@
     "tags": [],
     "notes": "Patio overlooks cloverleaf pool and Japanese Gardens (official). No dish-level official menu fetched. Fire & Ice Patio and Bar is adjacent and seasonal (see next record).",
     "source_files": [
-      "ozarks-eats/lake-ozark/catalog.json"
+      "ozarks-eats/lake-ozark/catalog.json",
+      "ozarks-eats/camdenton/catalog.json"
     ],
     "sources": [
       "https://4seasonsresort.com/breezes-casual-dining/",
-      "https://4seasonsresort.com/dining/"
+      "https://4seasonsresort.com/dining/",
+      "https://4seasonsresort.com/breezes/"
     ],
     "cuisine_type": "Casual American; breakfast and lunch",
     "boat_up": "yes",
@@ -700,46 +719,14 @@
     "seasonal_notes": "Official site (checked 2026-12-15): Breezes Restaurant and Bar is closed for the winter season (site points to HK’s for breakfast and lunch)",
     "operating_status": "Closed for the season (official site, checked 2026-12-15)",
     "verification_status": "updated",
-    "verification_note": "Seasonal closure posted on official site: Breezes Restaurant and Bar is closed for the winter season (site points to HK’s for breakfast and lunch)"
-  },
-  {
-    "id": "breezes-lodge-of-four-seasons",
-    "category": "eats",
-    "record_type": "place",
-    "name": "Breezes (Lodge of Four Seasons)",
-    "source_url": "https://4seasonsresort.com/breezes/",
-    "last_checked": "2026-12-15",
-    "location": {
-      "mile_marker": null,
-      "arm": null,
-      "road": "315 Four Seasons Drive",
-      "town": "Four Seasons",
-      "detail": null
-    },
-    "address": "315 Four Seasons Drive, Lake Ozark, MO 65049 (Lodge of Four Seasons)",
-    "phone": "573-365-3000",
-    "website": "https://4seasonsresort.com/breezes/",
-    "email": null,
-    "hours": "Official: \"Starting May 4th, Breeze's will be open for breakfast and lunch.\" No clock hours published on the Breezes page. Dining hub: \"Open seasonally.\"",
-    "price_range": "not verified",
-    "status": null,
-    "bookability": "not verified",
-    "tags": [],
-    "notes": "Hotel restaurant. No itemized official menu fetched. Patio by cloverleaf pool / Japanese Gardens described.",
-    "source_files": [
-      "ozarks-eats/camdenton/catalog.json"
+    "verification_note": "Merged breezes-lodge-of-four-seasons into breezes-lake-ozark on 2026-12-16 (OE-2): same business, same address. Rechecked 2026-12-16: https://4seasonsresort.com/breezes-casual-dining/ still says \"Breezes Restaurant and Bar is closed for the winter season. Please enjoy breakfast and lunch at HK’s Restaurant near the lobby.\" The merged record’s URL https://4seasonsresort.com/breezes/ now shows only generic Lodge content (no Breezes text). CONFLICT (values from merged record breezes-lodge-of-four-seasons, source https://4seasonsresort.com/breezes/, as recorded 2026-12-15; survivor value kept, not chosen as correct): name: \"Breezes (Lodge of Four Seasons)\"; source_url: \"https://4seasonsresort.com/breezes/\"; location.town: \"Four Seasons\"; address: \"315 Four Seasons Drive, Lake Ozark, MO 65049 (Lodge of Four Seasons)\"; phone: \"573-365-3000\"; website: \"https://4seasonsresort.com/breezes/\"; hours: \"Official: \\\"Starting May 4th, Breeze's will be open for breakfast and lunch.\\\" No clock hours published on the Breezes page. Dining hub: \\\"Open seasonally.\\\"\"; notes: \"Hotel restaurant. No itemized official menu fetched. Patio by cloverleaf pool / Japanese Gardens described.\"; cuisine_type: \"Casual American; breakfast and lunch (official)\"; seasonal_notes: \"Official: open seasonally. 2026 page states breakfast/lunch starting May 4th. No published close date.\". | Earlier notes: Seasonal closure posted on official site: Breezes Restaurant and Bar is closed for the winter season (site points to HK’s for breakfast and lunch) | Merged record note: Official site live; name and phone/address match. Hours not re-diffed unless noted.",
+    "merged_from": [
+      "breezes-lake-ozark",
+      "breezes-lodge-of-four-seasons"
     ],
-    "sources": [
-      "https://4seasonsresort.com/breezes/",
-      "https://4seasonsresort.com/dining/"
-    ],
-    "cuisine_type": "Casual American; breakfast and lunch (official)",
-    "boat_up": "yes",
-    "menu_status": "none_found",
-    "reservations": "not verified",
-    "seasonal_notes": "Official: open seasonally. 2026 page states breakfast/lunch starting May 4th. No published close date.",
-    "verification_status": "confirmed",
-    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted."
+    "same_vendor_as": [
+      "stays--the-lodge-of-four-seasons"
+    ]
   },
   {
     "id": "brick-house-gastropub",
@@ -786,6 +773,9 @@
     "merged_from": [
       "brick-house-gastropub",
       "brick-house-gastropub-lake-ozark"
+    ],
+    "same_vendor_as": [
+      "nights--brick-house-gastropub"
     ]
   },
   {
@@ -919,7 +909,10 @@
     "boat_up_notes": "Official: 'come by land or sea.' Homepage describes lakefront, beaches, and tiki bars.",
     "operating_status": "Operating (official hours posted including Labor Day 2026)",
     "verification_status": "updated",
-    "verification_note": "Hours changed: was Wed–Sun 11a–10p (Sept 2026 snapshot). Nights/Live address wording differs (Ln. vs Lane) only."
+    "verification_note": "Hours changed: was Wed–Sun 11a–10p (Sept 2026 snapshot). Nights/Live address wording differs (Ln. vs Lane) only.",
+    "same_vendor_as": [
+      "live--captain-rons"
+    ]
   },
   {
     "id": "carmelita-s",
@@ -1008,6 +1001,10 @@
     "merged_from": [
       "casablanca-and-casagrotto",
       "casablanca-pub-grill"
+    ],
+    "same_vendor_as": [
+      "live--casablanca-pub-grill",
+      "nights--casablanca"
     ]
   },
   {
@@ -1051,7 +1048,10 @@
     "boat_up_notes": "Official: 130 boat slips / main-channel views at 3 MM Big Niangua. GDG claim (labeled): 3 MM Big Niangua.",
     "operating_status": "Operating (official site live)",
     "verification_status": "updated",
-    "verification_note": "Hours changed: was OPEN 7 DAYS Sun–Thu 11–9, Fri–Sat 11–10. Nights phone/website conflict not re-checked beyond the official site."
+    "verification_note": "Hours changed: was OPEN 7 DAYS Sun–Thu 11–9, Fri–Sat 11–10. Nights phone/website conflict not re-checked beyond the official site.",
+    "same_vendor_as": [
+      "nights--the-cave-bar-and-grill"
+    ]
   },
   {
     "id": "chances-r-restaurant-and-lounge",
@@ -1219,6 +1219,10 @@
     "merged_from": [
       "coconuts-at-the-lake",
       "coconuts-caribbean"
+    ],
+    "same_vendor_as": [
+      "live--coconuts-caribbean",
+      "nights--coconuts"
     ]
   },
   {
@@ -1304,7 +1308,11 @@
     "boat_up_notes": "Official: By water, dock at spacious slips; located at the 19-mile marker.",
     "operating_status": "Closed for the season (official site, checked 2026-12-15)",
     "verification_status": "updated",
-    "verification_note": "Seasonal closure posted on official site: Hours CLOSED FOR THE SEASON"
+    "verification_note": "Seasonal closure posted on official site: Hours CLOSED FOR THE SEASON",
+    "same_vendor_as": [
+      "live--dog-days",
+      "nights--dog-days-bar-and-grill"
+    ]
   },
   {
     "id": "domenico-s-italian-restaurant",
@@ -1707,6 +1715,11 @@
     "merged_from": [
       "franky-and-louies-sunrise-beach",
       "franky-and-louie-s-beachfront-bar-and-grill"
+    ],
+    "same_vendor_as": [
+      "boats--franky-and-louies-boat-rentals",
+      "live--franky-and-louies",
+      "nights--franky-and-louie-s-beachfront-bar-and-grill"
     ]
   },
   {
@@ -1797,6 +1810,10 @@
     "merged_from": [
       "h-toad-s-bar-and-grill-camden-on-the-lake",
       "h-toads-lake-ozark"
+    ],
+    "same_vendor_as": [
+      "live--h-toads",
+      "nights--h-toad-s-horny-toad-entertainment-complex"
     ]
   },
   {
@@ -2145,7 +2162,11 @@
     "reservations": "unknown",
     "seasonal_notes": "Hours published as daily; no seasonal close stated on the page fetched.",
     "verification_status": "updated",
-    "verification_note": "Hours changed: was Open Daily 7am–3pm."
+    "verification_note": "Hours changed: was Open Daily 7am–3pm.",
+    "same_vendor_as": [
+      "stays--margaritaville-lake-resort-lake-of-the-ozarks",
+      "weddings--margaritaville-lake-resort-lake-of-the-ozarks-formerly-tan-tar-a"
+    ]
   },
   {
     "id": "jeffreys",
@@ -2323,7 +2344,10 @@
     "boat_up_notes": "Waterfront with docking pictured/marketed; Calypso charter is separate captained product.",
     "operating_status": "Operating (official site live)",
     "verification_status": "confirmed",
-    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted."
+    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted.",
+    "same_vendor_as": [
+      "boats--jolly-calypso"
+    ]
   },
   {
     "id": "lake-billiards-and-sports-bar",
@@ -2451,7 +2475,10 @@
     "boat_up_notes": "Guide: 13 MM Chimney Cove waterfront.",
     "operating_status": "Operating (official site live)",
     "verification_status": "confirmed",
-    "verification_note": "Official site: 98 Oasis Circle, Sunrise Beach; 573-372-8339 (matches). No hours on homepage; Nights hours/phone conflict not resolvable from official site."
+    "verification_note": "Official site: 98 Oasis Circle, Sunrise Beach; 573-372-8339 (matches). No hours on homepage; Nights hours/phone conflict not resolvable from official site.",
+    "same_vendor_as": [
+      "nights--lake-house-13"
+    ]
   },
   {
     "id": "lake-of-the-ozarks-brewing-company",
@@ -2527,7 +2554,10 @@
     "reservations": "not verified",
     "seasonal_notes": "Course is public-access (official). Bar/grill hours page does not state seasonal closure.",
     "verification_status": "confirmed",
-    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted."
+    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted.",
+    "same_vendor_as": [
+      "weddings--lake-valley-golf-club"
+    ]
   },
   {
     "id": "landshark-bar-and-grill-margaritaville-lake-resort",
@@ -2574,7 +2604,14 @@
     "boat_up_notes": "Official: by water at mile marker 26. FAQ: accessible by boat with free docking available.",
     "operating_status": "Operating (official site listing Labor Day weekend 2026 events)",
     "verification_status": "confirmed",
-    "verification_note": "Official hours unchanged: Kitchen & Bar Fri–Sat 11 AM–10 PM, Sun–Thu 11 AM–9 PM (matches the HQ fix list). Only the pools are closed for the season."
+    "verification_note": "Official hours unchanged: Kitchen & Bar Fri–Sat 11 AM–10 PM, Sun–Thu 11 AM–9 PM (matches the HQ fix list). Only the pools are closed for the season.",
+    "same_vendor_as": [
+      "live--landshark-margaritaville",
+      "nights--landshark",
+      "nights--landshark-bar-and-grill-tiki-hut",
+      "stays--margaritaville-lake-resort-lake-of-the-ozarks",
+      "weddings--margaritaville-lake-resort-lake-of-the-ozarks-formerly-tan-tar-a"
+    ]
   },
   {
     "id": "lazy-gators",
@@ -2614,7 +2651,10 @@
     "seasonal_notes": "Official site (checked 2026-12-15): CLOSED for the season!",
     "operating_status": "Closed for the season (official site, checked 2026-12-15)",
     "verification_status": "updated",
-    "verification_note": "Seasonal closure posted on official site: CLOSED for the season!"
+    "verification_note": "Seasonal closure posted on official site: CLOSED for the season!",
+    "same_vendor_as": [
+      "live--lazy-gators"
+    ]
   },
   {
     "id": "li-l-rizzo-s-horseshoe-bend-lake-ozark",
@@ -2779,6 +2819,9 @@
     "merged_from": [
       "lobby-cafe-and-bar-lodge-of-four-seasons",
       "lobby-cafe-and-bar-lodge-of-four-seasons-lake-ozark"
+    ],
+    "same_vendor_as": [
+      "stays--the-lodge-of-four-seasons"
     ]
   },
   {
@@ -2865,11 +2908,11 @@
     "record_type": "place",
     "name": "Malted Monkey",
     "source_url": "https://www.maltedmonkey.com/",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-16",
     "location": {
       "mile_marker": null,
       "arm": null,
-      "road": "MO 65049",
+      "road": "1345 Bagnell Dam Boulevard",
       "town": "Lake Ozark",
       "detail": "Historic Bagnell Dam Strip"
     },
@@ -2877,26 +2920,34 @@
     "phone": "(573) 693-9792",
     "website": "https://www.maltedmonkey.com/",
     "email": null,
-    "hours": "Hours not captured as a complete weekly table this pass — confirm on https://www.maltedmonkey.com/.",
+    "hours": "Official site (checked 2026-12-16): homepage says \"WE’LL SEE YOU AGAIN NEXT SUMMER!\" (ropes course closed for the season; no clock hours published). Santa Monkey holiday pop-up bar at the same address, open for the season November 25-January 2: Thursday 5pm-12am, Friday 5pm-12am, Saturday 12pm-12am (official Santa Monkey FAQ). | Earlier: Hours not captured as a complete weekly table this pass — confirm on https://www.maltedmonkey.com/. | Merged record earlier: Official site: OPEN FULL TIME (no clock hours published on the homepage fetched).",
     "price_range": null,
     "status": "Operating (official site live)",
     "bookability": "None confirmed this pass.",
     "tags": [],
-    "notes": null,
+    "notes": "Starter inventory only: official site is primarily the ropes course ($29 per person). Chamber includes it in restaurants. No fetchable dining menu found. Deepen later.",
     "source_files": [
-      "ozarks-eats/starter-catalog.json"
+      "ozarks-eats/starter-catalog.json",
+      "ozarks-eats/lake-ozark/catalog.json"
     ],
     "sources": [
-      "https://www.maltedmonkey.com/"
+      "https://www.maltedmonkey.com/",
+      "http://lakeareachambermo.chambermaster.com/list/ql/restaurants-food-beverages-21?o=alpha",
+      "https://www.maltedmonkey.com/santa-monkey"
     ],
     "cuisine_type": "Ropes course & restaurant — smash burgers, shakes, beer",
-    "boat_up": "unknown",
+    "boat_up": "no",
     "boat_up_notes": "Strip land address; no boat-dock claim verified.",
     "menu_status": "none_or_unknown",
     "reservations": "None confirmed this pass.",
-    "operating_status": "Operating (official site live)",
-    "verification_status": "confirmed",
-    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted."
+    "operating_status": "Ropes course closed until next summer; Santa Monkey holiday pop-up open Nov 25-Jan 2 (official site, checked 2026-12-16)",
+    "verification_status": "updated",
+    "verification_note": "Merged the-malted-monkey into malted-monkey-lake-ozark on 2026-12-16 (OE-2): same business, same address. Rechecked 2026-12-16 at https://www.maltedmonkey.com/ and https://www.maltedmonkey.com/santa-monkey. Filled from merged record: notes, boat_up, seasonal_notes. CONFLICT (values from merged record the-malted-monkey, source https://www.maltedmonkey.com/, as recorded 2026-12-15; survivor value kept, not chosen as correct): name: \"The Malted Monkey\"; location.town: \"Lake Ozark (Bagnell Dam Strip)\"; address: \"1345 Bagnell Dam Blvd, Lake Ozark, MO 65049\"; hours: \"Official site: OPEN FULL TIME (no clock hours published on the homepage fetched).\"; bookability: \"{\\\"policy\\\": \\\"unknown\\\", \\\"booking_url\\\": null, \\\"notes\\\": \\\"Not stated for dining. Ropes-course rules published separately.\\\"}\"; cuisine_type: \"Ropes-course attraction with restaurant (chamber lists under Restaurants, Food & Beverages)\"; menu_status: \"none_found\"; reservations: \"{\\\"policy\\\": \\\"unknown\\\", \\\"booking_url\\\": null, \\\"notes\\\": \\\"Not stated for dining. Ropes-course rules published separately.\\\"}\". | Earlier notes: Official site live; name and phone/address match. Hours not re-diffed unless noted. | Merged record note: Official site live; name and phone/address match. Hours not re-diffed unless noted. | location.road corrected 2026-12-16 from \"MO 65049\" to \"1345 Bagnell Dam Boulevard\" (official homepage address).",
+    "seasonal_notes": "Ropes course: \"WE’LL SEE YOU AGAIN NEXT SUMMER!\" (official homepage, 2026-12-16). Every holiday season Malted Monkey becomes Santa Monkey, a Christmas pop-up bar with holiday cocktails and bar bites, open November 25-January 2 (official /santa-monkey page, 2026-12-16). Walk-ins welcome; reservations only for the three private igloos (up to 12 guests). Party bookings: 305-431-2472 (official page).",
+    "merged_from": [
+      "malted-monkey-lake-ozark",
+      "the-malted-monkey"
+    ]
   },
   {
     "id": "mama-cita-s-mexican-cantina",
@@ -2991,6 +3042,11 @@
     "merged_from": [
       "marty-byrde-s-gastro-pub",
       "marty-byrdes"
+    ],
+    "same_vendor_as": [
+      "live--marty-byrdes",
+      "nights--club-byrde",
+      "nights--marty-byrdes"
     ]
   },
   {
@@ -3158,7 +3214,11 @@
     "boat_up_notes": "Guide: 40 dock slips; waterfront. Confirm transient diner rules on official site.",
     "operating_status": "Operating (official site live)",
     "verification_status": "unconfirmed",
-    "verification_note": "Official nautifishrumbar.com failed twice here (empty reply). Ozarks HQ fix list says the official site gives MM 3.5. Not re-verified, so MM left unchanged. Nights/Live conflicts on MM/phone/website still open."
+    "verification_note": "Official nautifishrumbar.com failed twice here (empty reply). Ozarks HQ fix list says the official site gives MM 3.5. Not re-verified, so MM left unchanged. Nights/Live conflicts on MM/phone/website still open. | 2026-12-16 (OE-2): official homepage https://www.nautifishrumbar.com/ now loads and shows \"Lake Of The Ozarks 3.5 mm\"; no street address on it. Street CONFLICT still open: eats/live 1022 Nautica Rd vs nights 1022 N. Rutledge Rd. MM field not changed in this dedupe pass.",
+    "same_vendor_as": [
+      "live--nautifish-rum-bar",
+      "nights--nautifish-rum-bar"
+    ]
   },
   {
     "id": "neon-taco",
@@ -3204,7 +3264,11 @@
     "boat_up_notes": "Guide cites 1.5 MM Strip access; public slip claim not verified.",
     "operating_status": "Closed for the season (official site, checked 2026-12-15)",
     "verification_status": "updated",
-    "verification_note": "Seasonal closure posted on official site: CLOSED UNTIL SPRING 2027"
+    "verification_note": "Seasonal closure posted on official site: CLOSED UNTIL SPRING 2027",
+    "same_vendor_as": [
+      "live--neon-taco",
+      "nights--neon-taco"
+    ]
   },
   {
     "id": "on-the-rise-restaurant",
@@ -3439,7 +3503,12 @@
     "boat_up_notes": "Lakeside resort; guest dock imagery/marketing on site — transient diner rules confirm on site.",
     "operating_status": "Operating (official site live)",
     "verification_status": "confirmed",
-    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted."
+    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted.",
+    "same_vendor_as": [
+      "live--papa-chubbys",
+      "nights--papa-chubby-s-restaurant-nightlife-live",
+      "stays--papa-chubby-s-lakeside-resort"
+    ]
   },
   {
     "id": "pappo-s-pizzeria-and-pub-camdenton",
@@ -3567,7 +3636,10 @@
     "boat_up_notes": "Official site: Mile Marker 24. LakeExpo advertorial (same business): arrive by boat or by car; perched at 24 MM. Gas price posted on homepage (dock fuel implied, not specified as public restaurant slips).",
     "operating_status": "Closed for the season (official site, checked 2026-12-15)",
     "verification_status": "updated",
-    "verification_note": "Seasonal closure posted on official site: CLOSED UNTIL SPRING 2027"
+    "verification_note": "Seasonal closure posted on official site: CLOSED UNTIL SPRING 2027",
+    "same_vendor_as": [
+      "nights--paradise-tropical"
+    ]
   },
   {
     "id": "pepperoni-bill-s-pizzeria",
@@ -3856,7 +3928,10 @@
     "boat_up_notes": "Strip land address; no boat-dock claim verified.",
     "operating_status": "Operating (official site live)",
     "verification_status": "confirmed",
-    "verification_note": "Official site still conflicts with itself (header Sun–Thu 11–9 vs body closed Tuesdays). Conflict still open."
+    "verification_note": "Official site still conflicts with itself (header Sun–Thu 11–9 vs body closed Tuesdays). Conflict still open.",
+    "same_vendor_as": [
+      "nights--roxies-roadhouse"
+    ]
   },
   {
     "id": "ruthie-d-s-dining-and-spirits",
@@ -4052,7 +4127,10 @@
     "reservations": "not verified (events/weddings bookable; casual dining policy not stated)",
     "seasonal_notes": "Hilltop inland winery, not waterfront. LakeExpo: new ownership (Booth family, May of an unspecified recent year) planning expanded table service — may change menu.",
     "verification_status": "confirmed",
-    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted."
+    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted.",
+    "same_vendor_as": [
+      "weddings--seven-springs-winery"
+    ]
   },
   {
     "id": "shady-gators-lake-ozark",
@@ -4098,6 +4176,10 @@
     "merged_from": [
       "shady-gators",
       "shady-gators-lake-ozark"
+    ],
+    "same_vendor_as": [
+      "live--shady-gators",
+      "nights--shady-gators"
     ]
   },
   {
@@ -4226,6 +4308,10 @@
     "merged_from": [
       "shorty-pants",
       "shorty-pants-lounge-shorty-pants-lakeside-cajun"
+    ],
+    "same_vendor_as": [
+      "marinas--shorty-pants-marina",
+      "nights--shorty-pants"
     ]
   },
   {
@@ -4875,7 +4961,11 @@
     "boat_up_notes": "Lakeside/marina imagery in Guide; official dock/slip policy for diners not confirmed this pass.",
     "operating_status": "Operating (official site live)",
     "verification_status": "confirmed",
-    "verification_note": "Official hours unchanged. Nights website (www.) vs eats (no www) both resolve; not a real conflict."
+    "verification_note": "Official hours unchanged. Nights website (www.) vs eats (no www) both resolve; not a real conflict.",
+    "same_vendor_as": [
+      "live--encore-lakeside-grill",
+      "nights--encore-sky-bar"
+    ]
   },
   {
     "id": "fish-and-company",
@@ -5138,45 +5228,6 @@
     ]
   },
   {
-    "id": "the-malted-monkey",
-    "category": "eats",
-    "record_type": "place",
-    "name": "The Malted Monkey",
-    "source_url": "https://www.maltedmonkey.com/",
-    "last_checked": "2026-12-15",
-    "location": {
-      "mile_marker": null,
-      "arm": null,
-      "road": "1345 Bagnell Dam Blvd",
-      "town": "Lake Ozark (Bagnell Dam Strip)",
-      "detail": null
-    },
-    "address": "1345 Bagnell Dam Blvd, Lake Ozark, MO 65049",
-    "phone": "(573) 693-9792",
-    "website": "https://www.maltedmonkey.com/",
-    "email": null,
-    "hours": "Official site: OPEN FULL TIME (no clock hours published on the homepage fetched).",
-    "price_range": null,
-    "status": null,
-    "bookability": "{\"policy\": \"unknown\", \"booking_url\": null, \"notes\": \"Not stated for dining. Ropes-course rules published separately.\"}",
-    "tags": [],
-    "notes": "Starter inventory only: official site is primarily the ropes course ($29 per person). Chamber includes it in restaurants. No fetchable dining menu found. Deepen later.",
-    "source_files": [
-      "ozarks-eats/lake-ozark/catalog.json"
-    ],
-    "sources": [
-      "https://www.maltedmonkey.com/",
-      "http://lakeareachambermo.chambermaster.com/list/ql/restaurants-food-beverages-21?o=alpha"
-    ],
-    "cuisine_type": "Ropes-course attraction with restaurant (chamber lists under Restaurants, Food & Beverages)",
-    "boat_up": "no",
-    "menu_status": "none_found",
-    "reservations": "{\"policy\": \"unknown\", \"booking_url\": null, \"notes\": \"Not stated for dining. Ropes-course rules published separately.\"}",
-    "seasonal_notes": "OPEN FULL TIME on official homepage — meaning not stated.",
-    "verification_status": "confirmed",
-    "verification_note": "Official site live; name and phone/address match. Hours not re-diffed unless noted."
-  },
-  {
     "id": "the-office-neighborhood-pub",
     "category": "eats",
     "record_type": "place",
@@ -5212,7 +5263,10 @@
     "menu_status": "none_found",
     "reservations": "not verified",
     "verification_status": "unconfirmed",
-    "verification_note": "Facebook-only; fetch failed twice. Nights conflicts still open."
+    "verification_note": "Facebook-only; fetch failed twice. Nights conflicts still open.",
+    "same_vendor_as": [
+      "nights--the-office-neighborhood-pub"
+    ]
   },
   {
     "id": "the-pancake-house",
@@ -5510,7 +5564,10 @@
     "boat_up_notes": "Phase 2 steakhouse dock pass 2026-09-05: yes for Old Kinderhook lodge marina / private boat ramp / boat slips at 12MM Big Niangua (https://oldkinderhook.com/thelodge/ Play→Marina quote). Caveat: lodge/marina amenity copy, not a published Trophy Room restaurant guest-slip policy; transient diner-only rules unpublished. See gaps/phase2-steakhouse-docks.md.",
     "operating_status": "Operating (official 2026 hours posted)",
     "verification_status": "updated",
-    "verification_note": "Hours changed: was Mon–Thu & Sun 4–9, Fri–Sat 4–10. Mon–Tue not listed on the current page. Official Trophy Room page shows the venue block 56 Club Place, Camdenton (573-317-3560); the site footer shows the resort address 678 Old Kinderhook Dr (the address Live uses). Both are on the official site, so the address was kept. | CONFLICT address: official page https://oldkinderhook.com/dine/the-trophy-room/ (re-fetched 2026-12-15, HTTP 200) venue block reads \"Our Location The Trophy Room at Old Kinderhook 56 Club Place, Camdenton, MO 65020 573-317-3560\", so 56 Club Place has primary-source support and stays in address. Same official site footer (that page and https://oldkinderhook.com/the-trophy-room/) reads \"678 Old Kinderhook Dr, Camdenton, MO 65020\" (resort address; the address Live uses). No winner picked."
+    "verification_note": "Hours changed: was Mon–Thu & Sun 4–9, Fri–Sat 4–10. Mon–Tue not listed on the current page. Official Trophy Room page shows the venue block 56 Club Place, Camdenton (573-317-3560); the site footer shows the resort address 678 Old Kinderhook Dr (the address Live uses). Both are on the official site, so the address was kept. | CONFLICT address: official page https://oldkinderhook.com/dine/the-trophy-room/ (re-fetched 2026-12-15, HTTP 200) venue block reads \"Our Location The Trophy Room at Old Kinderhook 56 Club Place, Camdenton, MO 65020 573-317-3560\", so 56 Club Place has primary-source support and stays in address. Same official site footer (that page and https://oldkinderhook.com/the-trophy-room/) reads \"678 Old Kinderhook Dr, Camdenton, MO 65020\" (resort address; the address Live uses). No winner picked.",
+    "same_vendor_as": [
+      "live--trophy-room-old-kinderhook"
+    ]
   },
   {
     "id": "the-wet-spot-bar-and-grill",
@@ -5587,7 +5644,10 @@
     "menu_status": "none_found",
     "reservations": "unknown",
     "verification_status": "unconfirmed",
-    "verification_note": "No official site; chamber/opengov listings only (fetch blocked). Nights hours conflict still open."
+    "verification_note": "No official site; chamber/opengov listings only (fetch blocked). Nights hours conflict still open.",
+    "same_vendor_as": [
+      "nights--tirebiters-peanut-pub"
+    ]
   },
   {
     "id": "tonka-hills-restaurant",
@@ -5670,7 +5730,11 @@
     "boat_up_notes": "On the Bagnell Dam Strip (land). No boat-dock claim found on the official homepage.",
     "operating_status": "Operating (official hours posted)",
     "verification_status": "updated",
-    "verification_note": "Hours changed: was Sun–Thu 11–11, Fri–Sat 11–12. Site prints Fri–Sat close as 10:00am (typo on site, likely 10 PM; not corrected). Nights (Sun–Thu 11–11, Fri–Sat 11–12) is now out of date."
+    "verification_note": "Hours changed: was Sun–Thu 11–11, Fri–Sat 11–12. Site prints Fri–Sat close as 10:00am (typo on site, likely 10 PM; not corrected). Nights (Sun–Thu 11–11, Fri–Sat 11–12) is now out of date.",
+    "same_vendor_as": [
+      "live--tuckers-shuckers",
+      "nights--tucker-s-shuckers-oysters-and-tap"
+    ]
   },
   {
     "id": "vista-grande-mexican-restaurant",
@@ -5835,7 +5899,10 @@
     "boat_up_notes": "Inland Parkway; no dock claim found.",
     "operating_status": "Operating (official site verification on disk)",
     "verification_status": "confirmed",
-    "verification_note": "Official hours unchanged (Mon 4–10 PM; Tue–Sun 11 AM–10 PM). Nights matches; ISSUES conflict was wording only."
+    "verification_note": "Official hours unchanged (Mon 4–10 PM; Tue–Sun 11 AM–10 PM). Nights matches; ISSUES conflict was wording only.",
+    "same_vendor_as": [
+      "nights--wicked-willies"
+    ]
   },
   {
     "id": "windrose-marker-26-lakeside-dining-margaritaville-lake-resort",

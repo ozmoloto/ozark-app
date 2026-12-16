@@ -59,6 +59,7 @@ export interface HubRecord {
   closed?: boolean | null;
   new_record?: boolean | null;
   merged_from?: string[] | null;
+  same_vendor_as?: string[] | null;
   rates_kids?: string | null;
   [key: string]: unknown;
 }
@@ -92,6 +93,7 @@ export interface VendorRow {
   closed: boolean;
   new_record: boolean;
   merged_from: string[];
+  same_vendor_as: string[];
   origin: "hub" | "app";
   listed: boolean;
   raw: unknown;
@@ -187,6 +189,7 @@ const CORE_FIELDS = new Set([
   "closed",
   "new_record",
   "merged_from",
+  "same_vendor_as",
   "rates_kids",
   "source_files",
   "sources",
@@ -272,7 +275,9 @@ export function publishedCapacity(
   const raw = text(value);
   if (!raw) return { capacity: null, text: null };
   if (!sourceUrl) return { capacity: null, text: raw };
-  if (/not published|unpublished|call|varies|various|~/i.test(raw)) return { capacity: null, text: raw };
+  if (/not published|unpublished|not found|carried from|call|varies|various|~/i.test(raw)) {
+    return { capacity: null, text: raw };
+  }
   if (/[;,]/.test(raw)) return { capacity: null, text: raw };
   if (/^\d{1,3}$/.test(raw)) {
     const capacity = Number(raw);
@@ -308,6 +313,13 @@ function keywordsFor(record: HubRecord, category: Category): string[] {
   const blob = blobOf(record);
   const name = coreName(record.name);
   if (name) bag.add(name);
+  const spoken = record.name
+    .toLowerCase()
+    .replace(/&/g, " and ")
+    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (spoken && spoken !== name) bag.add(spoken);
   if (category === "nightlife" && record.category === "nights") {
     bag.add("bar");
     bag.add("nightlife");
@@ -346,12 +358,16 @@ function keywordsFor(record: HubRecord, category: Category): string[] {
   if (category === "marina") bag.add("marina");
   if (category === "activity") bag.add("activity");
   if (category === "event") bag.add("event");
+  const seasonal = `${record.hours ?? ""} ${record.seasonal_notes ?? ""} ${record.seasonality ?? ""}`.toLowerCase();
+  if (seasonal.includes("santa monkey")) bag.add("santa monkey");
   return [...bag];
 }
 
 function winterClosed(record: HubRecord): boolean {
-  const hours = `${record.hours ?? ""} ${record.seasonality ?? ""} ${record.status ?? ""}`.toLowerCase();
-  return /closed for the season|closed until next summer|returning in march|closed all days/.test(hours);
+  const hours = `${record.hours ?? ""} ${record.seasonality ?? ""} ${record.seasonal_notes ?? ""} ${record.status ?? ""}`.toLowerCase();
+  return /closed for the (?:winter )?season|closed until next summer|closed until spring|returning in march|closed all days/.test(
+    hours,
+  );
 }
 
 export function looksInternal(value: string): boolean {
@@ -444,6 +460,9 @@ function vendorFromHub(record: HubRecord): VendorRow {
     new_record: record.new_record === true,
     merged_from: Array.isArray(record.merged_from)
       ? record.merged_from.filter((item): item is string => typeof item === "string")
+      : [],
+    same_vendor_as: Array.isArray(record.same_vendor_as)
+      ? record.same_vendor_as.filter((item): item is string => typeof item === "string")
       : [],
     origin: "hub",
     listed: !notOperator,
@@ -555,6 +574,7 @@ function offeringFromApp(offering: Offering): {
     closed: false,
     new_record: false,
     merged_from: [],
+    same_vendor_as: [],
     origin: "app",
     listed: true,
     raw: { id: offering.id, source: "src/data/offerings.json" },
@@ -646,6 +666,20 @@ export function loadHub(root: string): HubRecord[] {
   return records;
 }
 
+/** App rows the reviewed hub now owns. Old ids stay as aliases in APP_ID_ALIASES. */
+const REPLACED_BY_HUB = new Set(["paradise-restaurant", "shootout", "santa-monkey", "hot-summer-nights"]);
+
+/**
+ * Old app ids that resolve to a hub record. same_vendor_as stays a link, not an alias.
+ * Hot Summer Nights points at the past finale. No 2027 series dates are added.
+ */
+export const APP_ID_ALIASES: Record<string, string> = {
+  "paradise-restaurant": "eats--paradise-tropical-restaurant-and-bar",
+  shootout: "events--38th-annual-lake-of-the-ozarks-shootout-race-days",
+  "santa-monkey": "eats--malted-monkey-lake-ozark",
+  "hot-summer-nights": "events--hot-summer-nights-finale-2026-09-11",
+};
+
 export function buildSeed(root: string, today = chicagoToday()): Seed {
   const vendors: VendorRow[] = [];
   const offerings: OfferingRow[] = [];
@@ -665,6 +699,7 @@ export function buildSeed(root: string, today = chicagoToday()): Seed {
   }
 
   for (const offering of appOfferings) {
+    if (REPLACED_BY_HUB.has(offering.id)) continue;
     const built = offeringFromApp(offering);
     if (!built) continue;
     if (hostOf(built.offering.source_url) === "") continue;

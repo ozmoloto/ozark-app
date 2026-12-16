@@ -56,7 +56,10 @@
     "area_of_lake": "Main channel / Birdsong Hollow Cove area; Adventure 3 Marina ~3 MM; Raven Marina",
     "capacity": "12 passengers maximum (Missouri law limit, FAQ)",
     "verification_status": "updated",
-    "verification_note": "Homepage now shows Day Rental from $560 and Captain + Boat from $1,050 (record had $495/$595/$695 tritoon one-day and captained from $900); the one-day rate subpage now returns 404 so the old per-hour tiers were not re-verified. FAQ re-matched $650 deposit, 48h/5-day cancellation and 12-passenger cap; added the 25+ age rule. FunLake hours (third-party) not re-verified on the official site."
+    "verification_note": "Homepage now shows Day Rental from $560 and Captain + Boat from $1,050 (record had $495/$595/$695 tritoon one-day and captained from $900); the one-day rate subpage now returns 404 so the old per-hour tiers were not re-verified. FAQ re-matched $650 deposit, 48h/5-day cancellation and 12-passenger cap; added the 25+ age rule. FunLake hours (third-party) not re-verified on the official site.",
+    "same_vendor_as": [
+      "marinas--adventure-boat-rentals-gas-dock-raven-marina"
+    ]
   },
   {
     "id": "aqua-toys-rentals",
@@ -396,7 +399,7 @@
     "record_type": "service",
     "name": "Captain Bob's Boat Rentals & Charters",
     "source_url": "https://www.lakeozarkboatrental.com/",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-16",
     "location": {
       "mile_marker": "19",
       "arm": null,
@@ -411,24 +414,28 @@
     "hours": "7 days 9:00am–6:00pm; call anytime for reservations",
     "price_range": null,
     "status": "Operating (official site; 2026 booking CTA; Labor Day messaging)",
-    "bookability": "Online form / phone; dockside delivery advertised",
+    "bookability": "Online form / phone; dockside delivery advertised; captained: phone, ask for captained",
     "tags": [
       "pontoon",
       "tritoon",
-      "ski/wake"
+      "ski/wake",
+      "party boat"
     ],
-    "notes": null,
+    "notes": "Merged 2026-12-16 with captain-bobs-captained (Captain Bob's - Captained Charters, the captained product of the same business). No captained-specific prices or location are published.",
     "source_files": [
-      "ozarks-boats/starter-catalog.json"
+      "ozarks-boats/starter-catalog.json",
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
     ],
     "sources": [
       "https://www.lakeozarkboatrental.com/",
-      "https://www.lakeozarkboatrental.com/rentals"
+      "https://www.lakeozarkboatrental.com/rentals",
+      "https://lakeozarkboatrental.com/"
     ],
     "craft_types": [
       "pontoon",
       "tritoon",
-      "ski/wake"
+      "ski/wake",
+      "party boat"
     ],
     "rates_summary": "Rentals starting at $425 (2, 4, 6 and 8-hour options; fuel, taxes and fees included); water toys starting at $35 (homepage, Dec 15, 2026). Prior: 27’ tritoon half day $425 / 4 hours (Sep 5, 2026; subpage now 404).",
     "published_rates": true,
@@ -437,57 +444,20 @@
     "deposit": "unknown",
     "fuel_policy": "Fuel, taxes and fees included (homepage fall specials)",
     "insurance_waiver": "unknown",
-    "age_license": "unknown",
+    "age_license": "unknown for self-drive; captain-driven when the captained option is selected",
     "cancellation": "unknown",
-    "included": "Life jackets, safety equipment, walkthrough; tubes/skis/wakeboards/Maui mats add-ons",
+    "included": "Life jackets, safety equipment, walkthrough; tubes/skis/wakeboards/Maui mats add-ons; licensed captain when the captained option is booked",
     "season_hours": "7 days 9:00am–6:00pm; call anytime for reservations",
-    "how_to_book": "Online form / phone; dockside delivery advertised",
+    "how_to_book": "Online form / phone; dockside delivery advertised; for a captained charter, phone and ask for captained",
     "operating_status": "Operating (official site; 2026 booking CTA; Labor Day messaging)",
     "area_of_lake": "Across from Dog Days; ~19 MM mentioned for Boat House lodging",
     "verification_status": "updated",
-    "verification_note": "Homepage re-matched address, phone, 9am–6pm hours, starting $425 and water toys from $35. Added: 2/4/6/8-hour options and \"fuel, taxes and fees included\". The /rentals subpage in the record now returns 404, so the detailed 27’ tritoon half-day wording was not re-verified."
-  },
-  {
-    "id": "captain-bobs-captained",
-    "category": "boats",
-    "record_type": "service",
-    "name": "Captain Bob's — Captained Charters",
-    "source_url": "https://lakeozarkboatrental.com/",
-    "last_checked": "2026-12-15",
-    "location": {
-      "mile_marker": null,
-      "arm": null,
-      "road": null,
-      "town": "Osage Beach",
-      "detail": null
-    },
-    "address": null,
-    "phone": "(573) 365-7000",
-    "website": "https://lakeozarkboatrental.com/",
-    "email": null,
-    "hours": null,
-    "price_range": null,
-    "status": "Operating (ask for captained)",
-    "bookability": "Phone; ask for captained",
-    "tags": [
-      "party boat"
+    "verification_note": "Homepage re-matched address, phone, 9am–6pm hours, starting $425 and water toys from $35. Added: 2/4/6/8-hour options and \"fuel, taxes and fees included\". The /rentals subpage in the record now returns 404, so the detailed 27’ tritoon half-day wording was not re-verified. Dec 16, 2026 recheck (merge): homepage says \"Captain available for your lake day\" and \"options for captained charters or self-driven rentals\"; the event-boat capacity \"up to 12\" was not found.",
+    "merged_from": [
+      "captain-bobs",
+      "captain-bobs-captained"
     ],
-    "notes": "Self-drive in starter-catalog; captained product only here",
-    "source_files": [
-      "ozarks-boats/catalog/water-taxi-party-boats.json"
-    ],
-    "sources": [
-      "https://lakeozarkboatrental.com/"
-    ],
-    "craft_types": "party boat",
-    "published_rates": false,
-    "age_license": "Captain-driven when selected",
-    "included": "Licensed captain when captained option booked",
-    "capacity": "up to 12 (event boats)",
-    "how_to_book": "Phone; ask for captained",
-    "operating_status": "Operating (ask for captained)",
-    "verification_status": "confirmed",
-    "verification_note": "Homepage states \"Captain available for your lake day\"; same address/phone as the Captain Bob’s rental record. No captained-specific prices or location published. Location remains incomplete (Osage Beach only)."
+    "capacity": "up to 12 (event boats) - carried from merged Captained Charters record; not found on the official homepage on Dec 16, 2026"
   },
   {
     "id": "captain-lake-ozark",
@@ -621,7 +591,10 @@
     "operating_status": "Operating",
     "rates_kids": "Child prices published: $20.00 per child (noon narrated cruise, with $40 adult) and $35.00 per child (with $55 adult), per cruiselakeoftheozarks.com",
     "verification_status": "confirmed",
-    "verification_note": "Rates, Tue–Sun 9–5 office hours (Mon closed) and phone re-matched. Address conflict persists on the official site: homepage shows 1006 Bagnell Dam Blvd, contact page shows 1009. For the Boats vs Weddings conflict I used the official contact page (cruiselakeoftheozarks.com/contact/): 1009. The $60/person, $2,300 and $27 figures in the old record were not re-seen on the pages fetched."
+    "verification_note": "Rates, Tue–Sun 9–5 office hours (Mon closed) and phone re-matched. Address conflict persists on the official site: homepage shows 1006 Bagnell Dam Blvd, contact page shows 1009. For the Boats vs Weddings conflict I used the official contact page (cruiselakeoftheozarks.com/contact/): 1009. The $60/person, $2,300 and $27 figures in the old record were not re-seen on the pages fetched.",
+    "same_vendor_as": [
+      "weddings--celebration-cruises"
+    ]
   },
   {
     "id": "cove-charters",
@@ -781,7 +754,10 @@
     "area_of_lake": "Sunrise Beach (Deer Valley Rd)",
     "capacity": "New 25 ft tritoons (150HP) with 12 adult life jackets (official page)",
     "verification_status": "updated",
-    "verification_note": "Phone set to the official (573) 374-5750; the LOZlocal number (573) 207-0811 is not on the official site. Official page: new 25 ft tritoons with 150HP and 12 adult life jackets; renter must be 21+; call for weekly rates. Hours/season (Mar–Oct; Sun–Fri 10–5, Sat 9:30–5) and MM 10 / Lynch Hollow Cove come only from FunLake (third party), not the official page."
+    "verification_note": "Phone set to the official (573) 374-5750; the LOZlocal number (573) 207-0811 is not on the official site. Official page: new 25 ft tritoons with 150HP and 12 adult life jackets; renter must be 21+; call for weekly rates. Hours/season (Mar–Oct; Sun–Fri 10–5, Sat 9:30–5) and MM 10 / Lynch Hollow Cove come only from FunLake (third party), not the official page.",
+    "same_vendor_as": [
+      "live--franky-and-louies"
+    ]
   },
   {
     "id": "goofy-goose-boat-rental",
@@ -981,7 +957,10 @@
     "operating_status": "Closed for the 2026 season (official page banner, Dec 15, 2026); seasonal",
     "rates_kids": "Under 3 including infants $15.00 (ages 3+ pay $31.50)",
     "verification_status": "updated",
-    "verification_note": "Official page banner: \"Closed for the 2026 Season!\" (seasonal closure, not permanent). Ticket price $31.50 (adults and children 3+) and $15 under 3, address and phone re-matched."
+    "verification_note": "Official page banner: \"Closed for the 2026 Season!\" (seasonal closure, not permanent). Ticket price $31.50 (adults and children 3+) and $15 under 3, address and phone re-matched.",
+    "same_vendor_as": [
+      "eats--jolly-rogers-grub-and-grog"
+    ]
   },
   {
     "id": "lake-breeze-resort",
@@ -1105,7 +1084,10 @@
     "area_of_lake": "Grand Glaize Arm ~2 MM (PB2); Public Beach 1 (PB1 Brumley)",
     "capacity": "USCG maximum 12 passengers per vessel (tritoon page)",
     "verification_status": "updated",
-    "verification_note": "Hours corrected from the marina’s own locations page. PB2 (Grand Glaize): peak 5/17/24–Labor Day daily 8–6; Apr/Sep/Oct Wed–Sun 9–5; Feb/Mar/Nov Fri–Sun 9–5; Dec/Jan closed. PB1: peak daily 8–5; Mar/Apr/Sep/Oct Fri–Sun 9–5 (Mon–Thu closed); Nov–Feb closed. Boats vs Play conflict: Play’s hours/address/website describe the state park (mostateparks.com); the marina is a concession with its own official site lotospmarina.com, which I used. No dollar rates published."
+    "verification_note": "Hours corrected from the marina’s own locations page. PB2 (Grand Glaize): peak 5/17/24–Labor Day daily 8–6; Apr/Sep/Oct Wed–Sun 9–5; Feb/Mar/Nov Fri–Sun 9–5; Dec/Jan closed. PB1: peak daily 8–5; Mar/Apr/Sep/Oct Fri–Sun 9–5 (Mon–Thu closed); Nov–Feb closed. Boats vs Play conflict: Play’s hours/address/website describe the state park (mostateparks.com); the marina is a concession with its own official site lotospmarina.com, which I used. No dollar rates published.",
+    "same_vendor_as": [
+      "marinas--lake-of-the-ozarks-state-park-marina-grand-glaize"
+    ]
   },
   {
     "id": "loz-water-taxi",
@@ -1315,7 +1297,10 @@
     "operating_status": "Operating (official marina site advertises pontoon rentals; member/RV resort context)",
     "area_of_lake": "Gravois Arm 5.5 MM; protected no-wake cove off Highway P",
     "verification_status": "updated",
-    "verification_note": "Hours conflict resolved from the official site: homepage MARINA OFFICE Mon–Fri 9–3 and Sea Store (Mon–Thu closed, Fri 12–6, Sat 10–6, Sun 10–2); the marina-resort page lists Gas Dock & Sea Store hours May–Oct (high season Mon–Wed 9–5, Thu 9–6, Fri 9–7, Sat 8–7, Sun 9–5; low season Fri 12–6, Sat 10–6, Sun 10–2). The Marinas record’s hours are the gas dock/sea store; my old Boats hours were an older office schedule. Phones (573) 372-6112 and (865) 992-3091 both appear in the official site header/contact. The off-season rental page is still 2025 text (closed as of Sep 30, reopening April). Pontoon rentals advertised; no dollar rates."
+    "verification_note": "Hours conflict resolved from the official site: homepage MARINA OFFICE Mon–Fri 9–3 and Sea Store (Mon–Thu closed, Fri 12–6, Sat 10–6, Sun 10–2); the marina-resort page lists Gas Dock & Sea Store hours May–Oct (high season Mon–Wed 9–5, Thu 9–6, Fri 9–7, Sat 8–7, Sun 9–5; low season Fri 12–6, Sat 10–6, Sun 10–2). The Marinas record’s hours are the gas dock/sea store; my old Boats hours were an older office schedule. Phones (573) 372-6112 and (865) 992-3091 both appear in the official site header/contact. The off-season rental page is still 2025 text (closed as of Sep 30, reopening April). Pontoon rentals advertised; no dollar rates.",
+    "same_vendor_as": [
+      "marinas--mermaid-cove-marina-and-rv-resort"
+    ]
   },
   {
     "id": "montego-bay-marina",
@@ -1375,7 +1360,10 @@
     "operating_status": "Operating (official site copyright 2026; family-owned since 2001 messaging)",
     "area_of_lake": "5.5 MM at junction Little & Big Niangua (stated on older site copy / directory; confirm)",
     "verification_status": "confirmed",
-    "verification_note": "Phone (573) 212-4099, address 1629 Resorts Rd, 25+ age rule, boater-card and sunrise-to-sunset rules, $75 each-way delivery re-matched. Hours on the official page still show overlapping day sets (Mon–Thu vs Sun–Thu 9–6, Fri–Sat to 7), so hours remain unresolved. Craft prices are portal-only (rentals.montegobaymarina.com shows empty slots); $200/$400 damage deposits and the 48h/10% cancellation are portal policies not re-read. Boats vs Marinas: phone and address match; used the official site."
+    "verification_note": "Phone (573) 212-4099, address 1629 Resorts Rd, 25+ age rule, boater-card and sunrise-to-sunset rules, $75 each-way delivery re-matched. Hours on the official page still show overlapping day sets (Mon–Thu vs Sun–Thu 9–6, Fri–Sat to 7), so hours remain unresolved. Craft prices are portal-only (rentals.montegobaymarina.com shows empty slots); $200/$400 damage deposits and the 48h/10% cancellation are portal policies not re-read. Boats vs Marinas: phone and address match; used the official site.",
+    "same_vendor_as": [
+      "marinas--montego-bay-marina-and-resort"
+    ]
   },
   {
     "id": "ozark-boat-rentals",
@@ -1490,7 +1478,10 @@
     "operating_status": "Operating (official site with online booking and published rates)",
     "area_of_lake": "Bagnell Dam Blvd / Dam Strip area",
     "verification_status": "updated",
-    "verification_note": "Mile marker corrected: the official boats page says rentals \"are not permitted beyond the 15 mm (near the toll bridge)\", a travel limit, not the marina’s location, so the record’s mile_marker 15 is removed (the marina’s own MM is not published; the Marinas record lists 0/1 as conflicting). Address 1100 Bagnell Dam Blvd, hours (open May–September), 26’ tritoon rates ($250/$400/$540/$680), $600 deposit, captain $50/hr and cancellation re-matched. New: 30-minute boat rides $40 per person (may not run in peak season)."
+    "verification_note": "Mile marker corrected: the official boats page says rentals \"are not permitted beyond the 15 mm (near the toll bridge)\", a travel limit, not the marina’s location, so the record’s mile_marker 15 is removed (the marina’s own MM is not published; the Marinas record lists 0/1 as conflicting). Address 1100 Bagnell Dam Blvd, hours (open May–September), 26’ tritoon rates ($250/$400/$540/$680), $600 deposit, captain $50/hr and cancellation re-matched. New: 30-minute boat rides $40 per person (may not run in peak season).",
+    "same_vendor_as": [
+      "marinas--paradise-marina-and-watersports"
+    ]
   },
   {
     "id": "parrot-tiki",
@@ -1704,7 +1695,12 @@
     "operating_status": "Closed for the season; reopens Spring 2027 (marina page notice, Dec 15, 2026)",
     "area_of_lake": "Tan-Tar-A / Margaritaville resort marina (historical Tan-Tar-A)",
     "verification_status": "updated",
-    "verification_note": "Official marina page: \"See you next boating season ... reopen in Spring 2027\" (closed for the season). 24’ pontoon $100/hr, $350/4hr, $650/8hr plus gas, 10-passenger max and marina line (573) 348-8421 re-matched; the marina phone is also printed as 573-348-3131 (resort main). The WaveRunner $90/hr line was not in the page text fetched. Boats vs Marinas: used the resort marina page (margaritavilleresortlakeoftheozarks.com/play/marina); daily hours not published."
+    "verification_note": "Official marina page: \"See you next boating season ... reopen in Spring 2027\" (closed for the season). 24’ pontoon $100/hr, $350/4hr, $650/8hr plus gas, 10-passenger max and marina line (573) 348-8421 re-matched; the marina phone is also printed as 573-348-3131 (resort main). The WaveRunner $90/hr line was not in the page text fetched. Boats vs Marinas: used the resort marina page (margaritavilleresortlakeoftheozarks.com/play/marina); daily hours not published.",
+    "same_vendor_as": [
+      "marinas--port-of-indecision-marina-margaritaville-lake-resort",
+      "stays--margaritaville-lake-resort-lake-of-the-ozarks",
+      "weddings--margaritaville-lake-resort-lake-of-the-ozarks-formerly-tan-tar-a"
+    ]
   },
   {
     "id": "quickys-boat-rentals",
@@ -1926,7 +1922,10 @@
     "operating_status": "Operating (official marina site with rental sections and hours)",
     "area_of_lake": "46 MM / 46.5 MM area (site markup)",
     "verification_status": "updated",
-    "verification_note": "Hours corrected from the official homepage: marina store and fuel Sat 10–4, Sun 10–2, Mon–Fri closed, open year round (record had Fri–Sun 8–8, Mon 8–5). Homepage gives 46.5 MM; pontoon and SeaDoo rentals and daily slips listed; no rental dollar rates. Phones 573-895-6001 (marina) and 573-895-6005 (vacation rentals) re-matched."
+    "verification_note": "Hours corrected from the official homepage: marina store and fuel Sat 10–4, Sun 10–2, Mon–Fri closed, open year round (record had Fri–Sun 8–8, Mon 8–5). Homepage gives 46.5 MM; pontoon and SeaDoo rentals and daily slips listed; no rental dollar rates. Phones 573-895-6001 (marina) and 573-895-6005 (vacation rentals) re-matched.",
+    "same_vendor_as": [
+      "marinas--station-46-marina-and-vacation-rentals"
+    ]
   },
   {
     "id": "surdyke-boat-rentals",
@@ -1983,7 +1982,10 @@
     "operating_status": "Operating (official site; Best of the Lake 2022–2023 claim; rate page live)",
     "area_of_lake": "Surdyke Yamaha ~26 MM; Port 20 ~20 MM",
     "verification_status": "confirmed",
-    "verification_note": "Rate page (7 of 7 record price points matched), Tue–Sat 9–6 summer hours, and the 26 MM (Yamaha) and 20 MM (Port 20) phone labels re-matched."
+    "verification_note": "Rate page (7 of 7 record price points matched), Tue–Sat 9–6 summer hours, and the 26 MM (Yamaha) and 20 MM (Port 20) phone labels re-matched.",
+    "same_vendor_as": [
+      "marinas--surdyke-s-port-20-marina"
+    ]
   },
   {
     "id": "the-getaway",
@@ -2093,7 +2095,10 @@
     "operating_status": "Operating",
     "rates_kids": "Child prices published: $20.00 (noon cruise, with $40 adult) and $35.00 (with $55 adult); $45 child with $65 adult per prior record",
     "verification_status": "updated",
-    "verification_note": "Phone corrected: the official site lists +1 (573) 480-3212 (same number as Celebration Cruises; email celebrationcruisesjsh@gmail.com); the record’s (573) 348-0083 does not appear on the official page. Address (Margaritaville Resort, 494 Tan Tara Estate Dr), 75’ yacht up to 132 guests, and the $40/$20, $55/$35 cruise prices re-matched; all six record price points were found. Boats vs Play hours: noon cruise 12:00 board / 12:30 depart / 2:00 return per official page."
+    "verification_note": "Phone corrected: the official site lists +1 (573) 480-3212 (same number as Celebration Cruises; email celebrationcruisesjsh@gmail.com); the record’s (573) 348-0083 does not appear on the official page. Address (Margaritaville Resort, 494 Tan Tara Estate Dr), 75’ yacht up to 132 guests, and the $40/$20, $55/$35 cruise prices re-matched; all six record price points were found. Boats vs Play hours: noon cruise 12:00 board / 12:30 depart / 2:00 return per official page.",
+    "same_vendor_as": [
+      "play--tropic-island-cruises"
+    ]
   },
   {
     "id": "wfo-watersports",

@@ -33,7 +33,12 @@
     "amenities": "Lodging + marina + Blue CAT Lounge; year-round fuel framing",
     "book_path": "thealhonnaresort.com",
     "verification_status": "confirmed",
-    "verification_note": "Official site 2026-12-15: address 677 Outer Dr, Lake Ozark MO 65049 and phone (573) 365-2634 unchanged; open all year. last_checked was missing, now set."
+    "verification_note": "Official site 2026-12-15: address 677 Outer Dr, Lake Ozark MO 65049 and phone (573) 365-2634 unchanged; open all year. last_checked was missing, now set.",
+    "same_vendor_as": [
+      "eats--blue-cat-lounge-alhonna-resort",
+      "live--blue-cat-lounge",
+      "marinas--alhonna-resort-and-marina"
+    ]
   },
   {
     "id": "bay-point-lakefront-condo-vrbo-example-listing",
@@ -144,7 +149,12 @@
     "book_path": "bearbottomresort.com",
     "visitor_fact": "West-lake entertainment resort with lodging + boat-up bars.",
     "verification_status": "updated",
-    "verification_note": "Official site: address 123 Bear Bottom Drive, Sunrise Beach and phone 573-374-6905 unchanged (live+stays phone conflict is formatting only, same number). Seasonal status added: site says closed for the season, back in 2027."
+    "verification_note": "Official site: address 123 Bear Bottom Drive, Sunrise Beach and phone 573-374-6905 unchanged (live+stays phone conflict is formatting only, same number). Seasonal status added: site says closed for the season, back in 2027.",
+    "same_vendor_as": [
+      "eats--bear-bottom-resort-black-bear-restaurant-bear-den-pub-da-pub",
+      "live--bear-bottom",
+      "nights--bear-bottom"
+    ]
   },
   {
     "id": "camden-on-the-lake-resort-and-spa",
@@ -184,7 +194,11 @@
     "dock": "Covered slips 30–72 ft (Yacht Club)",
     "price_band": "Official site — rate not published (book/inquiry). OTA examples: from ~$145 (Priceline), ~$200 (Varoom), Hotwire sample ~$247 + resort fee ~$18.31/night — OTA bands only.",
     "verification_status": "confirmed",
-    "verification_note": "Official site 2026-12-15: name, 2359 Bittersweet Rd, Lake Ozark, phone (573) 365-5620 unchanged. MM 7 kept from prior record; homepage did not restate it."
+    "verification_note": "Official site 2026-12-15: name, 2359 Bittersweet Rd, Lake Ozark, phone (573) 365-5620 unchanged. MM 7 kept from prior record; homepage did not restate it.",
+    "same_vendor_as": [
+      "marinas--toad-cove-marina-camden-on-the-lake",
+      "weddings--camden-on-the-lake-resort-spa-and-yacht-club"
+    ]
   },
   {
     "id": "country-club-hotel-and-spa",
@@ -372,7 +386,10 @@
     "book_path": "innatgrandglaize.com",
     "price_band": "Dynamic. Official site previously advertised a limited spring special (“2 nights for $149” Sun–Thu through June 30 — seasonal; may no longer apply after Jun 2026). General nightly rack — quote-only / check live rates.",
     "verification_status": "updated",
-    "verification_note": "Official site 2026-12-15: address 5142 Osage Beach Pkwy unchanged; 153 guestrooms incl. 4 suites. Phone was null, filled (573) 348-4731 (also 1.800.348.4731)."
+    "verification_note": "Official site 2026-12-15: address 5142 Osage Beach Pkwy unchanged; 153 guestrooms incl. 4 suites. Phone was null, filled (573) 348-4731 (also 1.800.348.4731).",
+    "same_vendor_as": [
+      "weddings--inn-at-grand-glaize"
+    ]
   },
   {
     "id": "lands-end-resort-condo-boat-slip-pool-access-osage-beach-retreat-vacasa",
@@ -447,7 +464,17 @@
     "price_band": "Dynamic; OTA samples illustrative only",
     "dock": "Overnight guest slips $40/night (FAQ); no onsite public ramp",
     "verification_status": "updated",
-    "verification_note": "Official site 2026-12-15: address 494 Tan Tar A Drive unchanged. Added MM 26 + Grand Glaize arm from official FAQ; phone filled 573-348-3131 (was vague). Outdoor pools closed for season, reopen May 2027."
+    "verification_note": "Official site 2026-12-15: address 494 Tan Tar A Drive unchanged. Added MM 26 + Grand Glaize arm from official FAQ; phone filled 573-348-3131 (was vague). Outdoor pools closed for season, reopen May 2027.",
+    "same_vendor_as": [
+      "boats--port-of-indecision-marina",
+      "eats--jb-s-boathouse-grill-margaritaville-lake-resort",
+      "eats--landshark-bar-and-grill-margaritaville-lake-resort",
+      "events--margaritaville-new-years-eve-2026",
+      "live--landshark-margaritaville",
+      "marinas--port-of-indecision-marina-margaritaville-lake-resort",
+      "play--fin-city-entertainment-center-margaritaville",
+      "weddings--margaritaville-lake-resort-lake-of-the-ozarks-formerly-tan-tar-a"
+    ]
   },
   {
     "id": "millstone-marina-and-rv-resort",
@@ -484,7 +511,10 @@
     "book_path": "millstonemarinas.com",
     "visitor_fact": "Gravois Mills RV + slip base for upper-main boaters.",
     "verification_status": "updated",
-    "verification_note": "Official site 2026-12-15: address 18096 Hwy. O, Gravois Mills and phone 573-372-6272 unchanged (site name 'Millstone RV Resort and Marina'). mile_marker was null, filled '7' from official site (arm not stated). last_checked was missing, now set."
+    "verification_note": "Official site 2026-12-15: address 18096 Hwy. O, Gravois Mills and phone 573-372-6272 unchanged (site name 'Millstone RV Resort and Marina'). mile_marker was null, filled '7' from official site (arm not stated). last_checked was missing, now set.",
+    "same_vendor_as": [
+      "marinas--millstone-marina-and-rv-resort"
+    ]
   },
   {
     "id": "old-kinderhook-lodge-and-golf-resort",
@@ -522,7 +552,11 @@
     "amenities": "84 lodge rooms; villas/cottages; indoor+outdoor saltwater pools; private ramp/slips; Trophy Room; spa; Weiskopf golf; no pets (service animals OK)",
     "book_path": "oldkinderhook.com/thelodge",
     "verification_status": "updated",
-    "verification_note": "Official site 2026-12-15: operating year-round; site calls itself 'Old Kinderhook Resort & Golf Club'. Address and phone were null, filled 678 Old Kinderhook Dr, Camdenton and 573-317-3500; location completed."
+    "verification_note": "Official site 2026-12-15: operating year-round; site calls itself 'Old Kinderhook Resort & Golf Club'. Address and phone were null, filled 678 Old Kinderhook Dr, Camdenton and 573-317-3500; location completed.",
+    "same_vendor_as": [
+      "play--old-kinderhook-golf",
+      "weddings--old-kinderhook"
+    ]
   },
   {
     "id": "papa-chubby-s-lakeside-resort",
@@ -559,7 +593,12 @@
     "book_path": "papachubbys.com Book Now",
     "visitor_fact": "Family lakeside RV/cabin resort with on-site live-music restaurant — west lake.",
     "verification_status": "updated",
-    "verification_note": "Official site 2026-12-15 brands itself 'Papa Chubby's RV Resort & Food and Booze' (hub name was 'Papa Chubby's Lakeside Resort'); name updated. Address shown as '9 Peace Maker Drive' (spelling only). Phone/email unchanged. 54 RV sites, six cabins, tent camping."
+    "verification_note": "Official site 2026-12-15 brands itself 'Papa Chubby's RV Resort & Food and Booze' (hub name was 'Papa Chubby's Lakeside Resort'); name updated. Address shown as '9 Peace Maker Drive' (spelling only). Phone/email unchanged. 54 RV sites, six cabins, tent camping.",
+    "same_vendor_as": [
+      "eats--papa-chubby-s-restaurant",
+      "live--papa-chubbys",
+      "nights--papa-chubby-s-restaurant-nightlife-live"
+    ]
   },
   {
     "id": "rock-harbor-resort-and-motel",
@@ -953,7 +992,14 @@
     "book_path": "4seasonsresort.com/rooms-suites",
     "price_band": "Official rooms page — rate not published (call 888-265-5500). OTA samples vary widely (~$85–$240+ depending on date/source) — label uncertainty; use official booking for true rate.",
     "verification_status": "confirmed",
-    "verification_note": "Official site 2026-12-15: 315 Four Seasons Drive, Lake Ozark; reservations 888-265-5500; 354 rooms and suites. Unchanged."
+    "verification_note": "Official site 2026-12-15: 315 Four Seasons Drive, Lake Ozark; reservations 888-265-5500; 354 rooms and suites. Unchanged.",
+    "same_vendor_as": [
+      "eats--breezes-lake-ozark",
+      "eats--lobby-cafe-and-bar-lodge-of-four-seasons",
+      "marinas--lodge-of-four-seasons-marina",
+      "play--spa-kyoto-lodge-of-four-seasons",
+      "weddings--the-lodge-of-four-seasons"
+    ]
   },
   {
     "id": "val-e-vue-resort",
