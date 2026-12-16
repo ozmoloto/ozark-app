@@ -1,7 +1,8 @@
 import { writeFileSync } from "node:fs";
 import path from "node:path";
 import { offerings as appOfferings } from "../src/catalog";
-import { coreName, loadHub, type HubRecord } from "./convert";
+import { coreName, type HubRecord } from "./convert";
+import { loadHub } from "./hubFiles";
 
 const APP_CATEGORY: Record<string, string> = {
   eats: "dining",
