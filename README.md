@@ -21,7 +21,9 @@ npm install
 npm start
 ```
 
-`npm start` builds the site at `/`, loads the hub files and `src/data/offerings.json` into Postgres when `DATABASE_URL` is set, or into a local database file the first time, then serves the API and that site on port 8787. `npm run dev` still runs Vite and proxies `/v1` to port 8787.
+`npm start` builds the site at `/` (`prestart` runs `build:host`), loads the hub files and `src/data/offerings.json` into Postgres when `DATABASE_URL` is set, or into a local database file the first time, then serves the API and that site on port 8787. `npm run dev` still runs Vite and proxies `/v1` to port 8787.
+
+`cursor-app.json` tells Grok Build this is a server app: `build` is `npm run build:host` (the front end at `/`) and `start` is `npm start` (the Node server). It does not name a static output folder, so hosting runs that server instead of publishing the GitHub Pages `dist`. `npm run build` stays the Pages bundle at `/ozark-app/`.
 
 Set `VITE_API_BASE` to an absolute `http` or `https` URL when the page should call that API. The GitHub Pages build does not set it, so that site plans in the browser from the bundled hub files and does not call `/v1`. A same-origin server, the `npm start` build, still posts to its own `/v1/plan`.
 

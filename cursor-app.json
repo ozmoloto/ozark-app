@@ -1,5 +1,7 @@
 {
   "database": "postgres",
   "projectDir": ".",
-  "secrets": ["ADMIN_TOKEN"]
+  "secrets": ["ADMIN_TOKEN"],
+  "build": "npm run build:host",
+  "start": "npm start"
 }
