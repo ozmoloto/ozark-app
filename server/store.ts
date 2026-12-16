@@ -324,6 +324,41 @@ export function publicOfferings(rows: readonly CatalogOffering[]): CatalogOfferi
   });
 }
 
+/**
+ * An app row leaves a plan only when an explicit link points at a hub record:
+ * an app-to-hub alias, same_vendor_as, or a prefixed merged_from id.
+ * A shared name is not a link. Hub records linked to each other stay separate.
+ */
+export function linkedHubId(row: CatalogOffering, byId: ReadonlyMap<string, CatalogOffering>): string | null {
+  if (row.origin !== "app") return null;
+  const mapped = APP_ID_ALIASES[row.id];
+  const mappedRow = mapped ? byId.get(mapped) : undefined;
+  if (mappedRow?.origin === "hub") return mappedRow.id;
+  for (const target of row.sameVendorAs) {
+    const other = byId.get(target);
+    if (other?.origin === "hub") return other.id;
+  }
+  for (const other of byId.values()) {
+    if (other.origin !== "hub" || other.id === row.id) continue;
+    if (other.sameVendorAs.includes(row.id)) return other.id;
+    const prefixed = aliasKeys(other).filter((key) => key.includes("--") || key.includes(":"));
+    if (prefixed.includes(row.id)) return other.id;
+  }
+  return null;
+}
+
+export function catalogForPlan(rows: readonly CatalogOffering[]): CatalogOffering[] {
+  const byId = new Map(rows.map((row) => [row.id, row]));
+  return rows.filter((row) => linkedHubId(row, byId) === null);
+}
+
+export function planVendorKey(offeringId: string, rows: readonly CatalogOffering[]): string {
+  const byId = new Map(rows.map((row) => [row.id, row]));
+  const row = byId.get(offeringId);
+  if (!row) return offeringId;
+  return linkedHubId(row, byId) ?? row.id;
+}
+
 function aliasKeys(row: CatalogOffering): string[] {
   const hub = row.vendorId.includes(":") ? row.vendorId.slice(0, row.vendorId.indexOf(":")) : "";
   const keys: string[] = [];
@@ -416,7 +451,7 @@ export function planFromCatalog(
   const signals = parseRequest(query);
   const kids = party?.childAges?.length || signals.kids || 0;
   const partySize = party?.adults != null ? party.adults + (party.childAges?.length ?? signals.kids ?? 0) : signals.partySize;
-  const catalog = plannerCatalog(rows, partySize, kids);
+  const catalog = plannerCatalog(catalogForPlan(rows), partySize, kids);
   let plan = planTrip(query, catalog);
   const ages = childAgesFrom(query, party?.childAges);
   if (ages && ages.length > 0) {

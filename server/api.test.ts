@@ -3,7 +3,7 @@ import { fileURLToPath } from "node:url";
 import { beforeAll, describe, expect, it } from "vitest";
 import { migrate, openMemoryDatabase, type Db } from "./db";
 import { handleRequest, refreshCatalog, type AppContext } from "./http";
-import { seedIfEmpty } from "./store";
+import { catalogForPlan, planFromCatalog, planVendorKey, seedIfEmpty } from "./store";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const token = "test-admin-token";
@@ -148,6 +148,8 @@ describe("night-out plans", () => {
     const unconfirmed = new Set(
       ctx.offerings.filter((item) => item.verificationStatus === "unconfirmed").map((item) => item.id),
     );
+    const vendorKeys = body.plan.lines.map((line) => planVendorKey(line.offeringId, ctx.offerings));
+    expect(new Set(vendorKeys).size).toBe(vendorKeys.length);
     for (const line of body.plan.lines) {
       if (line.sourceUrl) expect(line.sourceUrl.startsWith("http")).toBe(true);
       else expect(line.verificationStatus).toBe("unconfirmed");
@@ -157,6 +159,25 @@ describe("night-out plans", () => {
       if (line.fitNote?.includes("Capacity unconfirmed")) expect(line.capacity).toBeUndefined();
     }
     expect(body.plan.lines.some((line) => line.category === "nightlife" || line.category === "dining")).toBe(true);
+  });
+
+  it("uses the hub row when an explicit link ties an app row to it", () => {
+    const hub = ctx.offerings.find((item) => item.id === "nights--dog-days-bar-and-grill");
+    const app = ctx.offerings.find((item) => item.id === "dog-days");
+    expect(hub?.origin).toBe("hub");
+    expect(app?.origin).toBe("app");
+    expect(hub?.winterCaution).toBe(true);
+    const linked = ctx.offerings.map((item) =>
+      item.id === "dog-days" ? { ...item, sameVendorAs: ["nights--dog-days-bar-and-grill"] } : item,
+    );
+    expect(catalogForPlan(linked).some((item) => item.id === "dog-days")).toBe(false);
+    expect(catalogForPlan(ctx.offerings).some((item) => item.id === "dog-days")).toBe(true);
+    const result = planFromCatalog(REQUESTS[0] ?? "", linked);
+    const dogDays = result.plan.lines.filter((line) => line.offeringId === "dog-days" || line.offeringId === "nights--dog-days-bar-and-grill");
+    expect(dogDays.map((line) => line.offeringId)).toEqual(["nights--dog-days-bar-and-grill"]);
+    expect(dogDays[0]?.offSeason).toBe(true);
+    const keys = result.plan.lines.map((line) => planVendorKey(line.offeringId, linked));
+    expect(new Set(keys).size).toBe(keys.length);
   });
 
   it("keeps Dog Days on a December night out with an off-season label", async () => {
