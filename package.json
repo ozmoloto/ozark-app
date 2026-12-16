@@ -11,7 +11,8 @@
     "build": "tsc --noEmit && vite build",
     "build:host": "VITE_BASE=/ tsc --noEmit && VITE_BASE=/ vite build",
     "preview": "vite preview --host 127.0.0.1 --strictPort",
-    "start": "npm run build:host && tsx server/index.ts",
+    "prestart": "npm run build:host",
+    "start": "tsx server/index.ts",
     "test": "vitest run"
   },
   "dependencies": {

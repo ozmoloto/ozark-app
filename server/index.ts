@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createServer } from "node:http";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { bodyLimitFor, readLimitedBody } from "./bodyLimit";
 import { migrate, openDatabase } from "./db";
 import { handleRequest, refreshCatalog, type AppContext } from "./http";
 import { seedIfEmpty } from "./store";
@@ -53,13 +54,20 @@ const ctx = await buildContext();
 const server = createServer(async (req, res) => {
   const host = req.headers.host ?? `127.0.0.1:${port}`;
   const url = `http://${host}${req.url ?? "/"}`;
-  const chunks: Buffer[] = [];
-  for await (const chunk of req) chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
-  const body = Buffer.concat(chunks);
+  const limited = await readLimitedBody(req, bodyLimitFor(req.method ?? "GET", req.url ?? "/"));
+  if (!limited.ok) {
+    const payload = JSON.stringify({ error: "Request is too large" });
+    res.writeHead(413, {
+      "content-type": "application/json; charset=utf-8",
+      "content-length": Buffer.byteLength(payload),
+    });
+    res.end(payload);
+    return;
+  }
   const request = new Request(url, {
     method: req.method,
     headers: req.headers as HeadersInit,
-    body: req.method === "GET" || req.method === "HEAD" ? undefined : body,
+    body: req.method === "GET" || req.method === "HEAD" || limited.body.length === 0 ? undefined : new Uint8Array(limited.body),
   });
   const response = await handleRequest(ctx, request);
   const headers = Object.fromEntries(response.headers.entries());
