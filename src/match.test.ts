@@ -85,9 +85,11 @@ describe("matchKeyword", () => {
 
   it("plans a night out for 14 with open bars, a bus that seats them, and optional clubs", () => {
     expect(parseRequest(EXAMPLE_NIGHT_OUT).partySize).toBe(14);
+    expect(parseRequest(EXAMPLE_NIGHT_OUT).kids).toBeNull();
     expect(parseRequest(EXAMPLE_NIGHT_OUT).month).toBe(12);
     expect(parseRequest(EXAMPLE_NIGHT_OUT).monthAssumed).toBe(true);
     const plan = planTrip(EXAMPLE_NIGHT_OUT, offerings);
+    expect(plan.kids).toBeNull();
     expect(plan.lines.map((item) => item.offeringId)).toEqual([
       "pink-patrol",
       "roxies-roadhouse",

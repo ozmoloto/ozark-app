@@ -8,8 +8,7 @@ export const EXAMPLE_PONTOON = "Pontoon Sunday, lunch for 6, and a shuttle";
 export const EXAMPLE_FAMILY =
   "family weekend for 2 adults and 3 kids 7 to 15. need a place to stay and something to keep the kids happy.";
 
-export const EXAMPLE_NIGHT_OUT =
-  "got 14 rowdy guys wanting to come down and paint the town red. we need booze and rides and women.";
+export const EXAMPLE_NIGHT_OUT = "Bachelor party for 14 guys, need a party bus and bars";
 
 export const EXAMPLE_GROUP_NIGHT =
   "bachelorette night out for 14 adults Saturday, dinner then bars, need a party bus";
