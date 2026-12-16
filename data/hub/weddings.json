@@ -1,0 +1,966 @@
+[
+  {
+    "id": "bearded-boat-captain-on-water-wedding",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Bearded Boat Captain (on-water wedding)",
+    "source_url": "https://beardedboatcaptain.com/weddings/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "771 Public Beach Road (VisitMO listing; mobile service, captain meets you at your marina)",
+      "town": "Osage Beach",
+      "detail": "Mobile service on Lake of the Ozarks and Table Rock/Branson; pickup at any location on the water. Address 771 Public Beach Road, Osage Beach, MO 65065 per VisitMO listing, not the operator's own site."
+    },
+    "address": "Mobile service on Lake of the Ozarks and Table Rock/Branson; pickup at any location on the water. Address 771 Public Beach Road, Osage Beach, MO 65065 per VisitMO listing, not the operator's own site.",
+    "phone": null,
+    "website": "https://beardedboatcaptain.com/weddings/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "verified package",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/bearded-boat-captain.md",
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "beardedboatcaptain.com/weddings — 2026-09-06",
+      "https://beardedboatcaptain.com/weddings/",
+      "https://www.visitmo.com/things-to-do/bearded-boat-captain",
+      "https://beardedboatcaptain.com/lake-of-the-ozarks-boat-captain/"
+    ],
+    "subcategory": "boat-up / floating wedding",
+    "capacity": "1 boat ≤12; +boat 13–24 ($850 add)",
+    "packages": "$2,350 — ordained minister, 1 boat up to 12 (fuel incl.), USCG captain, up to 8 hours",
+    "confidence": "High package; LOZ vs Branson frequency Medium.",
+    "verification_status": "updated",
+    "verification_note": "Official page re-checked: $2,350 package (1 boat ≤12, fuel, USCG captain, minister, up to 8 hrs) and $850 second boat (13–24 guests) unchanged. Location filled: operator is mobile with no base address on its own site (meets you at your marina); VisitMO listing gives 771 Public Beach Road, Osage Beach, MO 65065 (third-party/tourism listing, not on operator site)."
+  },
+  {
+    "id": "bridal-cave-and-thunder-mountain-park",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Bridal Cave & Thunder Mountain Park",
+    "source_url": "https://bridalcave.centeredgeonline.com/event/events",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "10",
+      "arm": "Big Niangua",
+      "road": "526 Bridal Cave Rd",
+      "town": "Camdenton",
+      "detail": "526 Bridal Cave Rd, Camdenton, MO 65020. By water at ~MM 10 on the Big Niangua arm (VisitMO); official site only says accessible by boat/land with boat dock."
+    },
+    "address": "526 Bridal Cave Rd, Camdenton, MO 65020. By water at ~MM 10 on the Big Niangua arm (VisitMO); official site only says accessible by boat/land with boat dock.",
+    "phone": null,
+    "website": "https://bridalcave.centeredgeonline.com/event/events · https://bridalcave.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://bridalcave.centeredgeonline.com/event/events · https://bridalcave.com/",
+      "https://bridalcave.com/",
+      "https://bridalcave.com/weddings/",
+      "https://www.visitmo.com/things-to-do/bridal-cave-thunder-mountain-park"
+    ],
+    "capacity": "Official booking packages max 50 attendees. Secondary: chapel ~40–50; pavilion / Event Center ~80 — uncertainty.",
+    "confidence": "High package prices; pavilion/reception capacity Medium.",
+    "verification_status": "updated",
+    "verification_note": "Official booking page re-checked: Romance to Remember $1,195 and Sweetheart Special $795, both up to 50 attendees (max 50), unchanged. Mile marker conflict (play ~MM 10 Big Niangua vs weddings ~10½): official bridalcave.com gives no MM; VisitMO says 10-mile-marker on the Big Niangua arm, so location now MM 10, Big Niangua; the 10½ figure came from booking-package copy and is not confirmed. Pavilion/Event Center ~80 and chapel 40–50 not on official pages (still unconfirmed).",
+    "same_vendor_as": [
+      "play--bridal-cave-and-thunder-mountain-park"
+    ]
+  },
+  {
+    "id": "camden-on-the-lake-resort-spa-and-yacht-club",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Camden on the Lake Resort, Spa & Yacht Club",
+    "source_url": "https://www.camdenonthelake.com/weddings-receptions",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "2359 Bittersweet Rd",
+      "town": "Lake Ozark",
+      "detail": "2359 Bittersweet Rd, Lake Ozark, MO 65049 (Toad Cove). Widely cited ~7 MM (booking/partner pages)."
+    },
+    "address": "2359 Bittersweet Rd, Lake Ozark, MO 65049 (Toad Cove). Widely cited ~7 MM (booking/partner pages).",
+    "phone": null,
+    "website": "https://www.camdenonthelake.com/weddings-receptions · meeting-directory secondary.",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://www.camdenonthelake.com/weddings-receptions · meeting-directory secondary.",
+      "https://www.camdenonthelake.com/groups",
+      "https://lozguide.com/lake-of-the-ozarks-mile-marker-map/"
+    ],
+    "ceremony": "Official weddings page: lakeside ceremonies — no headcounts. Meeting directories: Grand Ballroom banquet 400 / reception 650; Harbor 300 / 600; Lakeside Room 240 / 650; outdoor Lakeside Space up to 700. Eventective max 400 — conflicts.",
+    "packages": "Full-service planning language only; no official packages/$.",
+    "boat_up": "Toad Cove Yacht Club marina; ~116 rooms in meeting directories.",
+    "confidence": "Medium.",
+    "verification_status": "confirmed",
+    "verification_note": "Official weddings page re-checked (2359 Bittersweet Rd, Lake Ozark; (573) 365-5620): lakeside/boardwalk/ballroom weddings, no packages or headcounts published. Capacities (Grand Ballroom 400/650 etc.) remain meeting-directory only and are NOT confirmed by the official site; ask sales. MM 7 per LOZ Guide mile-marker map (cites Camden/H. Toad's sites).",
+    "same_vendor_as": [
+      "marinas--toad-cove-marina-camden-on-the-lake",
+      "stays--camden-on-the-lake-resort-and-spa"
+    ]
+  },
+  {
+    "id": "camp-pin-oak-lake-of-the-ozarks-state-park",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Camp Pin Oak (Lake of the Ozarks State Park)",
+    "source_url": "https://camppinoak.com/events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1191 Camp Pin Oak Dr",
+      "town": "Kaiser",
+      "detail": "1191 Camp Pin Oak Dr, Kaiser, MO 65047."
+    },
+    "address": "1191 Camp Pin Oak Dr, Kaiser, MO 65047",
+    "phone": null,
+    "website": "https://camppinoak.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "verified with Site Weekend $ conflict",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/camp-pin-oak.md",
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "camppinoak.com/events; MSP Pin Oak facility — 2026-09-06",
+      "https://camppinoak.com/events/ · https://mostateparks.com/page/lake-ozarks-state-park/pin-oak-facility · May 2025 pricing PDF.",
+      "https://camppinoak.com/wp-content/uploads/2025/05/Pricing-Menu-LG.pdf"
+    ],
+    "subcategory": "park facility wedding / retreat",
+    "capacity": "Lodge / amphitheater ~130",
+    "packages": "Per official Pricing Guide PDF (May 2025): 1-Day Rental $1,500 (up to 10 hrs); Weekend Package $3,700; Weekend Package with rustic cabins $5,300 (all include taxes, cleaning and fee). Earlier $4,800 Site Weekend figure not found on any official page (dropped).",
+    "boat_up": "Dock/beach on property",
+    "deposit": "Zola secondary: weekend deposit $1,500 — confirm with venue.",
+    "confidence": "High day/basic weekend; Site Weekend $ Medium.",
+    "verification_status": "updated",
+    "verification_note": "Conflict resolved with official source: Camp Pin Oak's official Pricing Guide PDF (May 2025) lists 1-Day Rental $1,500, Weekend Package $3,700 and Weekend Package + rustic cabins $5,300 (capacity 130; taxes, cleaning and fee included). The current events page no longer shows any prices and the $4,800 Site Weekend figure is not on any official page, so $4,800 is dropped as unsupported; $5,300 applies to the weekend + cabins tier. PDF is dated May 2025, so confirm 2027 rates with the camp."
+  },
+  {
+    "id": "celebration-cruises",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Celebration Cruises",
+    "source_url": "https://cruiselakeoftheozarks.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Dock/office 1009 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "Dock/office 1009 Bagnell Dam Blvd, Lake Ozark, MO 65049 (site also shows 1006 in places — address inconsistency)."
+    },
+    "address": "Dock/office 1009 Bagnell Dam Blvd, Lake Ozark, MO 65049 (site also shows 1006 in places — address inconsistency).",
+    "phone": null,
+    "website": "https://cruiselakeoftheozarks.com/ · WeddingWire secondary.",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://cruiselakeoftheozarks.com/ · WeddingWire secondary."
+    ],
+    "capacity": "Official pages reviewed: no clear wedding guest max. Marketplace: WeddingWire ceremony seating up to 100, total 150 (also “up to 130”); Eventective max 130. Treat 100 / 130–150 as marketplace-reported.",
+    "packages": "Marketplace starting ~$2,300 — verify with operator. Official: private charter inquiry.",
+    "confidence": "Medium overall; capacity Low/uncertain until operator confirms.",
+    "verification_status": "confirmed",
+    "verification_note": "Official site re-checked. Wedding capacity is still NOT published (private charter page says email for pricing; no guest max); 100/130/150 remain marketplace-reported only. Address conflict persists on the official site itself: header on every page shows 1006 Bagnell Dam Blvd, footer/contact show 1009 Bagnell Dam Blvd (boats bot uses 1009). Kept 1009 with 1006 noted; confirm by phone (573) 480-3212.",
+    "same_vendor_as": [
+      "boats--celebration"
+    ]
+  },
+  {
+    "id": "inn-at-grand-glaize",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Inn at Grand Glaize",
+    "source_url": "https://innatgrandglaize.com/weddings/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "5142 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": "5142 Osage Beach Pkwy, Osage Beach, MO 65065 — ~¼ mile west of Grand Glaize Bridge."
+    },
+    "address": "5142 Osage Beach Pkwy, Osage Beach, MO 65065 — ~¼ mile west of Grand Glaize Bridge.",
+    "phone": null,
+    "website": "https://innatgrandglaize.com/weddings/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://innatgrandglaize.com/weddings/"
+    ],
+    "capacity": "Weddings 30–300; 16,000+ sq ft flexible space.",
+    "packages": "Full-service banquet/catering; on-site coordinator; no published package $ (quote form).",
+    "boat_up": "Lakefront; 153 rooms + 4 suites. Staff/boat-rental presence suggests limited slips/ramp — confirm with venue (not a full rate sheet on wedding page).",
+    "confidence": "High capacity; dock details Medium.",
+    "verification_status": "confirmed",
+    "verification_note": "Official wedding page re-checked: 30–300 guests, 16,000+ sq ft, 153 rooms + 4 suites, on-site coordinator; unchanged.",
+    "same_vendor_as": [
+      "stays--inn-at-grand-glaize"
+    ]
+  },
+  {
+    "id": "la-roca-club",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "La Roca Club",
+    "source_url": "https://larocaclub.com/event_list/view/137",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "980 Airport Road",
+      "town": "Osage Beach",
+      "detail": "980 Airport Road, Osage Beach, MO 65065."
+    },
+    "address": "980 Airport Road, Osage Beach, MO 65065",
+    "phone": null,
+    "website": "https://larocaclub.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/la-roca-club.md",
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "larocaclub.com — 2026-09-06",
+      "https://larocaclub.com/event_list/view/137 · https://larocaclub.com/event/services/",
+      "https://larocaclub.com/event_list/view/135",
+      "https://larocaclub.com/event/view/74/rent-our-beautiful-venue"
+    ],
+    "subcategory": "event venue",
+    "capacity": "Indoor to 200; outdoor larger (no hard cap)",
+    "packages": "Published range $5,400–$12,000 for 12–14 hour prime-day event; Room Ready Special $775 (tax included) for up to 75 guests, up to 4 hours.",
+    "confidence": "High.",
+    "verification_status": "updated",
+    "verification_note": "Official event page re-checked: indoor up to 200, larger outdoors; pricing $5,400–$12,000 for a 12–14 hr prime-day event unchanged. Added Room Ready Special $775 (tax incl.) up to 75 guests/4 hrs. source_url moved from the dance-studio homepage to the event rental page."
+  },
+  {
+    "id": "lake-valley-golf-club",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Lake Valley Golf Club",
+    "source_url": "https://www.lakevalleygolf.com/Events",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "367 C.C. Blair Drive",
+      "town": "Camdenton",
+      "detail": "367 C.C. Blair Drive, Camdenton, MO 65020."
+    },
+    "address": "367 C.C. Blair Drive, Camdenton, MO 65020.",
+    "phone": null,
+    "website": "https://www.lakevalleygolf.com/Events",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://www.lakevalleygolf.com/Events"
+    ],
+    "capacity": "Banquet Room 25–175; Lounge 10–30.",
+    "packages": "Customizable F&B/décor; “reasonable rental rates” — no $ published.",
+    "confidence": "High.",
+    "verification_status": "confirmed",
+    "verification_note": "Official Events page re-checked: Banquet Room 25–175, Lounge 10–30, no rates published; unchanged.",
+    "same_vendor_as": [
+      "eats--lake-valley-bar-and-grill-lake-valley-golf-club"
+    ]
+  },
+  {
+    "id": "margaritaville-lake-resort-lake-of-the-ozarks-formerly-tan-tar-a",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Margaritaville Lake Resort Lake of the Ozarks (formerly Tan-Tar-A)",
+    "source_url": "https://www.margaritavilleresortlakeoftheozarks.com/weddings/wedding-packages",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "26",
+      "arm": "Grand Glaize Arm",
+      "road": "494 Tan Tar A Drive",
+      "town": "Osage Beach",
+      "detail": "494 Tan Tar A Drive, Osage Beach, MO 65065. Mile Marker 26, Grand Glaize Arm (official FAQ / listings)."
+    },
+    "address": "494 Tan Tar A Drive, Osage Beach, MO 65065",
+    "phone": null,
+    "website": "https://www.margaritavilleresortlakeoftheozarks.com/weddings/wedding-packages · https://www.margaritavilleresortlakeoftheozarks.com/meet/floor-plans · marina/FAQ pages.",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://www.margaritavilleresortlakeoftheozarks.com/weddings/wedding-packages · https://www.margaritavilleresortlakeoftheozarks.com/meet/floor-plans · marina/FAQ pages.",
+      "https://lozguide.com/lake-of-the-ozarks-mile-marker-map/"
+    ],
+    "boat_up": "Port of Indecision Marina; covered overnight slips $40/night (FAQ); no onsite launch ramp; 520+ rooms/suites (marketing).",
+    "confidence": "High capacities & ceremony inclusions; dollar fees Medium (directory).",
+    "verification_status": "confirmed",
+    "verification_note": "Official wedding-packages page re-checked (ceremony package inclusions; no prices published; phone 573-348-3131). MM 26 per LOZ Guide map (cites Margaritaville/LandShark site); official FAQ page did not load (404/500) so arm, slip fee and room count were not re-verified this pass.",
+    "same_vendor_as": [
+      "boats--port-of-indecision-marina",
+      "eats--jb-s-boathouse-grill-margaritaville-lake-resort",
+      "eats--landshark-bar-and-grill-margaritaville-lake-resort",
+      "live--landshark-margaritaville",
+      "marinas--port-of-indecision-marina-margaritaville-lake-resort",
+      "play--fin-city-entertainment-center-margaritaville",
+      "stays--margaritaville-lake-resort-lake-of-the-ozarks"
+    ]
+  },
+  {
+    "id": "namaste-acres-glass-dome-micro",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Namaste Acres (glass dome / micro)",
+    "source_url": "https://www.namasteacres.yoga/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "3",
+      "arm": null,
+      "road": "9 Raven Road",
+      "town": "Eldon",
+      "detail": "9 Raven Road, Eldon, MO 65026 (a second Raven Road address, 38 Raven Road, also listed). MM 3 is third-party marketing, not on the official site."
+    },
+    "address": "9 Raven Road, Eldon, MO 65026 (a second Raven Road address, 38 Raven Road, also listed). MM 3 is third-party marketing, not on the official site.",
+    "phone": null,
+    "website": "https://www.namasteacres.yoga/ · Knot secondary.",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://www.namasteacres.yoga/ · Knot secondary.",
+      "https://www.namasteacres.yoga/service-page/dome-rental"
+    ],
+    "capacity": "Max 50 for weddings (official dome rental page); 20 for small events.",
+    "packages": "Official dome rental page: Wedding One Day $3,000 (up to 8 hrs, 50 people max); Wedding Full Weekend $5,000 (Fri setup, Sat wedding, Sun teardown, 50 max); Sep–May small events $300 for 2 hrs + $150/hr (20 max), May–Sep $600 for 2 hrs. Bridal King suite $199/night; camping $20/night. Includes 13 chairs and 6 tables.",
+    "confidence": "Medium.",
+    "verification_status": "updated",
+    "verification_note": "Official dome-rental page now publishes wedding pricing: micro wedding one day $3,000 (up to 8 hrs, 50 max), full weekend $5,000 (50 max); small events $300–$600 for 2 hrs (20 max). Town corrected to Eldon (9 Raven Road, Eldon, MO 65026). MM 3 is marketed on third-party sites only; official site gives no MM."
+  },
+  {
+    "id": "old-kinderhook",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Old Kinderhook",
+    "source_url": "https://oldkinderhook.com/lake-of-the-ozarks-weddings/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "MO — conference center 54 Club Pl",
+      "town": "Camdenton",
+      "detail": "Camdenton, MO — conference center 54 Club Pl, Camdenton, MO 65020; lodge also listed 678 Old Kinderhook Drive."
+    },
+    "address": "Camdenton, MO — conference center 54 Club Pl, Camdenton, MO 65020",
+    "phone": null,
+    "website": "https://oldkinderhook.com/lake-of-the-ozarks-weddings/ · https://oldkinderhook.com/meeting-room-rental/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://oldkinderhook.com/lake-of-the-ozarks-weddings/ · https://oldkinderhook.com/meeting-room-rental/"
+    ],
+    "ceremony": "Indoor & outdoor locations; no single ceremony headcount on wedding page.",
+    "reception": "Official wedding page “up to 200+ guests.” Grand Ballroom (meeting specs): reception 375, banquet 220, theater 350. The Knot 201–250. Sources disagree on wedding max.",
+    "packages": "Full-service coordinator (Raven Foy named on page), catering, linens, AV. No current official package $. (2014 blog fees outdated — do not use.)",
+    "boat_up": "Gated lakeside resort; golf; lodge + vacation rentals on-site.",
+    "confidence": "High ballroom configs; Medium wedding guest max.",
+    "verification_status": "confirmed",
+    "verification_note": "Official wedding page re-checked: 11,000+ sq ft indoor, 6,000 sq ft outdoor, accommodations for up to 200+ guests, coordinator Raven Foy; no package prices published; unchanged. Ballroom 375/220/350 and Knot 201–250 not on the wedding page (still secondary).",
+    "same_vendor_as": [
+      "play--old-kinderhook-golf",
+      "play--old-kinderhook-the-ice-rink",
+      "stays--old-kinderhook-lodge-and-golf-resort"
+    ]
+  },
+  {
+    "id": "osage-national-golf-resort",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Osage National Golf Resort",
+    "source_url": "https://osagenational.com/eagle-view-grille-2/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "400 Osage Hills Rd",
+      "town": "Lake Ozark",
+      "detail": "400 Osage Hills Rd, Lake Ozark, MO 65049."
+    },
+    "address": "400 Osage Hills Rd, Lake Ozark, MO 65049.",
+    "phone": null,
+    "website": "https://osagenational.com/eagle-view-grille-2/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://osagenational.com/eagle-view-grille-2/"
+    ],
+    "reception": "Groups up to 175. Eventective sometimes 200 — prefer official 175.",
+    "packages": "F&B options; WeddingWire starting $5,000 (not on official site).",
+    "confidence": "High for 175.",
+    "verification_status": "confirmed",
+    "verification_note": "Official banquet page re-checked: groups up to 175; 400 Osage Hills Rd, Lake Ozark; phone 573-365-1950. No wedding prices on official site.",
+    "same_vendor_as": [
+      "play--osage-national-golf-resort"
+    ]
+  },
+  {
+    "id": "sassafras-springs-uncertain",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Sassafras Springs — UNCERTAIN",
+    "source_url": null,
+    "last_checked": "2026-09-06",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "129 Vaughan Rd",
+      "town": "Eldon",
+      "detail": "129 Vaughan Rd, Eldon, MO 65026."
+    },
+    "address": "129 Vaughan Rd, Eldon, MO 65026.",
+    "phone": null,
+    "website": null,
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://www.theknot.com/marketplace/sassafras-springs-eldon-mo-2040716"
+    ],
+    "confidence": "Low / uncertain.",
+    "verification_status": "unconfirmed",
+    "verification_note": "Could not re-confirm: no working official site (domain had expired as of Sep 2026) and no official page found in two tries. Only third-party trace: The Knot listing (129 Vaughan Rd, Eldon; 101–150 guests) whose text refers to 2021–2022 availability, so it may be defunct. Kept, flagged unconfirmed; last_checked left at 2026-09-06."
+  },
+  {
+    "id": "seven-springs-winery",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Seven Springs Winery",
+    "source_url": "https://sevenspringswinery.com/weddings",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "MO 65052",
+      "town": "Linn Creek",
+      "detail": "846 Winery Hills Estate, Linn Creek, MO 65052."
+    },
+    "address": "846 Winery Hills Estate, Linn Creek, MO 65052",
+    "phone": null,
+    "website": "https://sevenspringswinery.com/weddings",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": "In-house catering & bar; outside food not permitted.",
+    "source_files": [
+      "ozarks-weddings/venues/seven-springs-winery.md",
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "sevenspringswinery.com/weddings — 2026-09-06",
+      "https://sevenspringswinery.com/weddings"
+    ],
+    "subcategory": "winery wedding venue",
+    "ceremony": "Vineyard gazebo 200+",
+    "reception": "Hall 300+; Fireside Room 100",
+    "packages": "Inclusive weekend Fri–Sun from $6,000+ (50–300); holiday weekend from $8,500+",
+    "visitor_fact": "In-house catering & bar; outside food not permitted.",
+    "capacity": "Vineyard gazebo ceremony 200+; reception hall 300+; Fireside Room 100.",
+    "deposit": "Not on weddings page.",
+    "confidence": "High.",
+    "verification_status": "confirmed",
+    "verification_note": "Official wedding page re-checked: Inclusive weekend Fri–Sun from $6,000+ (50–300 inside and out), holiday weekend from $8,500+, reception hall 10,000 sq ft for 300+; unchanged. Deposit still not published.",
+    "same_vendor_as": [
+      "eats--seven-springs-winery"
+    ]
+  },
+  {
+    "id": "shawnee-bluff-vineyard",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Shawnee Bluff Vineyard",
+    "source_url": "https://shawneebluff.com/vineyard/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "8 Tolwood Road",
+      "town": "Eldon",
+      "detail": "8 Tolwood Road, Eldon, MO (also markets Lake Ozark area). Sister: Shawnee Bluff Winery (2454 Bagnell Dam Blvd) & Riverbird Winery (Camdenton)."
+    },
+    "address": "8 Tolwood Road, Eldon, MO (also markets Lake Ozark area). Sister: Shawnee Bluff Winery (2454 Bagnell Dam Blvd) & Riverbird Winery (Camdenton).",
+    "phone": null,
+    "website": "https://shawneebluff.com/vineyard/ · https://shawneebluff.com/private-events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://shawneebluff.com/vineyard/ · https://shawneebluff.com/private-events/"
+    ],
+    "reception": "5,000 sq ft venue up to 300 guests* (asterisk unexplained on site).",
+    "packages": "Call for pricing (573-365-1100 / 573-365-9935). No $ packages on pages reviewed.",
+    "confidence": "High capacity; pricing Medium (call-only).",
+    "verification_status": "confirmed",
+    "verification_note": "Official vineyard page re-checked: 5,000 sq ft reception venue up to 300 guests* (asterisk unexplained), outdoor ceremony space; no prices (call 573-365-1100). Sister tasting barn shows closed for season, reopening Spring 2027."
+  },
+  {
+    "id": "the-barn-at-honeysuckle-farms",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "The Barn at Honeysuckle Farms",
+    "source_url": "https://www.thebarnathoneysucklefarms.com/pricing",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "41 Tavern Creek Rd",
+      "town": "Iberia (near LOZ)",
+      "detail": "41 Tavern Creek Rd, Iberia, MO 65486 (markets near Lake of the Ozarks)."
+    },
+    "address": "41 Tavern Creek Rd, Iberia, MO 65486",
+    "phone": null,
+    "website": "https://www.thebarnathoneysucklefarms.com/pricing",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/barn-honeysuckle-farms.md",
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "thebarnathoneysucklefarms.com/pricing — 2026-09-06",
+      "https://www.thebarnathoneysucklefarms.com/pricing",
+      "https://www.thebarnathoneysucklefarms.com/about"
+    ],
+    "subcategory": "barn wedding",
+    "capacity": "Ceremony outdoor 200 / wooded 125 / patio 75; barn reception 200",
+    "packages": "DIY weekday $1,200 / one-day $2,300 / two-day $2,600 / three-day $2,900; Gold $4,300 / Platinum $5,000",
+    "deposit": "$500 to hold; balance 45 days prior",
+    "confidence": "High.",
+    "verification_status": "confirmed",
+    "verification_note": "Official pricing page re-checked: DIY $1,200/$2,300/$2,600/$2,900, Gold $4,300, Platinum $5,000, $500 down payment, balance 45 days before. Ceremony capacities (200 main / 125 wooded / patio) confirmed on the official About page."
+  },
+  {
+    "id": "the-exchange-venue",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "The Exchange Venue",
+    "source_url": "https://www.theexchangevenue.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "57 Court Circle SW",
+      "town": "Camdenton",
+      "detail": "57 Court Circle SW, Camdenton, MO 65020."
+    },
+    "address": "57 Court Circle SW, Camdenton, MO 65020",
+    "phone": null,
+    "website": "https://www.theexchangevenue.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "verified (rate-year label)",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/exchange-venue-camdenton.md",
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "theexchangevenue.com/venuepricing — 2026-09-06",
+      "https://www.theexchangevenue.com/venuepricing · https://www.theexchangevenue.com/fullserviceweddings",
+      "https://www.theexchangevenue.com/venuepricing",
+      "https://www.theexchangevenue.com/weddingprices",
+      "https://www.theexchangevenue.com/fullserviceweddings"
+    ],
+    "subcategory": "indoor event venue",
+    "capacity": "Seating to 300",
+    "packages": "Page titled “2025 Venue Pricing”: Fri $2,750; Sat $3,500; Sun $2,000 — confirm still current for 2026",
+    "deposit": "1/3 to reserve; paid in full ≥30 days prior",
+    "confidence": "High (confirm 2025 rates still current for 2026).",
+    "verification_status": "confirmed",
+    "verification_note": "Official pages re-checked: the venue-pricing, wedding-prices and full-service pages are still titled 2025 (Fri $2,750, Sat $3,500, Sun $2,000; seating/tables for up to 300; venue rental from $2,000; full service from $20,000) and no 2026/2027 rate sheet is published, so rates stay labeled 2025. The 1/3 deposit term was not found on the re-fetched pricing page (not re-verified)."
+  },
+  {
+    "id": "the-legacy-barn",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "The Legacy Barn",
+    "source_url": "https://www.thelegacybarn.com/packages",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "16755 Highway 52",
+      "town": "Versailles / Barnett",
+      "detail": "16755 Highway 52, Versailles / Barnett, MO 65011."
+    },
+    "address": "16755 Highway 52, Versailles / Barnett, MO 65011",
+    "phone": null,
+    "website": "https://www.thelegacybarn.com/packages",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/legacy-barn.md",
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "thelegacybarn.com/packages — 2026-09-06",
+      "https://www.thelegacybarn.com/packages"
+    ],
+    "subcategory": "barn wedding",
+    "capacity": "Up to 300; Intimate ≤50",
+    "packages": "Ceremony & Reception / Ultimate $3,500; Intimate from $1,000",
+    "deposit": "Not on packages page.",
+    "confidence": "High.",
+    "verification_status": "confirmed",
+    "verification_note": "Official packages page re-checked: Ceremony & Reception $3,500 (up to 300, no minimum), Intimate from $1,000 (Sun evenings, Mon–Thu); no deposit published."
+  },
+  {
+    "id": "the-lodge-of-four-seasons",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "The Lodge of Four Seasons",
+    "source_url": "https://4seasonsresort.com/weddings/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "13.5",
+      "arm": null,
+      "road": "315 Four Seasons Drive",
+      "town": "Lake Ozark",
+      "detail": "315 Four Seasons Drive, Lake Ozark, MO 65049. MM 13.5 (main channel) per LOZ Guide/HeyOzarks citing LOZgas.com; not stated on official site; one partner listing says 12."
+    },
+    "address": "315 Four Seasons Drive, Lake Ozark, MO 65049. MM 13.5 (main channel) per LOZ Guide/HeyOzarks citing LOZgas.com; not stated on official site; one partner listing says 12.",
+    "phone": null,
+    "website": "https://4seasonsresort.com/weddings/ · https://4seasonsresort.com/marina/ · secondary WeddingWire. Official weddings metadata 2026-06-15.",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://4seasonsresort.com/weddings/ · https://4seasonsresort.com/marina/ · secondary WeddingWire. Official weddings metadata 2026-06-15.",
+      "https://lozguide.com/lake-of-the-ozarks-mile-marker-map/",
+      "https://heyozarks.com/places/four-seasons-marina/"
+    ],
+    "capacity": "Lakeview Patio 300; Sunset Sands beach 200; Japanese Garden/Koi Pond 30; Wharf 300; Sea Chase 100.",
+    "packages": "Individually tailored; includes newlywed lodging night, rehearsal w/ coordinator, gift table, complimentary valet, private tasting (up to 4), full setup. No official $ prices. WeddingWire secondary: starting $5,480.",
+    "deposit": "Not published on official pages reviewed.",
+    "boat_up": "Full-service marina; Wharf at marina; on-site lodging (official pages conflict 354 vs 356 rooms).",
+    "confidence": "High (capacities); MM Medium.",
+    "verification_status": "updated",
+    "verification_note": "Mile marker conflict (12 vs 13.5): official 4seasonsresort.com pages give no mile marker. LOZ Guide map and HeyOzarks (both citing LOZgas.com) and press give MM 13.5; the 12 came only from a Bombay partner listing. Set MM 13.5 as third-party-sourced, not official. Official wedding page re-checked: Lakeview/Wharf up to 300, Sunset Sands 200, Japanese Garden 30, Sea Chase 100; room count still inconsistent on the official page itself (354 and 356). Newlywed night and rehearsal are on the page; valet, gift table and tasting inclusions were not re-found. No prices published.",
+    "same_vendor_as": [
+      "marinas--lodge-of-four-seasons-marina",
+      "stays--the-lodge-of-four-seasons"
+    ]
+  },
+  {
+    "id": "the-resort-at-lake-of-the-ozarks-encore",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "The Resort at Lake of the Ozarks / Encore",
+    "source_url": "https://theresortlakeozark.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "3080 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "3080 Bagnell Dam Blvd, Lake Ozark, MO 65049."
+    },
+    "address": "3080 Bagnell Dam Blvd, Lake Ozark, MO 65049.",
+    "phone": null,
+    "website": "https://theresortlakeozark.com/ · 2025 brochure PDF · Knot/WeddingWire secondary.",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://theresortlakeozark.com/ · 2025 brochure PDF · Knot/WeddingWire secondary."
+    ],
+    "packages": "Custom or packaged; in-house Encore catering; no $ on official site.",
+    "boat_up": "Brochure: no dedicated boat slips at Encore — lease at adjoining Marine Max. 154–155 rooms/suites.",
+    "confidence": "Medium–High.",
+    "verification_status": "confirmed",
+    "verification_note": "Official site re-checked: 3080 Bagnell Dam Blvd, Lake Ozark; 155 guest rooms/suites; groups/parties page, no prices or capacities published."
+  },
+  {
+    "id": "waterfront-weddings",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Waterfront Weddings",
+    "source_url": "https://waterfrontweddings.net/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "2131 Valley Rd",
+      "town": "Osage Beach",
+      "detail": "2131 Valley Rd, Osage Beach, MO 65065. MM not published."
+    },
+    "address": "2131 Valley Rd, Osage Beach, MO 65065",
+    "phone": null,
+    "website": "https://waterfrontweddings.net/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/waterfront-weddings.md",
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "waterfrontweddings.net — 2026-09-06",
+      "https://waterfrontweddings.net/ · https://waterfrontweddings.net/packages",
+      "https://waterfrontweddings.net/packages/"
+    ],
+    "subcategory": "micro / lakeview wedding venue",
+    "capacity": "Venue to 30; packages 4–18 guests",
+    "packages": "Elopement $449; Short & Sweet $799; Two Hour Love Story $999; The Works $3,599",
+    "boat_up": "Not published (lakeview deck ceremonies).",
+    "confidence": "High.",
+    "verification_status": "confirmed",
+    "verification_note": "Official packages page re-checked: venue up to 30 guests; Elopement $449 (4 people), Short & Sweet $799 (10), Two Hour Love Story $999 (12), The Works $3,599; unchanged."
+  },
+  {
+    "id": "weathered-wisdom-barn",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Weathered Wisdom Barn",
+    "source_url": "https://weatheredwisdombarn.com/weddings/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "17769 Hwy F",
+      "town": "Preston",
+      "detail": "17769 Hwy F, Preston, MO 65732 (Hickory County; used by LOZ couples)."
+    },
+    "address": "17769 Hwy F, Preston, MO 65732 (Hickory County",
+    "phone": null,
+    "website": "https://weatheredwisdombarn.com/weddings/ · https://weatheredwisdombarn.com/cabins/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://weatheredwisdombarn.com/weddings/ · https://weatheredwisdombarn.com/cabins/",
+      "https://weatheredwisdombarn.com/cabins/"
+    ],
+    "capacity": "~5,200 sq ft barn seats approx. 300–325.",
+    "packages": "Custom weekend options; wedding rental $ not published. On-site cabins: Honeymoon $125/night; Bunkhouse $100 first 2 + $25/addl (sleeps 12).",
+    "confidence": "High capacity/cabin rates; rental fee Medium.",
+    "verification_status": "confirmed",
+    "verification_note": "Official pages re-checked: 5,200 sq ft barn seats ~300–325; Honeymoon cabin $125/night, Bunkhouse $100 first two guests + $25 each, sleeps 12; no wedding rental price published."
+  },
+  {
+    "id": "where-the-creeks-meet",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Where The Creeks Meet",
+    "source_url": "https://wherethecreeksmeet.com/packages-pricing/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "220 Happy Hollow Rd",
+      "town": "Montreal",
+      "detail": "220 Happy Hollow Rd, Montreal, MO 65591 (~30 min from lake per site)."
+    },
+    "address": "220 Happy Hollow Rd, Montreal, MO 65591 (~30 min from lake per site).",
+    "phone": null,
+    "website": "https://wherethecreeksmeet.com/packages-pricing/ · https://wherethecreeksmeet.com/faq/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://wherethecreeksmeet.com/packages-pricing/ · https://wherethecreeksmeet.com/faq/"
+    ],
+    "capacity": "Official seating 250; Knot/Eventective 300 — disagree.",
+    "packages": "One-day $2,500; two-day $2,750–$3,250; three-day Fri–Sun $3,500. Outside catering & alcohol OK. Honeymoon cabin free w/ multi-day or $75/night.",
+    "deposit": "$500 non-refundable (applied); $250 refundable cleaning/damage; paid in full 4 weeks prior.",
+    "confidence": "High pricing; max guests Medium.",
+    "verification_status": "confirmed",
+    "verification_note": "Official pricing page re-checked: seating up to 250; one-day $2,500, two-day $2,750–$3,250, three-day $3,500; $500 non-refundable deposit, $250 refundable cleaning deposit, paid in full 4 weeks prior. Official says 250; Knot/Eventective 300 remains a third-party disagreement."
+  },
+  {
+    "id": "willmore-lodge",
+    "category": "weddings",
+    "record_type": "place",
+    "name": "Willmore Lodge",
+    "source_url": "https://willmorelodge.com/rent_willmore/index.php",
+    "last_checked": "2026-09-06",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "#1 Willmore Lane",
+      "town": "Lake Ozark",
+      "detail": "#1 Willmore Lane, Lake Ozark, MO 65049 — ~¼ mile NW of Bagnell Dam."
+    },
+    "address": "#1 Willmore Lane, Lake Ozark, MO 65049 — ~¼ mile NW of Bagnell Dam.",
+    "phone": null,
+    "website": "https://willmorelodge.com/rent_willmore/index.php · https://willmorelodge.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-weddings/venues/starter.md"
+    ],
+    "sources": [
+      "https://willmorelodge.com/rent_willmore/index.php · https://willmorelodge.com/"
+    ],
+    "capacity": "Comfortably ~80 inside + gardens/gazebo (rent page indexed content + NATJA press). Direct rent-page fetch flaky this pass — confirm with Lake Area Chamber.",
+    "boat_up": "Not published as boat-up event access.",
+    "confidence": "Medium.",
+    "verification_status": "unconfirmed",
+    "verification_note": "Could not re-confirm: official willmorelodge.com (rent page and home page) returned HTTP 500 on two tries this pass, same flakiness as Sep. Kept; ~80 capacity still unverified; last_checked left at 2026-09-06.",
+    "same_vendor_as": [
+      "play--willmore-lodge-museum-visitor-center"
+    ]
+  }
+]

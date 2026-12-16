@@ -3,8 +3,12 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 
-// Project site: https://ozmoloto.github.io/ozark-app/
-const base = "/ozark-app/";
+// GitHub Pages stays at /ozark-app/. The hosted app sets VITE_BASE=/.
+const base = process.env.VITE_BASE ?? "/ozark-app/";
+const htmlPattern =
+  base === "/"
+    ? /^\/(?:index\.html)?(?:\?.*)?$/
+    : new RegExp(`${base.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}?(?:index\\.html)?(?:\\?.*)?$`);
 
 export default defineConfig({
   base,
@@ -49,11 +53,20 @@ export default defineConfig({
               clientsClaim: true,
               runtimeCaching: [
                 {
-                  urlPattern: /\/ozark-app\/?(?:index\.html)?(?:\?.*)?$/,
+                  urlPattern: htmlPattern,
                   handler: "NetworkFirst",
                   options: {
                     cacheName: "html-pages",
                     expiration: { maxEntries: 4, maxAgeSeconds: 7 * 24 * 60 * 60 },
+                  },
+                },
+                {
+                  urlPattern: /\/v1\/(?:catalog|version|health|vendors|offerings)\b/,
+                  handler: "NetworkFirst",
+                  options: {
+                    cacheName: "ozark-api",
+                    expiration: { maxEntries: 32, maxAgeSeconds: 7 * 24 * 60 * 60 },
+                    networkTimeoutSeconds: 4,
                   },
                 },
               ],
@@ -61,8 +74,16 @@ export default defineConfig({
           }),
         ]),
   ],
+  server: {
+    proxy: {
+      "/v1": "http://127.0.0.1:8787",
+      "/admin": "http://127.0.0.1:8787",
+    },
+  },
   test: {
     environment: "node",
-    include: ["src/**/*.test.ts"],
+    include: ["src/**/*.test.ts", "server/**/*.test.ts"],
+    testTimeout: 120_000,
+    hookTimeout: 120_000,
   },
 });

@@ -41,6 +41,8 @@ export function CartView({
               <li key={line.offeringId} className="line">
                 <div className="line-top">
                   <span className="pill">{CATEGORY_LABEL[line.category]}</span>
+                  {line.verificationStatus === "unconfirmed" ? <span className="pill pill-warn">Unconfirmed</span> : null}
+                  {line.stale ? <span className="pill pill-warn">Stale</span> : null}
                   <button
                     type="button"
                     className="text-btn"
@@ -57,6 +59,24 @@ export function CartView({
                   {line.capacity ? ` ${capacityLabel(line.category, line.capacity)}.` : ""}
                 </p>
                 {line.fitNote ? <p className="season-note">{line.fitNote}</p> : null}
+                {line.capacityUnconfirmed && !line.fitNote ? (
+                  <p className="season-note">Capacity unconfirmed. This plan does not claim it fits the group.</p>
+                ) : null}
+                <p className="unit">
+                  {/^https?:\/\//i.test(line.sourceUrl) ? (
+                    <>
+                      Source:{" "}
+                      <a href={line.sourceUrl} rel="noreferrer">
+                        {line.sourceUrl}
+                      </a>
+                    </>
+                  ) : (
+                    "Source: Call to confirm. No source page is published."
+                  )}
+                  {line.lastChecked ? ` · Checked ${line.lastChecked}` : " · Call to confirm the check date"}
+                </p>
+                {line.hoursText ? <p className="season-note">{line.hoursText}</p> : null}
+                {line.phone ? <p className="unit">Phone {line.phone}. Call to confirm.</p> : null}
                 {line.tierNote ? <p className="season-note">{line.tierNote}</p> : null}
                 {line.seasonalNote ? <p className="season-note">{line.seasonalNote}</p> : null}
                 {line.offSeason ? <p className="season-note">Off-season for the dates in this request.</p> : null}
@@ -100,10 +120,17 @@ export function CartView({
                       <>
                         <p className="subtotal">Quote needed</p>
                         <p className="unit">
-                          Price: check with business.{" "}
-                          <a href={line.sourceUrl} rel="noreferrer">
-                            Listing
-                          </a>
+                          Price: check with business.
+                          {/^https?:\/\//i.test(line.sourceUrl) ? (
+                            <>
+                              {" "}
+                              <a href={line.sourceUrl} rel="noreferrer">
+                                Listing
+                              </a>
+                            </>
+                          ) : (
+                            " Call to confirm. No source page is published."
+                          )}
                         </p>
                       </>
                     ) : (
@@ -140,7 +167,9 @@ export function CartView({
                     )}
                   </div>
                 </div>
-                {line.priceNote ? <p className="season-note">{line.priceNote}</p> : null}
+                {line.priceNote && !line.description.toLowerCase().includes(line.priceNote.replace(/\s*quote needed\.?$/i, "").trim().toLowerCase()) ? (
+                  <p className="season-note">{line.priceNote}</p>
+                ) : null}
               </li>
             );
           })}

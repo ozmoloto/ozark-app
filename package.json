@@ -9,14 +9,21 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "tsc --noEmit && vite build",
+    "build:host": "VITE_BASE=/ tsc --noEmit && VITE_BASE=/ vite build",
     "preview": "vite preview --host 127.0.0.1 --strictPort",
+    "start": "npm run build:host && tsx server/index.ts",
     "test": "vitest run"
   },
   "dependencies": {
+    "@electric-sql/pglite": "^0.3.14",
+    "pg": "^8.16.3",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "tsx": "^4.20.6"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",

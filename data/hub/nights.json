@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "alley-cats",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Alley Cats Pizzeria & Pub (outdoor tiki bar)",
+    "source_url": "https://alleycatsonthestrip.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1263 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "no — Strip land address."
+    },
+    "address": "1263 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(573) 964-5559",
+    "website": "https://alleycatsonthestrip.com/",
+    "email": null,
+    "hours": "Open at 11:00 AM daily (close unpublished on official homepage).",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://alleycatsonthestrip.com/",
+      "Get Down Guide 2026 pp.22–23",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "tiki",
+    "boat_up": "no — Strip land; no dock claim on official homepage.",
+    "cover": "unpublished",
+    "live_music_nights": "GDG: Wednesday Trivia Night at 6:30 PM (September–May). Outdoor tiki bar + sports HQ marketed in GDG p.23.",
+    "seasonality": "year-round open claim; trivia Sep–May",
+    "verification_status": "confirmed",
+    "verification_note": "Official homepage re-fetched: open 11:00 AM daily, 1263 Bagnell Dam Blvd, 573-964-5559. Close time and Wed trivia (GDG claim) not on site.",
+    "same_vendor_as": [
+      "eats--alley-cats-pizzeria"
+    ]
+  },
+  {
+    "id": "backwater-jack-s",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Backwater Jack's",
+    "source_url": "https://backwaterjacks.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "17.7",
+      "arm": null,
+      "road": "4341 Beach Drive",
+      "town": "Osage Beach",
+      "detail": "17.7 MM"
+    },
+    "address": "4341 Beach Drive, Osage Beach, MO 65065",
+    "phone": "(573) 348-6639",
+    "website": "https://backwaterjacks.com/",
+    "email": null,
+    "hours": "Restaurant: CLOSED FOR THE SEASON (official site footer, checked 2026-12-15). Sushi: closed for the season. Summer hours not re-shown on current site (previously recorded, unverified now: Sun–Thu 11–9:30; Fri–Sat 11–10:30).",
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/venues/backwater-jacks.md",
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "backwaterjacks.com — 2026-09-05",
+      "https://backwaterjacks.com/",
+      "https://backwaterjacks.com/restaurant-menu/",
+      "Get Down Guide 2026 p.27",
+      "Ozarks Eats starter-catalog + gaps/hours-dock.json (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "party_dock",
+    "boat_up": "yes",
+    "cover": "unpublished",
+    "live_music_nights": "unpublished on fetched official pages this pass (weekly drink/food specials published in GDG).",
+    "seasonality": "Closed for the season as of 2026-12-15 (official site). Site says sushi is May–September.",
+    "verification_status": "updated",
+    "verification_note": "Official site footer now shows Restaurant, Sushi and Level5 'Closed for the Season'; summer hours table no longer displayed. MM 17.7 and phone 573-348-6639 confirmed.",
+    "same_vendor_as": [
+      "eats--backwater-jack-s",
+      "live--backwater-jacks"
+    ]
+  },
+  {
+    "id": "bear-bottom",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Bear Bottom Resort Lakeside Bar & Grill / Bear Den Pub",
+    "source_url": "https://www.bearbottomresort.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "123 Bear Bottom Drive",
+      "town": "Sunrise Beach",
+      "detail": "unknown — West lake / Sunrise Beach; GDG sometimes cited 38 MM in Eats notes — not re-verified on official homepage this pass."
+    },
+    "address": "123 Bear Bottom Drive, Sunrise Beach, MO 65079",
+    "phone": "(573) 374-6905",
+    "website": "https://www.bearbottomresort.com/",
+    "email": null,
+    "hours": "Waterslides, Black Bear Restaurant, Bear Den Pub: CLOSED FOR THE SEASON; 'See you in 2027' (official site, checked 2026-12-15). Summer hours not re-shown (previously recorded, unverified now: Pub Sun–Thu 11am–11pm; Fri–Sat 11am–1:30am).",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://www.bearbottomresort.com/",
+      "Get Down Guide 2026 p.33",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "entertainment_complex",
+    "boat_up": "yes — Official resort docks / covered slips (Eats overlap).",
+    "cover": "unpublished",
+    "live_music_nights": "GDG: Booze N Bingo, karaoke and live music (advertising). Confirm current nights on bearbottomresort.com.",
+    "seasonality": "Closed for the season as of 2026-12-15; reopening date not published (official site says 'See you in 2027').",
+    "verification_status": "updated",
+    "verification_note": "Official site banner: 'CLOSED FOR THE SEASON! THANK YOU FOR A GREAT 2026 SEASON! SEE YOU IN 2027!' Waterslides, Black Bear Restaurant and Bear Den Pub all listed closed for the season. Summer hours table no longer displayed.",
+    "same_vendor_as": [
+      "eats--bear-bottom-resort-black-bear-restaurant-bear-den-pub-da-pub",
+      "live--bear-bottom",
+      "stays--bear-bottom-resort"
+    ]
+  },
+  {
+    "id": "brick-house-gastropub",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Brick House Gastropub",
+    "source_url": "https://brickhousegastropub.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1333 Bagnell Dam Boulevard",
+      "town": "Lake Ozark",
+      "detail": "no — Strip land address with panoramic Strip view."
+    },
+    "address": "1333 Bagnell Dam Boulevard, Lake Ozark, MO 65049",
+    "phone": "(573) 693-9775",
+    "website": "https://brickhousegastropub.com/",
+    "email": null,
+    "hours": "Official site: SEVEN DAYS A WEEK 11:00am–12:00am. Breakfast Saturday and Sunday from 9:00am (end time not stated).",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://brickhousegastropub.com/",
+      "Get Down Guide 2026 p.41",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "gastropub",
+    "boat_up": "no — No boat-dock claim verified on official site.",
+    "cover": "unpublished",
+    "live_music_nights": "Official marketing: live entertainment (no fixed weekly calendar captured this pass). High-level only.",
+    "seasonality": "year-round",
+    "verification_status": "updated",
+    "verification_note": "Official site confirms 7 days 11:00am–12:00am, weekend breakfast from 9:00am, 573-693-9775. Fixed location.road (was 'MO 65049') to 1333 Bagnell Dam Boulevard per official site. Eats and Nights hours now agree.",
+    "same_vendor_as": [
+      "eats--brick-house-gastropub"
+    ]
+  },
+  {
+    "id": "bulldogs-beachhouse",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Bulldog's Beachhouse Bar & Grill",
+    "source_url": "https://www.bulldogsbeachhouse.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "33",
+      "arm": null,
+      "road": "121 Teton Lane",
+      "town": "Camdenton",
+      "detail": "33 MM (GDG ad) — GDG pp.42–43 claim 33 MM / come by boat or car. Official guest-dock/slip sentence not quoted on homepage this pass — treat MM as advertising until official dock line confirmed."
+    },
+    "address": "121 Teton Lane, Camdenton, MO 65020",
+    "phone": "(573) 873-3311",
+    "website": "https://www.bulldogsbeachhouse.com/",
+    "email": null,
+    "hours": "Official site: Closed Monday, Tuesday, Wednesday. Thursday 4pm–9pm; Friday 12pm–10pm; Saturday 12pm–10pm; Sunday 12pm–9pm.",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://www.bulldogsbeachhouse.com/",
+      "Get Down Guide 2026 pp.42–43",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "beach_bar",
+    "boat_up": "claim — GDG: come by boat or car; outdoor tiki. Official slip policy not confirmed on homepage fetch.",
+    "cover": "unpublished",
+    "live_music_nights": "GDG: live music (advertising). Reviews on official site mention live band. Confirm current nights on site/social.",
+    "seasonality": "Official hours table is the current (winter) schedule; no seasonal statement on site.",
+    "verification_status": "updated",
+    "verification_note": "Official site hours changed: now Thu–Sun only, Mon–Wed closed (prior record said Fri–Sat 11–1, Sun–Thu 11–11). MM 33 is not stated on the official site; kept from prior catalog, not re-verified.",
+    "same_vendor_as": [
+      "live--bulldogs-beachhouse"
+    ]
+  },
+  {
+    "id": "casablanca",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Casablanca Pub & Grill",
+    "source_url": "https://www.casablancalakeozark.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1312 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "no — Strip land address."
+    },
+    "address": "1312 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(573) 964-5224",
+    "website": "https://www.casablancalakeozark.com/",
+    "email": null,
+    "hours": "Official site: Restaurant open daily 11 AM; close 9 PM Mon–Wed, 11 PM Thu–Sun. Kitchen open daily 11 AM; close 9 PM Sun–Thu, 10 PM Fri–Sat. Open every day except Thanksgiving, Christmas Eve and Christmas Day.",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://www.casablancalakeozark.com/",
+      "Get Down Guide 2026 p.49",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "neighborhood_pub",
+    "boat_up": "no — Strip land; no dock claim.",
+    "cover": "unpublished",
+    "live_music_nights": "Official: live entertainment / music schedule page promoted. High-level only.",
+    "seasonality": "Open year-round per official site; closed Thanksgiving, Christmas Eve and Christmas Day.",
+    "verification_status": "updated",
+    "verification_note": "Official site hours changed: restaurant closes 9 PM Mon–Wed, 11 PM Thu–Sun (prior: 9 PM weekdays / midnight weekends). Closed Thanksgiving, Christmas Eve, Christmas Day. Eats record still shows the old midnight weekend close; used the official site.",
+    "same_vendor_as": [
+      "eats--casablanca-pub-grill",
+      "live--casablanca-pub-grill"
+    ]
+  },
+  {
+    "id": "club-byrde",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Club Byrde",
+    "source_url": "https://martybyrde.com/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1286 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "no — Strip land address (same building complex as Marty Byrde’s Gastropub)."
+    },
+    "address": "1286 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(573) 302-5151",
+    "website": "https://martybyrde.com/",
+    "email": null,
+    "hours": "unpublished separately; parent site hour conflicts — call",
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": "Strip dance/DJ nightlife above Marty Byrde's complex.",
+    "source_files": [
+      "ozarks-nights/venues/club-byrde.md",
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "martybyrde.com; GDG — 2026-09-05",
+      "Get Down Guide 2026 p.139 (Club Byrde nightlife ad)",
+      "https://martybyrde.com/",
+      "OCR: /workspace/ozarks-boats/_raw/gdg-2026/ocr/page-139.txt",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "club",
+    "boat_up": "no",
+    "visitor_fact": "Strip dance/DJ nightlife above Marty Byrde's complex.",
+    "cover": "unpublished",
+    "live_music_nights": "GDG 2026 p.139 nightlife ad (OCR): Tue Karaoke Night 8 PM; Wed Ladies Night; Thu Throwback Thurs; Fri–Sat dance/DJ programming; Sun Sunday Funday open session — advertising claim. Official Marty Byrde’s site markets Music · DJs · Themed Nights / Live Events Nightly.",
+    "seasonality": "unknown",
+    "verification_status": "unconfirmed",
+    "verification_note": "martybyrde.com does not publish Club Byrde separately (no hours, nights or cover); only the GDG 2026 p.139 ad names it. Same address/phone as Marty Byrde's. Parent-site hours conflict persists (see marty-byrdes).",
+    "same_vendor_as": [
+      "eats--marty-byrdes",
+      "live--marty-byrdes"
+    ]
+  },
+  {
+    "id": "coconuts",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Coconuts Caribbean Beach Bar & Grill",
+    "source_url": "https://www.coconutsatthelake.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "7",
+      "arm": "Gravois Arm",
+      "road": "15208 Red Hollow Rd",
+      "town": "Gravois Mills",
+      "detail": "7 MM Gravois Arm (GDG ad) — GDG p.29/57: 7 MM of the Gravois Arm. Confirm on official if MM line differs."
+    },
+    "address": "15208 Red Hollow Rd, Gravois Mills, MO 65037",
+    "phone": "(573) 372-6500",
+    "website": "https://www.coconutsatthelake.com/",
+    "email": null,
+    "hours": "unpublished — official homepage shows no hours ('Stay tuned for 2027 updates!', checked 2026-12-15).",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://www.coconutsatthelake.com/",
+      "Get Down Guide 2026 pp.29, 57",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "beach_bar",
+    "boat_up": "yes — Official/resort waterfront with boat docks / gas dock marketing (Eats overlap).",
+    "cover": "unpublished",
+    "live_music_nights": "unpublished on fetched homepage; pool/daytime party venue per GDG.",
+    "seasonality": "Off-season notice on official homepage as of 2026-12-15; reopening date not published.",
+    "verification_status": "updated",
+    "verification_note": "Official homepage (webfetch) shows 'Stay tuned for 2027 updates!' (off-season) and no hours. Phone 573-372-6500 confirmed on official contact page. Direct browser-style fetch returned 403, so street address and MM 7 / Gravois Arm are kept from the prior record and not re-verified.",
+    "same_vendor_as": [
+      "eats--coconuts-at-the-lake",
+      "live--coconuts-caribbean"
+    ]
+  },
+  {
+    "id": "docknocker-s-docknockers-original",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Docknocker's (Docknockers Original)",
+    "source_url": "https://docknockers-original.square.site/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "245 Wheelhouse Court",
+      "town": "Lake Ozark",
+      "detail": "unknown — No live official site confirmed this pass. Secondary directories historically associate Wheelhouse Marina / ~4 MM; not used as verified MM."
+    },
+    "address": "245 Wheelhouse Court, Lake Ozark, MO 65049",
+    "phone": "(573) 693-1633",
+    "website": "https://docknockers-original.square.site/",
+    "email": null,
+    "hours": "Square ordering site lists Mon–Sun 9:00 am–5:00 pm (checked 2026-12-15); may be an ordering-window default, bar hours not otherwise published.",
+    "price_range": null,
+    "status": "operating; thin official web",
+    "bookability": null,
+    "tags": [],
+    "notes": "GDG 2026 ads Fri–Sat live music; Thu crab races; Wed Ladies Night (advertising).",
+    "source_files": [
+      "ozarks-nights/venues/docknockers.md",
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "GDG 2026; lakeoftheozarks.com directory — nights starter 2026-09-05",
+      "Get Down Guide 2026 p.61 (discovery + advertising facts)",
+      "https://www.lakeoftheozarks.com/listing/docknockers-bar-and-grill.html (secondary directory; MM claim not treated as primary)",
+      "https://docknockers-original.square.site/",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "party_dock",
+    "boat_up": "yes (waterfront framing); MM unknown",
+    "visitor_fact": "GDG 2026 ads Fri–Sat live music; Thu crab races; Wed Ladies Night (advertising).",
+    "cover": "unpublished",
+    "live_music_nights": "GDG 2026 ad: Friday–Saturday live music 7:00–11:00 PM; Thursday crab races 7:00 PM and adult crab-race show 10:00 PM; Wednesday Ladies’ Night. Advertising claim only — no official schedule page verified.",
+    "seasonality": "unknown",
+    "verification_status": "updated",
+    "verification_note": "Old source_url (lakeoftheozarks.com listing) returns 404. Found the venue's own Square site; it confirms 245 Wheelhouse Court, Lake Ozark and (573) 693-1633 and lists Mon–Sun 9:00 am–5:00 pm, which looks like a generic online-ordering schedule, so treat as unverified for bar hours."
+  },
+  {
+    "id": "dog-days-bar-and-grill",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Dog Days Bar & Grill",
+    "source_url": "https://dogdays.ws/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "19",
+      "arm": null,
+      "road": "1232 Jeffries Road",
+      "town": "Osage Beach",
+      "detail": null
+    },
+    "address": "1232 Jeffries Road, Osage Beach, MO 65065",
+    "phone": "(573) 348-9797",
+    "website": "https://dogdays.ws/",
+    "email": null,
+    "hours": "CLOSED FOR THE SEASON (official site hours block, checked 2026-12-15). Summer hours not re-shown (previously recorded, unverified now: Sun–Thu 11–9; Fri–Sat 11–10).",
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/venues/dog-days.md",
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "dogdays.ws — 2026-09-05",
+      "https://dogdays.ws/",
+      "https://dogdays.ws/menu/",
+      "Get Down Guide 2026 p.65",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "party_dock",
+    "boat_up": "yes — spacious slips + swim-up bar",
+    "cover": "unpublished",
+    "live_music_nights": "Official: live music all summer long; events calendar promoted. High-level only.",
+    "seasonality": "Closed for the season as of 2026-12-15 (official site); reopening date not published.",
+    "verification_status": "updated",
+    "verification_note": "Official site hours block now reads 'CLOSED FOR THE SEASON'. MM 19 ('19-mile marker'), 1232 Jeffries Road, 573 348-9797 confirmed.",
+    "same_vendor_as": [
+      "eats--dog-days-bar-and-grill",
+      "live--dog-days"
+    ]
+  },
+  {
+    "id": "franky-and-louie-s-beachfront-bar-and-grill",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Franky & Louie's Beachfront Bar & Grill",
+    "source_url": "https://www.frankyandlouies.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "10",
+      "arm": null,
+      "road": "1028 Deer Valley Road",
+      "town": "Sunrise Beach",
+      "detail": "10 MM (GDG)"
+    },
+    "address": "1028 Deer Valley Road, Sunrise Beach, MO",
+    "phone": "(573) 374-5750",
+    "website": "https://www.frankyandlouies.com/",
+    "email": null,
+    "hours": "CLOSED UNTIL NEXT SUMMER (official homepage banner, checked 2026-12-15); reopening date not published.",
+    "price_range": null,
+    "status": "verified contact",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/venues/franky-and-louies.md",
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "frankyandlouies.com; GDG — 2026-09-05",
+      "https://www.frankyandlouies.com/",
+      "Get Down Guide 2026 p.75",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "beach_bar",
+    "boat_up": "yes (gas dock marketed)",
+    "cover": "unpublished",
+    "live_music_nights": "unpublished on this pass.",
+    "seasonality": "Seasonal; closed for the off-season as of 2026-12-15 per official homepage.",
+    "verification_status": "updated",
+    "verification_note": "Resolves the labeled hours conflict: official homepage banner now says 'CLOSED UNTIL NEXT SUMMER' and posts an end-of-season thank-you. Seasonal date range (Eats: Apr 10–mid-Oct) not on the page I read; reopening date unpublished. Address/phone re-matched on site.",
+    "same_vendor_as": [
+      "eats--franky-and-louies-sunrise-beach",
+      "live--franky-and-louies"
+    ]
+  },
+  {
+    "id": "h-toad-s-horny-toad-entertainment-complex",
+    "category": "nights",
+    "record_type": "place",
+    "name": "H. Toad's / Horny Toad Entertainment Complex",
+    "source_url": "https://htoads.com/contact/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "2325 Bittersweet Road (Camden on the Lake)",
+      "town": "Lake Ozark",
+      "detail": "7 MM main channel"
+    },
+    "address": "2325 Bittersweet Rd, Lake Ozark, MO 65049",
+    "phone": "(573) 365-5620",
+    "website": "https://htoads.com/",
+    "email": null,
+    "hours": "Official contact page. Food service: Sun 7:00 AM–10:00 PM; Mon–Thu 7:00 AM–9:00 PM; Fri–Sat 7:00 AM–10:00 PM (call for breakfast opening). Bar service: Sun 7:00 AM–Midnight; Mon–Thu 7:00 AM–11:00 PM; Fri–Sat 7:00 AM–Midnight.",
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/venues/h-toads.md",
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "htoads.com — 2026-09-05",
+      "https://htoads.com/",
+      "https://www.camdenonthelake.com/",
+      "Get Down Guide 2026 p.81",
+      "Ozarks Eats starter-catalog (overlap)",
+      "https://htoads.com/contact/",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "entertainment_complex",
+    "boat_up": "yes",
+    "cover": "unpublished (event tickets may apply for national acts; general cover unpublished)",
+    "live_music_nights": "Official: live music venue with national/regional acts; event calendar promoted on htoads.com. High-level only.",
+    "seasonality": "unknown",
+    "verification_status": "updated",
+    "verification_note": "Official contact page now publishes full hours (resolves 'unpublished'). Official address is 2325 Bittersweet Rd (record and Live had 2359) and the site says '7 Mile Marker', phone (573) 365-5620. Conflict for Eats/Live: their 2359 address disagrees with the official site.",
+    "same_vendor_as": [
+      "eats--h-toads-lake-ozark",
+      "live--h-toads"
+    ]
+  },
+  {
+    "id": "lake-house-13",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Lake House 13",
+    "source_url": "https://www.lakehouse13.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "98 Oasis Circle",
+      "town": "Sunrise Beach",
+      "detail": null
+    },
+    "address": "98 Oasis Circle, Sunrise Beach, MO 65079",
+    "phone": "573-372-8339",
+    "website": "https://www.lakehouse13.com/",
+    "email": null,
+    "hours": "Not published as weekly table on homepage — call",
+    "price_range": null,
+    "status": "verified contact (new 2026-10-05); hours need phone",
+    "bookability": null,
+    "tags": [],
+    "notes": "Eclectic lakeside food + entertainment on west lake (Pointe Oasis circle).",
+    "source_files": [
+      "ozarks-nights/venues/lake-house-13.md",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "lakehouse13.com — 2026-10-05",
+      "https://www.lakehouse13.com/",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "lakeside bar / restaurant / entertainment",
+    "boat_up": "Lakeside location marketed; slip/MM details thin on homepage — confirm by phone",
+    "cover": "unpublished",
+    "visitor_fact": "Eclectic lakeside food + entertainment on west lake (Pointe Oasis circle).",
+    "verification_status": "confirmed",
+    "verification_note": "Official site re-fetched: 98 Oasis Circle, Sunrise Beach, MO 65079, 573-372-8339. No hours published (Eats notes third-party hours conflict, not used).",
+    "same_vendor_as": [
+      "eats--lake-house-13"
+    ]
+  },
+  {
+    "id": "landshark",
+    "category": "nights",
+    "record_type": "place",
+    "name": "LandShark Bar & Grill / Tiki Hut Pool Bar",
+    "source_url": "https://lakeoftheozarks.landsharkbarandgrill.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "26",
+      "arm": null,
+      "road": "494 Tan Tar A Drive",
+      "town": "Osage Beach",
+      "detail": "26 — Official: by water at mile marker 26."
+    },
+    "address": "494 Tan Tar A Drive, Osage Beach, MO 65065 (Margaritaville Lake Resort)",
+    "phone": "(573) 348-8593",
+    "website": "https://lakeoftheozarks.landsharkbarandgrill.com/",
+    "email": null,
+    "hours": "Official homepage: Friday–Saturday 11AM–10PM; Sunday–Thursday 11AM–9PM. Late-night happy hour 9 pm–midnight (prior record) not re-shown.",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": "Merged 2026-12-16 with former record landshark-bar-and-grill-tiki-hut (name 'LandShark Bar & Grill / Tiki Hut', source ozarks-nights/venues/landshark.md). Its extra fact: official homepage listed a Dec 30 'License to Chill' show with 'no cover charge' (event-specific; standing cover unpublished).",
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json",
+      "ozarks-nights/venues/landshark.md",
+      "ozarks-nights/dupes-2026-12-16/merged-away/landshark-bar-and-grill-tiki-hut.json"
+    ],
+    "sources": [
+      "https://lakeoftheozarks.landsharkbarandgrill.com/",
+      "https://lakeoftheozarks.landsharkbarandgrill.com/faq",
+      "https://www.margaritavilleresortlakeoftheozarks.com/dine",
+      "Get Down Guide 2026 p.133",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)",
+      "landshark site — 2026-09-05"
+    ],
+    "vibe_type": "beach_bar",
+    "boat_up": "yes — Official FAQ/homepage: accessible by boat; free docking available (per Eats-verified LandShark FAQ copy).",
+    "cover": "unpublished",
+    "live_music_nights": "Official upcoming events list live music at Tiki Hut / pool DJ (e.g. Labor Day weekend 2026 listings on homepage as of 2026-09-05). GDG: live music all summer via resort entertainment schedule. High-level only.",
+    "seasonality": "Open in December per official hours and event listings; no winter closure stated.",
+    "verification_status": "updated",
+    "verification_note": "Official homepage now shows Fri–Sat 11AM–10pm, Sun–Thu 11am–9pm (prior record: 11 AM–midnight; the Sep 12 bachelorette plan used midnight). MM 26 confirmed. Merged 2026-12-16 with duplicate 'landshark-bar-and-grill-tiki-hut' (see merged_from); late-night happy hour 9–midnight not on current page.",
+    "same_vendor_as": [
+      "eats--landshark-bar-and-grill-margaritaville-lake-resort",
+      "live--landshark-margaritaville"
+    ],
+    "merged_from": [
+      "landshark",
+      "landshark-bar-and-grill-tiki-hut"
+    ]
+  },
+  {
+    "id": "level5-at-backwater-jack-s",
+    "category": "nights",
+    "record_type": "place",
+    "name": "LEVEL5 at Backwater Jack's",
+    "source_url": "https://backwaterjacks.com/level5/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "17.7",
+      "arm": null,
+      "road": "4341 Beach Drive",
+      "town": "Osage Beach",
+      "detail": "17.7 MM"
+    },
+    "address": "4341 Beach Drive, Osage Beach, MO 65065 (same parking as Backwater Jack's)",
+    "phone": "Restaurant 573-348-6639",
+    "website": "https://backwaterjacks.com/level5/",
+    "email": null,
+    "hours": "Footer: Level5 CLOSED FOR THE SEASON (checked 2026-12-15). Page text (summer): Thursday–Sunday 11 AM–9 PM.",
+    "price_range": null,
+    "status": "verified (new 2026-10-05)",
+    "bookability": null,
+    "tags": [],
+    "notes": "Four pools, swim-up bars, LED stage — elevated pool-party wing of Backwater Jack's.",
+    "source_files": [
+      "ozarks-nights/venues/level-5-backwater-jacks.md",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "backwaterjacks.com/level5 — 2026-10-05",
+      "https://backwaterjacks.com/level5/",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "multi-pool party bar / entertainment stage",
+    "boat_up": "yes — Backwater Jack's cove complex",
+    "visitor_fact": "Four pools, swim-up bars, LED stage — elevated pool-party wing of Backwater Jack's.",
+    "verification_status": "updated",
+    "verification_note": "LEVEL5 page still lists 'Open Thursday–Sunday, 11 AM to 9 PM' but the site footer on the same pages shows Level5 'Closed for the Season'. MM 17.7 confirmed.",
+    "seasonality": "Closed for the season as of 2026-12-15 (official site footer).",
+    "cover": "unpublished"
+  },
+  {
+    "id": "luckys-bar-grill",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Lucky's Bar & Grill",
+    "source_url": "https://visitbagnelldam.com/directory/listing/luckys-bar-grill-2",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1140 Dam Blvd / Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "no — Strip / Dam Blvd land address."
+    },
+    "address": "1140 Dam Blvd / Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(573) 964-6550",
+    "website": "Get Down Guide 2026 p.124; https://visitbagnelldam.com/directory/listing/luckys-bar-grill-2 (secondary)",
+    "email": null,
+    "hours": "unpublished (no official website verified).",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "Get Down Guide 2026 p.124",
+      "https://visitbagnelldam.com/directory/listing/luckys-bar-grill-2 (secondary)",
+      "https://visitbagnelldam.com/directory/listing/luckys-bar-grill-2",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "sports_bar",
+    "boat_up": "no — Land bar & grill; no dock claim in GDG.",
+    "cover": "unpublished",
+    "live_music_nights": "GDG: karaoke Thursday & Saturday (advertising claim).",
+    "seasonality": "unknown",
+    "verification_status": "unconfirmed",
+    "verification_note": "No live official site: luckysbarandgrille.com (listed by visitbagnelldam.com) is a parked domain 'may be for sale'. Only the Bagnell Dam directory listing (address 1140 Bagnell Dam Blvd, (573) 964-6550) and GDG ad exist. Hours unpublished."
+  },
+  {
+    "id": "lucy-s-at-the-lake-martini-bar",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Lucy's At The Lake Martini Bar",
+    "source_url": "https://visitbagnelldam.com/directory/listing/lucys-at-the-lake-martini-bar",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1311 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "no — Land venue on Historic Bagnell Dam Strip; no boat MM published."
+    },
+    "address": "1311 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(573) 693-1711",
+    "website": "Get Down Guide 2026 p.127 (discovery + advertising specials/hours open claim); https://visitbagnelldam.com/directory/listing/lucys-at-the-lake-martini-bar (secondary Strip directory)",
+    "email": null,
+    "hours": "GDG: open 7 days 12:00–close (exact close unpublished)",
+    "price_range": null,
+    "status": "verified phone; hours thin",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/venues/lucys-martini-bar.md",
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "GDG 2026; Visit Bagnell Dam — 2026-09-05",
+      "Get Down Guide 2026 p.127 (discovery + advertising specials/hours open claim)",
+      "https://visitbagnelldam.com/directory/listing/lucys-at-the-lake-martini-bar (secondary Strip directory)",
+      "https://visitbagnelldam.com/directory/listing/lucys-at-the-lake-martini-bar",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "lounge",
+    "boat_up": "no (Strip)",
+    "cover": "unpublished",
+    "live_music_nights": "unpublished",
+    "seasonality": "unknown",
+    "verification_status": "unconfirmed",
+    "verification_note": "No official site. Only the visitbagnelldam.com directory (address 1311 Bagnell Dam Blvd, (573) 693-1711, undated 'brand new' copy) and GDG ad; hours not published on the directory."
+  },
+  {
+    "id": "marty-byrdes",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Marty Byrde's Gastropub",
+    "source_url": "https://martybyrde.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1286 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "no — Strip land address."
+    },
+    "address": "1286 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(573) 302-5151",
+    "website": "https://martybyrde.com/",
+    "email": null,
+    "hours": "Official site (contact page, Oct–March table): Monday closed; Tuesday–Saturday 11am–1:30am; Sunday 11am–12am. April–September table: Tue–Sat 11am–1:30am, Sun 11am–12am. Site also shows a generic 'Tuesday–Sunday 11:00am–1:30am', a block 'Sun–Thu 11–12am / Fri–Sat 11–1:30am', and 'Kitchen closes at 8pm daily'; homepage says 'Open Daily'. Conflict on official site unresolved — call (573) 302-5151. Happy Hour Tue–Fri 3pm–6pm.",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://martybyrde.com/",
+      "Get Down Guide 2026 p.138",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "gastropub",
+    "boat_up": "no — No guest-dock claim on official site.",
+    "cover": "unpublished",
+    "live_music_nights": "Official: Live Events Nightly — Music · DJs · Themed Nights. GDG: live music on scenic lake-view patio. See also club-byrde.",
+    "seasonality": "Year-round; separate April–Sept and Oct–Mar tables on official site (tables partly conflict).",
+    "verification_status": "updated",
+    "verification_note": "Official site re-fetched. Happy hour now Tue–Fri 3pm–6pm (was Mon–Thu). Hours conflict persists on the site itself: homepage says 'Open Daily', contact page also lists 'Kitchen closes at 8pm daily'; several tables. Recorded the Oct–March table as most relevant to December. Phone (573) 302-5151 and 1286 Bagnell Dam Blvd confirmed.",
+    "same_vendor_as": [
+      "eats--marty-byrdes",
+      "live--marty-byrdes"
+    ]
+  },
+  {
+    "id": "nautifish-rum-bar",
+    "category": "nights",
+    "record_type": "place",
+    "name": "NautiFish Rum Bar",
+    "source_url": "https://nautifishrumbar.com/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": "3.5",
+      "arm": null,
+      "road": "1022 N. Rutledge Rd",
+      "town": "Camdenton",
+      "detail": "3.5 MM Big Niangua (official)"
+    },
+    "address": "1022 N. Rutledge Rd, Camdenton, MO (confirm street)",
+    "phone": "(573) 410-9211",
+    "website": "https://nautifishrumbar.com/",
+    "email": null,
+    "hours": "Facebook for latest; “open all winter long”",
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/venues/nautifish-rum-bar.md",
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "nautifishrumbar.com — 2026-09-05",
+      "https://nautifishrumbar.com/",
+      "https://www.nautifishrumbar.com/",
+      "Get Down Guide 2026 p.141",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "rum_bar",
+    "boat_up": "yes",
+    "cover": "unpublished",
+    "live_music_nights": "GDG: live music weekends; Sunday Rumdays (advertising). Confirm Facebook for current nights.",
+    "seasonality": "year-round (official: open all winter long)",
+    "verification_status": "unconfirmed",
+    "verification_note": "Official homepage shows '3.5 mm' and 573 410 9211 but no hours, no street address, and no 'open all winter long' text (page mentions hiring for the 2026 season). Contact subpage returned an error. MM conflict: Eats 3.2, Live 3.3, Nights/official 3.5 (official wins). Street address (Rutledge vs Nautica Rd) unresolved.",
+    "same_vendor_as": [
+      "eats--nautifish-rum-bar",
+      "live--nautifish-rum-bar"
+    ]
+  },
+  {
+    "id": "neon-taco",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Neon Taco",
+    "source_url": "https://www.theneontaco.com/",
+    "last_checked": "2026-10-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1076 Bagnell Dam Blvd",
+      "town": "Lake Ozark (Bagnell Dam Strip)",
+      "detail": null
+    },
+    "address": "1076 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(573) 964-6064",
+    "website": "https://www.theneontaco.com/",
+    "email": "neontacoburrito@gmail.com",
+    "hours": "Open weekends only — Fri–Sat 11am–10pm; Sun 11am–9pm",
+    "price_range": null,
+    "status": "verified (new 2026-10-05)",
+    "bookability": null,
+    "tags": [],
+    "notes": "Strip weekend kickoff spot with DJ Z summer vibes + events calendar.",
+    "source_files": [
+      "ozarks-nights/venues/neon-taco.md",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "theneontaco.com — 2026-10-05",
+      "https://www.theneontaco.com/",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "Mexican restaurant / nightlife start / DJ",
+    "boat_up": "no — Strip land",
+    "cover": "unpublished",
+    "visitor_fact": "Strip weekend kickoff spot with DJ Z summer vibes + events calendar.",
+    "verification_status": "unconfirmed",
+    "verification_note": "Official homepage (Wix) confirms 1076 Bagnell Dam Blvd and (573) 964-6064 but publishes no standing hours; only dated social posts (e.g., Mon–Fri 11AM–2PM lunch special). Prior hours conflict (Nights 'weekends only' vs Eats '7 days') cannot be resolved from the site; neither re-confirmed.",
+    "same_vendor_as": [
+      "eats--neon-taco",
+      "live--neon-taco"
+    ]
+  },
+  {
+    "id": "papa-chubby-s-restaurant-nightlife-live",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Papa Chubby's Restaurant (nightlife/live)",
+    "source_url": "https://www.papachubbys.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "9 Peacemaker Drive",
+      "town": "Sunrise Beach",
+      "detail": null
+    },
+    "address": "9 Peacemaker Drive, Sunrise Beach, MO 65079",
+    "phone": "(573) 374-8000",
+    "website": "https://www.papachubbys.com/",
+    "email": null,
+    "hours": "Live music Thu–Sun in season (marketing); full clock table not extracted — call",
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": "Seasonal live music + lakefront dining at RV/cabin resort.",
+    "source_files": [
+      "ozarks-nights/venues/papa-chubbys-restaurant.md",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "papachubbys.com — 2026-10-05",
+      "https://www.papachubbys.com/",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "lakeside restaurant / live music bar",
+    "boat_up": "Resort marina/beach context — confirm diner docks",
+    "visitor_fact": "Seasonal live music + lakefront dining at RV/cabin resort.",
+    "verification_status": "confirmed",
+    "verification_note": "Official site: 9 Peace Maker Drive, Sunrise Beach, (573) 374-8000; events page says live bands Thursday–Sunday during peak season; resort markets year-round operation; office hours Mon–Sun 9 AM–5 PM (not restaurant hours). Restaurant hours page could not be fetched after two tries; hours remain unpublished/call.",
+    "cover": "unpublished",
+    "same_vendor_as": [
+      "eats--papa-chubby-s-restaurant",
+      "live--papa-chubbys",
+      "stays--papa-chubby-s-lakeside-resort"
+    ]
+  },
+  {
+    "id": "paradise-tropical",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Paradise Tropical Restaurant & Bar",
+    "source_url": "https://www.paradiseatthelake.com/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": "24 (official/Eats); GDG ad printed 74 MM — treat 74 as likely OCR/ad error, prefer official 24 — Official/Eats: Mile Marker 24. GDG p.173 “74 MM” not trusted without official confirmation.",
+      "arm": null,
+      "road": "MO 65079",
+      "town": "Sunrise Beach",
+      "detail": null
+    },
+    "address": "430 Tropical Trail, Sunrise Beach, MO 65079",
+    "phone": "(573) 374-4777",
+    "website": "https://www.paradiseatthelake.com/",
+    "email": null,
+    "hours": "Monday–Sunday 11 am–10 pm.",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://www.paradiseatthelake.com/",
+      "Get Down Guide 2026 p.173",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "beach_bar",
+    "boat_up": "yes — Official: by land or boat; gas on the water marketed.",
+    "cover": "unpublished",
+    "live_music_nights": "GDG: live music (advertising). Confirm current nights on paradiseatthelake.com.",
+    "seasonality": "unknown",
+    "verification_status": "unconfirmed",
+    "verification_note": "Official Wix homepage re-fetched: confirms 'Mile Marker 24' and (573) 374-4777 but no hours are rendered (prior record Mon–Sun 11am–10pm could not be re-confirmed). GDG 74 MM remains treated as an ad error.",
+    "same_vendor_as": [
+      "eats--paradise-tropical-restaurant-and-bar"
+    ]
+  },
+  {
+    "id": "roxies-roadhouse",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Roxie's Roadhouse Bar & Grill",
+    "source_url": "https://roxiesroadhouse.com/contact/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1289 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "no — Strip land address."
+    },
+    "address": "1289 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(573) 723-4959",
+    "website": "https://roxiesroadhouse.com/",
+    "email": null,
+    "hours": "Official site bar hours: Sun–Thurs 11am–9pm; Fri/Sat 11am–1am. Kitchen closes at 9pm. Homepage body: Sun, Mon, Wed, Thu 11am–9pm, Fri & Sat 11am–1am, CLOSED Tuesday (conflicts with 'Sun–Thurs' header — call).",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://roxiesroadhouse.com/",
+      "https://roxiesroadhouse.com/contact/",
+      "Get Down Guide 2026 p.175",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "sports_bar",
+    "boat_up": "no — Strip land; no boat-dock claim on official contact page.",
+    "cover": "unpublished",
+    "live_music_nights": "GDG ad: DJ Supe Thu–Sat (May–Sept); Zach Simpson Wednesdays (June–Aug) — advertising claim. Official site markets live entertainment; confirm current calendar on site/social.",
+    "seasonality": "year-round (hours published without seasonal close; GDG DJ windows are seasonal)",
+    "verification_status": "updated",
+    "verification_note": "Official site: header Sun–Thu 11am–9pm / Fri–Sat 11am–1am (kitchen closes 9). Homepage body text additionally says 'CLOSED on Tues', which conflicts with the 'Sun–Thurs' header. 1289 Bagnell Dam Blvd and (573) 723-4959 confirmed on contact page.",
+    "same_vendor_as": [
+      "eats--roxie-s-roadhouse-grill"
+    ]
+  },
+  {
+    "id": "shady-gators",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Shady Gators",
+    "source_url": "https://www.shadygators.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "132 Sweet William Rd",
+      "town": "Lake Ozark",
+      "detail": "GDG cites 7 MM; official homepage silence — unlabeled"
+    },
+    "address": "132 Sweet William Rd, Lake Ozark, MO 65049",
+    "phone": "(573) 365-6464",
+    "website": "https://www.shadygators.com/",
+    "email": null,
+    "hours": "Official homepage: CLOSED for the season (checked 2026-12-15). Hour tables on the site conflict (e.g., 'Open Everyday!' vs Sun 11AM–9PM, Mon–Thu closed, Fri–Sat 11AM–1AM, plus a May table) — do not rely; call.",
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/venues/shady-gators.md",
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "shadygators.com — 2026-09-05",
+      "https://www.shadygators.com/",
+      "Get Down Guide 2026 pp.177, 179",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "party_dock",
+    "boat_up": "yes",
+    "cover": "unpublished (ticketed concerts listed on events; general cover unpublished)",
+    "live_music_nights": "Official site: premier event/live music schedule; Lazy Gators concert series & events calendar published on homepage (e.g. Sep 2026 listings visible 2026-09-05). Ozarks Live owns full calendars — high-level only.",
+    "seasonality": "Closed for the season as of 2026-12-15 (official homepage banner).",
+    "verification_status": "updated",
+    "verification_note": "Official homepage banner: 'CLOSED for the season!'. The same site still publishes multiple conflicting hour tables (incl. dated 2023 blocks) and 'Open Everyday!'; no current-season table identified. 132 Sweet William Rd and (573) 365-6464 confirmed.",
+    "same_vendor_as": [
+      "eats--shady-gators-lake-ozark",
+      "live--shady-gators"
+    ]
+  },
+  {
+    "id": "shorty-pants",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Shorty Pants Lounge & Marina",
+    "source_url": "https://shortypantslounge.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "~21 / 21.2 MM Salt Hollow Cove — Official marina: 21 MM Salt Hollow Cove; DestinationLOTO historically 21.2 MM. GDG: Osage Beach on the 21 MM.",
+      "arm": null,
+      "road": "1680 Autumn Lane",
+      "town": "Osage Beach",
+      "detail": null
+    },
+    "address": "1680 Autumn Lane, Osage Beach, MO 65065",
+    "phone": "(573) 302-1745",
+    "website": "https://shortypantslounge.com/",
+    "email": null,
+    "hours": "Restaurant: CLOSED FOR THE SEASON. Marina: CLOSED FOR THE SEASON (official site, checked 2026-12-15). Previous: restaurant open daily 11 AM (close not published); marina 8 AM to sunset.",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://shortypantslounge.com/menu/",
+      "https://shortypantslounge.com/marina/",
+      "Get Down Guide 2026 p.189",
+      "Ozarks Eats starter-catalog (overlap; GDG phone 573-302-7745 differs — prefer official restaurant phone 302-1745)",
+      "https://shortypantslounge.com/",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "lounge",
+    "boat_up": "yes — Official full-service marina and gas dock; restaurant on-site. Come by land or lake (GDG).",
+    "cover": "unpublished",
+    "live_music_nights": "GDG: live entertainment (advertising). Confirm current nights on shortypantslounge.com / social. High-level only.",
+    "seasonality": "Closed for the season as of 2026-12-15 (official site).",
+    "verification_status": "updated",
+    "verification_note": "Official site hours block now shows Restaurant and Marina 'CLOSED FOR THE SEASON'. Phone (573) 302-1745 confirmed.",
+    "same_vendor_as": [
+      "eats--shorty-pants",
+      "marinas--shorty-pants-marina"
+    ]
+  },
+  {
+    "id": "blue-cat-lounge",
+    "category": "nights",
+    "record_type": "place",
+    "name": "The Blue CAT Lounge",
+    "source_url": "https://thealhonnaresort.com/blue-cat-lounge/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "8",
+      "arm": null,
+      "road": "677 Outer Drive",
+      "town": "Lake Ozark",
+      "detail": "8 MM Horseshoe Bend / Workman’s Hollow Cove — Official: Workman’s Hollow Cove at the 8 mile marker on Horseshoe Bend. GDG also 8 MM."
+    },
+    "address": "677 Outer Drive, Lake Ozark, MO 65049 (Alhonna Resort)",
+    "phone": "(573) 365-2634",
+    "website": "https://thealhonnaresort.com/blue-cat-lounge/",
+    "email": null,
+    "hours": "CLOSED all days; official page says 'Returning in MARCH 2027' (checked 2026-12-15). Prior summer hours: Sun–Wed 8 AM–8 PM; Thu–Sat 8 AM–10 PM.",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://thealhonnaresort.com/blue-cat-lounge/",
+      "https://www.thealhonnaresort.com/",
+      "Get Down Guide 2026 pp.20–21",
+      "Ozarks Eats starter-catalog (overlap; note Eats phone listed 365-2634 — GDG/resort ads use 365-2635; prefer resort page contact)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "lounge",
+    "boat_up": "yes — Official: arrive by car or tie up at the dock; dock space for boats large and small.",
+    "cover": "unpublished",
+    "live_music_nights": "Official: live music all summer long — Memorial Day through Labor Day, nearly every weekend (pool deck / by the water). High-level only.",
+    "seasonality": "Closed for the winter; returning March 2027 per official page. Live music Memorial Day through Labor Day per site.",
+    "verification_status": "updated",
+    "verification_note": "Official page: 'Returning in MARCH 2027'; all days listed Closed. Phone corrected to (573) 365-2634 (record had 2635; Live had 2634). Address 677 Outer Dr, Lake Ozark; '8 mile marker on Horseshoe Bend' (Workman's Hollow Cove) confirmed.",
+    "same_vendor_as": [
+      "eats--blue-cat-lounge-alhonna-resort",
+      "live--blue-cat-lounge"
+    ]
+  },
+  {
+    "id": "the-cave-bar-and-grill",
+    "category": "nights",
+    "record_type": "place",
+    "name": "The Cave Bar & Grill",
+    "source_url": "https://www.cavebar.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "3",
+      "arm": "Big Niangua",
+      "road": "220 Forever Dr",
+      "town": "Camdenton",
+      "detail": "3 MM Big Niangua"
+    },
+    "address": "220 Forever Dr, Camdenton, MO 65020",
+    "phone": "(573) 502-2283",
+    "website": "https://www.cavebar.com/",
+    "email": null,
+    "hours": "Official site: Sunday & Thursday 11AM–8PM; Friday & Saturday 11AM–9PM; Monday–Wednesday CLOSED. (Body text says 'THURS & SUN 11am–8pm'; Tue not listed separately beyond Mon–Wed closed.)",
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/venues/cave-bar-grill.md",
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "cavebar.com — 2026-09-05",
+      "https://www.cavebar.com/",
+      "Get Down Guide 2026 p.52",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "party_dock",
+    "boat_up": "yes — 130 boat slips claimed",
+    "cover": "unpublished",
+    "live_music_nights": "Official: live entertainment / live music every weekend in summer (pool and cave). High-level only.",
+    "seasonality": "Live entertainment 'every weekend in summer' per site; December hours as published above.",
+    "verification_status": "updated",
+    "verification_note": "Official site hours changed: Sun & Thu 11AM–8PM, Fri & Sat 11AM–9PM, Mon–Wed closed (prior: Sun–Thu 11–9, Fri–Sat 11–10; Eats says 7 days). Site says '3MM Big Niangua', 130 boat slips; 573-502-CAVE. Street address (220 Forever Dr) not on the pages read. Used the official site over Eats.",
+    "same_vendor_as": [
+      "eats--cave-bar-and-grill"
+    ]
+  },
+  {
+    "id": "encore-sky-bar",
+    "category": "nights",
+    "record_type": "place",
+    "name": "The Encore Lakeside Grill & Sky Bar",
+    "source_url": "https://www.theencoregrill.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "3076 Bagnell Dam Boulevard",
+      "town": "Lake Ozark",
+      "detail": "unknown — Lakeside/marina area near Dam; official diner MM/slip policy not confirmed this pass."
+    },
+    "address": "3076 Bagnell Dam Boulevard, Lake Ozark, MO 65049",
+    "phone": "(573) 693-9973",
+    "website": "https://www.theencoregrill.com/",
+    "email": null,
+    "hours": "Official site: OPEN 7 DAYS A WEEK. Sunday–Thursday 11:30 am–10:30 pm; Friday & Saturday 11:30 am–12:30 am. Kitchen closes 9:00 pm Sun–Thu and 10:00 pm Fri–Sat.",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://www.theencoregrill.com/",
+      "Get Down Guide 2026 p.68",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "lounge",
+    "boat_up": "unknown — Lakeside venue with marina-area reviews; official guest-dock sentence for diners not confirmed on homepage.",
+    "cover": "unpublished",
+    "live_music_nights": "Official site promotes Live Events / Music; GDG cites 2026 entertainment schedule. High-level only.",
+    "seasonality": "year-round with May–Sept breakfast buffet note",
+    "verification_status": "updated",
+    "verification_note": "Official site re-fetched: hours unchanged. Fixed location.road (was 'MO 65049') to 3076 Bagnell Dam Boulevard, Lake Ozark. Weekend breakfast buffet (May–Sept) is not on the current hours block.",
+    "same_vendor_as": [
+      "eats--the-encore-lakeside-grill-and-sky-bar",
+      "live--encore-lakeside-grill"
+    ]
+  },
+  {
+    "id": "the-office-neighborhood-pub",
+    "category": "nights",
+    "record_type": "place",
+    "name": "The Office Neighborhood Pub",
+    "source_url": "https://www.facebook.com/people/The-Office-Neighborhood-Pub/61571920685874/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "4460 Horseshoe Bend Rd / Horseshoe Bend Pkwy",
+      "town": "Lake Ozark",
+      "detail": "no — Horseshoe Bend land address; no boat MM published."
+    },
+    "address": "4460 Horseshoe Bend Rd / Horseshoe Bend Pkwy, Lake Ozark, MO 65049",
+    "phone": "(573) 693-1555",
+    "website": null,
+    "email": null,
+    "hours": "unpublished (Facebook/third-party only; no official hours page verified). GDG lists entertainment windows: Thu Ladies’ Night 5–8 PM; Fri karaoke 8 PM–midnight; Sun bingo starts 2 PM — not full open/close hours.",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "Get Down Guide 2026 p.215",
+      "https://www.facebook.com/people/The-Office-Neighborhood-Pub/61571920685874/",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "neighborhood_pub",
+    "boat_up": "no — Neighborhood pub; no dock claim in GDG.",
+    "cover": "unpublished",
+    "live_music_nights": "GDG: karaoke Friday; Xtreme Bar Bingo Tue/Sun; Ladies’ Night Thursday (advertising claim).",
+    "seasonality": "unknown",
+    "verification_status": "unconfirmed",
+    "verification_note": "No official site. Found a Facebook page URL via search (not opened: fetch timed out twice). Address 4460 Horseshoe Bend Pkwy / phone (573) 693-1555 match Eats; third-party hours (Restaurantji ~11AM–1AM) conflict and are not used.",
+    "same_vendor_as": [
+      "eats--the-office-neighborhood-pub"
+    ]
+  },
+  {
+    "id": "tirebiters-peanut-pub",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Tirebiters Peanut Pub",
+    "source_url": "https://funlake.com/dining/bar-and-grill?rec=257",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "4704 Jayhawk St",
+      "town": "Osage Beach",
+      "detail": "no — Inland Osage Beach address; no boat MM."
+    },
+    "address": "4704 Jayhawk St, Osage Beach, MO 65065",
+    "phone": "(573) 552-8842",
+    "website": null,
+    "email": null,
+    "hours": "Unconfirmed. Fun Lake CVB listing (undated, © 2023): Mon–Sat 11 am–1:30 am; Sun 11 am–midnight; Happy Hour Mon–Fri 4–6. GDG: happy hour 4–6 PM daily; Industry Night Tuesday 9 PM–1 AM.",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "Get Down Guide 2026 p.217",
+      "https://funlake.com/dining/bar-and-grill?rec=257",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "neighborhood_pub",
+    "boat_up": "no — Land neighborhood bar; no dock claim in GDG.",
+    "cover": "unpublished",
+    "live_music_nights": "GDG ad: live music Thursday, Friday and Saturday (advertising claim; no official calendar verified).",
+    "seasonality": "unknown",
+    "verification_status": "unconfirmed",
+    "verification_note": "No official site (tirebiterspeanutpub.com errored earlier). Official Facebook page exists (facebook.com/845258982251473, fetch timed out twice). Lake of the Ozarks CVB (funlake.com) listing, © 2023 and undated, gives Mon–Sat 11 am–1:30 am, Sun 11 am–midnight, Happy Hour Mon–Fri 4–6, 4704 Jayhawk St, 573-552-8842; not current-dated so not confirmed.",
+    "same_vendor_as": [
+      "eats--tirebiters-peanut-pub"
+    ]
+  },
+  {
+    "id": "tucker-s-shuckers-oysters-and-tap",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Tucker's Shuckers Oysters & Tap",
+    "source_url": "https://tuckersshuckers.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1339 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "no — Historic Bagnell Dam Strip land address."
+    },
+    "address": "1339 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(573) 365-9769",
+    "website": "https://tuckersshuckers.com/",
+    "email": null,
+    "hours": "Official site: Open 7 days a week, year round. Sunday–Thursday 11:00am–9:00pm; Friday & Saturday printed as '11:00am – 10:00am' (apparent typo, closing time unclear — call). Happy Hour Monday–Friday 3:00pm–5:00pm.",
+    "price_range": null,
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/venues/tuckers-shuckers.md",
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "tuckersshuckers.com — 2026-09-05",
+      "https://tuckersshuckers.com/",
+      "Get Down Guide 2026 p.221",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "oyster_tap",
+    "boat_up": "no",
+    "cover": "unpublished",
+    "live_music_nights": "Official copy: live music and sports TVs enhance ambiance; calendar widget on site. High-level only.",
+    "seasonality": "Year-round per official site.",
+    "verification_status": "updated",
+    "verification_note": "Official site hours changed: Sun–Thu 11:00am–9:00pm (prior 11–11); Fri & Sat printed as '11:00am – 10:00am' (apparent site typo; not guessed). Happy Hour Mon–Fri 3–5pm, 'Open 7 Days a Week, Year Round'. 573-365-9769 confirmed.",
+    "same_vendor_as": [
+      "eats--tucker-s-shuckers-oysters-and-tap",
+      "live--tuckers-shuckers"
+    ]
+  },
+  {
+    "id": "wicked-willies",
+    "category": "nights",
+    "record_type": "place",
+    "name": "Wicked Willie's Sports Grill",
+    "source_url": "https://wickedwilliessportsgrill.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "5384 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": "no — Inland Parkway address."
+    },
+    "address": "5384 Osage Beach Pkwy, Osage Beach, MO 65065",
+    "phone": "(573) 693-1777",
+    "website": "https://wickedwilliessportsgrill.com/",
+    "email": null,
+    "hours": "Monday 4 PM–10 PM; Tuesday–Sunday 11 AM–10 PM (quoted from official site via Eats verification 2026-09-05).",
+    "price_range": null,
+    "status": "operating",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-nights/starter-catalog.json",
+      "ozarks-nights/refresh-2026-12-15/nights.json"
+    ],
+    "sources": [
+      "https://wickedwilliessportsgrill.com/",
+      "https://wickedwilliessportsgrill.com/menu",
+      "Get Down Guide 2026 p.229",
+      "Ozarks Eats starter-catalog (overlap)",
+      "Ozarks Nights refresh 2026-12-15 (re-check; Central)"
+    ],
+    "vibe_type": "sports_bar",
+    "boat_up": "no — No dock claim found on official site.",
+    "cover": "unpublished",
+    "live_music_nights": "unpublished (sports / virtual golf focus on official site).",
+    "seasonality": "year-round (hours published without seasonal close)",
+    "verification_status": "confirmed",
+    "verification_note": "Official homepage footer 'Open Hours' re-fetched directly: Monday 4 PM–10 PM; Tuesday–Sunday 11 AM–10 PM.",
+    "same_vendor_as": [
+      "eats--wicked-willie-s-sports-grill"
+    ]
+  }
+]

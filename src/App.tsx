@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useState } from "react";
 
-import { offerings, catalogNotice } from "./catalog";
-import { cartTotalCents, lineCharge, removeLine, repriceChildAges, setLineQuantity } from "./cart";
+import { postPlan } from "./api";
+import { cartTotalCents, lineCharge, removeLine, setLineQuantity } from "./cart";
 import { createCheckoutProvider, type CheckoutResult } from "./checkout";
 import { EXAMPLES } from "./examples";
-import { createPlanner, type TripPlan } from "./planner/keywordPlanner";
+import type { TripPlan } from "./planner/keywordPlanner";
 import { applyAppUpdate } from "./pwa";
 import { UPDATE_EVENT } from "./pwaPolicy";
 import type { CartLine } from "./types";
@@ -17,7 +17,6 @@ import { PromptBox } from "./components/PromptBox";
 const INITIAL_QUERY = EXAMPLES[0];
 
 export function App() {
-  const planner = useMemo(() => createPlanner(), []);
   const checkout = useMemo(
     () =>
       createCheckoutProvider({
@@ -48,7 +47,7 @@ export function App() {
     return () => window.removeEventListener(UPDATE_EVENT, onUpdate);
   }, []);
 
-  async function planTrip(nextQuery: string) {
+  async function planTrip(nextQuery: string, ages?: (number | null)[]) {
     const trimmed = nextQuery.trim();
     if (!trimmed) {
       setPlanError("Type what you want to do, then build the plan.");
@@ -60,9 +59,9 @@ export function App() {
     setCheckoutOpen(false);
     setPayError(null);
     try {
-      const next = await planner.plan(trimmed, offerings);
+      const next = await postPlan(trimmed, ages ?? null);
       setPlan(next);
-      setChildAges(Array.from({ length: next.kids ?? 0 }, () => null));
+      if (!ages) setChildAges(Array.from({ length: next.kids ?? 0 }, () => null));
       setLines(next.lines);
       setSearched(true);
       requestAnimationFrame(() => {
@@ -97,14 +96,10 @@ export function App() {
     setChildAges((current) => {
       const next = current.slice();
       next[index] = age;
+      void planTrip(query, next);
       return next;
     });
   }
-
-  useEffect(() => {
-    if (!plan) return;
-    setLines((current) => repriceChildAges(current.length > 0 ? current : plan.lines, offerings, plan, childAges));
-  }, [childAges, plan]);
 
   return (
     <>
@@ -120,8 +115,8 @@ export function App() {
         </div>
       ) : null}
       <div className="demo-banner" role="status">
-        Real businesses, checked Dec 6, 2026. Prices only when a source page published one. Request this plan is a demo
-        and does not book or charge anything.
+        Real businesses from the checked catalog. Prices only when a source page published one. Request this plan is a
+        demo and does not book or charge anything.
       </div>
       <div className="wrap">
         <header className="hero">
@@ -130,7 +125,10 @@ export function App() {
             <p className="eyebrow">Lake of the Ozarks</p>
           </div>
           <h1 id="plan-title">What do you want to do at the lake?</h1>
-          <p className="lede">{catalogNotice}</p>
+          <p className="lede">
+            Describe a day or a night out. The plan uses published listings only. Anything without a published price
+            says Quote needed, and anything without a published seat count says capacity unconfirmed.
+          </p>
         </header>
         <div className="layout">
           <div className="column">
@@ -220,9 +218,10 @@ export function App() {
         </div>
         <footer className="foot">
           <p>
-            Listings checked {offerings[0]?.verifiedOn ?? "2026-12-06"} against each business source. This site does not
-            take bookings. Plans are built in the browser from the checked catalog. A live AI planner is stubbed in
-            the source and is not connected.
+            Listings come from the catalog database. Each one keeps its source link and the day it was checked. This
+            site does not take bookings or payment. An unconfirmed listing stays on the plan with that label. A
+            listing checked more than 30 days ago is marked stale. The app shell is cached so it can open offline;
+            building a new plan needs the server.
           </p>
           <InstallNote />
         </footer>

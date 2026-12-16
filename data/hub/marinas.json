@@ -1,0 +1,1491 @@
+[
+  {
+    "id": "adventure-boat-rentals-gas-dock-raven-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Adventure Boat Rentals Gas Dock — Raven Marina",
+    "source_url": "https://funlake.com/on-the-water?rec=564",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "3",
+      "arm": null,
+      "road": "40 Raven Rd",
+      "town": "Eldon (Jobson Hollow Cove)",
+      "detail": "3 MM Main Channel (Jobson Hollow)"
+    },
+    "address": "40 Raven Rd, Eldon, MO 65026 (also Adventure 3: 17 Aschoff Rd)",
+    "phone": "573-964-1999",
+    "website": "https://adventureboatrentals.com/",
+    "email": null,
+    "hours": "FunLake: 7 days 8 am–6:30 pm; Seasonal Memorial Day–Labor Day; by appt March/April/Oct",
+    "price_range": "Rentals published on Adventure site — Boats scope; fuel for rental fleet convenience",
+    "status": "verified",
+    "bookability": "adventureboatrentals.com",
+    "tags": [
+      "F (87 + 93 + diesel marketed for renters)",
+      "pontoon",
+      "tritoon rentals (rates → Boats)"
+    ],
+    "notes": "USCG-trained rental staff framing; MM 3 calm cove start point.",
+    "source_files": [
+      "ozarks-marinas/operators/adventure-raven-marina.md"
+    ],
+    "sources": [
+      "adventureboatrentals.com/raven; FunLake rec=564 — 2026-10-05",
+      "funlake.com rec=564 (CVB listing) + adventureboatrentals.com home — 2026-12-15"
+    ],
+    "services": "F (87 + 93 + diesel marketed for renters); pontoon/tritoon rentals (rates → Boats)",
+    "dock_notes": "Calm-water launch; gas dock products for renters",
+    "visitor_fact": "USCG-trained rental staff framing; MM 3 calm cove start point.",
+    "subcategory": "rental marina / gas dock",
+    "verification_status": "updated",
+    "verification_note": "Old URL adventureboatrentals.com/raven/ now 404 (2 tries); re-checked on Funlake CVB listing rec=564 (40 Raven Rd Eldon, 573-964-1999, 3 MM Main Channel/Jobson Hollow Cove, 7 days 8–6:30, Memorial Day–Labor Day, by appt Mar/Apr/Oct) and current adventureboatrentals.com home (573-964-1999; 87+93+diesel gas dock; flagship Adventure 3 Marina, 17 Aschoff Rd). Funlake hours not dated. Rentals belong to Ozarks Boats.",
+    "same_vendor_as": [
+      "boats--adventure-boat-rentals"
+    ]
+  },
+  {
+    "id": "alhonna-resort-and-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Alhonna Resort & Marina",
+    "source_url": "https://thealhonnaresort.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "8",
+      "arm": null,
+      "road": "677 Outer Drive (Horseshoe Bend / HH)",
+      "town": "Lake Ozark (Horseshoe Bend)",
+      "detail": "8 MM main channel per Funlake Fall 2026 Harbor Hop list via LOZ Guide (Dec 7, 2026); resort site does not publish a MM. Horseshoe Bend / Outer Drive."
+    },
+    "address": "677 Outer Drive (Horseshoe Bend / HH), Lake Ozark, MO 65049",
+    "phone": "573-365-2634",
+    "website": "https://thealhonnaresort.com/",
+    "email": null,
+    "hours": "Accommodations, fishing & gas dock open year-round; restaurant/lounge/pools seasonal (Chamber). Exact daily gas hours not pinned.",
+    "price_range": "Annual/seasonal slip leases advertised — call",
+    "status": "verified",
+    "bookability": "Resort site / phone",
+    "tags": [
+      "F",
+      "S",
+      "rentals flagged",
+      "offers rentals (rates out of scope)"
+    ],
+    "notes": "North Shore / Horseshoe Bend family resort marina with year-round fuel framing.",
+    "source_files": [
+      "ozarks-marinas/operators/alhonna-resort-marina.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "thealhonnaresort.com; FunLake; Chamber — 2026-09-06",
+      "https://thealhonnaresort.com/lake-of-the-ozarks-annual-vacation-rentals/ ; https://lakeareachambermo.chambermaster.com/list/member/alhonna-resort-marina-1111 ; https://funlake.com/Boating?rec=523 (accessed 2026-09-06)",
+      "thealhonnaresort.com; lozguide.com mile-marker map (last checked 2026-12-07, cites Funlake Fall 2026 Harbor Hop list) — 2026-12-15"
+    ],
+    "services": "F / S; rentals flagged",
+    "dock_notes": "Overnight slips and fuel dock; Blue CAT Lounge dockside",
+    "visitor_fact": "North Shore / Horseshoe Bend family resort marina with year-round fuel framing.",
+    "subcategory": "resort marina / fuel / slips",
+    "verification_status": "updated",
+    "verification_note": "Resort site re-checked: phone 573-365-2634, \"open all year\", free slips with room, covered boat dock confirmed. Added MM 8 from third-party list (not on official site). Gas dock hours not published on site; prior hours text carried over unverified.",
+    "same_vendor_as": [
+      "stays--alhonna-resort"
+    ]
+  },
+  {
+    "id": "bergers-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Bergers Marina",
+    "source_url": "http://www.bergersmarina.net",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "1",
+      "arm": null,
+      "road": "159 Hidden Acres Rd (off Bus. Hwy 54)",
+      "town": "Lake Ozark",
+      "detail": "1 MM main channel per LOZgas.com and LOZ Guide map; marina site does not state a MM."
+    },
+    "address": "159 Hidden Acres Rd (off Bus. Hwy 54), Lake Ozark, MO 65049",
+    "phone": "573-365-2337",
+    "website": "http://www.bergersmarina.net",
+    "email": null,
+    "hours": "Gas dock Tue–Sat 9:00–5:00; closed Mon & Sun (official site, Dec 15, 2026). Repairs by appointment/walk-in; storage — call.",
+    "price_range": "Slip/storage rates not published on pages reviewed — call",
+    "status": "verified",
+    "bookability": "Call for slips/storage",
+    "tags": [
+      "F",
+      "S",
+      "St"
+    ],
+    "notes": "Family-owned lower-lake fuel and storage stop at MM 1.",
+    "source_files": [
+      "ozarks-marinas/operators/bergers-marina.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "bergersmarina.net; FunLake — as-of prior 2026-09-06; reconfirmed structure 2026-10-05",
+      "http://www.bergersmarina.net ; https://funlake.com/water-fun?rec=511 (accessed 2026-09-06)",
+      "bergersmarina.net; lozgas.com — 2026-12-15"
+    ],
+    "services": "F / S / St",
+    "dock_notes": "Fuel dock + slip rental / covered storage advertised",
+    "visitor_fact": "Family-owned lower-lake fuel and storage stop at MM 1.",
+    "subcategory": "full-service marina / fuel / storage",
+    "verification_status": "updated",
+    "verification_note": "Official site now says gas dock open 9–5 Tue–Sat, closed Mon & Sun; replaces old Mon/Tue/Thu/Fri/Sat 8:30–5:30, Sun 10:30–5:30, closed Wed. Site footer © 2015 so may lag. Phone 573-365-2337 not on page (carried over, unverified)."
+  },
+  {
+    "id": "big-thunder-at-glencove-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Big Thunder at Glencove Marina",
+    "source_url": "https://bigthundermarine.com/marina/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "3",
+      "arm": null,
+      "road": "147 Glencove Blvd",
+      "town": "Lake Ozark",
+      "detail": "3 MM per Big Thunder official page; LakeExpo/Funlake agree. LOZ Guide ~19 MM discarded earlier as wrong."
+    },
+    "address": "147 Glencove Blvd, Lake Ozark, MO 65049",
+    "phone": "573-365-4001 (marina); Big Thunder main 573-693-0409",
+    "website": "https://bigthundermarine.com/marina/",
+    "email": null,
+    "hours": "Service Mon–Sat 8 AM–5 PM; Gas dock: closed for the season (official, Dec 15, 2026).",
+    "price_range": "Not published this pass",
+    "status": "verified (hours conflict labeled)",
+    "bookability": "Call",
+    "tags": [
+      "F",
+      "S",
+      "St",
+      "P",
+      "rentals flagged (rates → Boats)",
+      "sales",
+      "brokerage historically associated",
+      "offers rentals",
+      "brokerage historically associated with Big Thunder (verify current at this site)"
+    ],
+    "notes": "Distinct from former Big Thunder / now Mystic Marina at ~8 MM.",
+    "source_files": [
+      "ozarks-marinas/operators/big-thunder-glencove.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "bigthundermarine.com; FunLake rec=501 — 2026-09-06",
+      "https://bigthundermarine.com/marina/ ; https://funlake.com/things-to-do/marine-and-boating?rec=501 (accessed 2026-09-06)",
+      "bigthundermarine.com/marina — 2026-12-15"
+    ],
+    "services": "F / S / St / P; rentals flagged (rates → Boats); sales/brokerage historically associated",
+    "dock_notes": "Full-service fuel dock & sea store (regular + premium; pump-out)",
+    "visitor_fact": "Distinct from former Big Thunder / now Mystic Marina at ~8 MM.",
+    "subcategory": "full-service marina / fuel / pump-out",
+    "verification_status": "updated",
+    "verification_note": "MM conflict resolved: official says 3 MM (Glencove). Hours replaced: gas dock now \"Closed for the Season\"; service Mon–Sat 8–5 (old gas dock Sun–Thu 9–5, Fri–Sat 9–6 superseded). Storage: dry and wet slips."
+  },
+  {
+    "id": "bridgeview-marina-and-shipstore",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Bridgeview Marina & Shipstore",
+    "source_url": "https://funlake.com/on-the-water?rec=500",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "1.5",
+      "arm": "Grand Glaize Arm",
+      "road": "873 Crow Lane",
+      "town": "Osage Beach",
+      "detail": "Funlake: Channel Glaize Arm, Mile Marker 1.5; directions Passover Rd to Wilson Dr."
+    },
+    "address": "873 Crow Lane, Osage Beach, MO 65065",
+    "phone": "573-302-1360",
+    "website": "FunLake listing (no rich primary site confirmed this pass)",
+    "email": null,
+    "hours": "Directory-style hours appear in aggregators (e.g. Mon–Thu 10:30–5, Fri–Sat 8–6, Sun 8–5) — confirm by phone; FunLake 24hr fuel claim",
+    "price_range": "Not published",
+    "status": "verified contact; hours need phone confirm",
+    "bookability": "Call for slips",
+    "tags": [
+      "F",
+      "S",
+      "St",
+      "P",
+      "claims **24 hr fuel** and diesel",
+      "free pump-outs (FunLake)"
+    ],
+    "notes": "Glaize Arm fuel landmark; noted as missing from some 2026 mile-marker fuel maps (Reddit/ozarksboating discussion Aug 2026).",
+    "source_files": [
+      "ozarks-marinas/operators/bridgeview-marina.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "FunLake rec=500 — 2026-09-06; aggregator hours noted 2026-10-05",
+      "https://funlake.com/on-the-water?rec=500 (accessed 2026-09-06)",
+      "funlake.com rec=500 (CVB) — 2026-12-15"
+    ],
+    "services": "F (24 hr fuel, diesel per Funlake); free pump-outs; S (slip rentals); covered boat storage; convenience store, ice, beer cave, liquor, bait/tackle, water toys",
+    "dock_notes": "Covered storage; convenience / beer cave / liquor per CVB",
+    "visitor_fact": "Glaize Arm fuel landmark; noted as missing from some 2026 mile-marker fuel maps (Reddit/ozarksboating discussion Aug 2026).",
+    "subcategory": "marina / fuel / storage / ship store",
+    "verification_status": "updated",
+    "verification_note": "Funlake CVB listing (page © 2023) re-checked: 873 Crow Lane, 573-302-1360, MM 1.5, 24 hr fuel + diesel, free pump-outs, slip rentals, covered storage. Added MM 1.5. No operator site found; clock hours not published, old aggregator hours unverified."
+  },
+  {
+    "id": "cave-view-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Cave View Marina",
+    "source_url": "https://www.facebook.com/217817688249097",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "12.5",
+      "arm": "Niangua",
+      "road": "151 Cave View Dr",
+      "town": "Camdenton (Hahatonka)",
+      "detail": "12.5 MM Niangua arm per LOZgas.com (LakeExpo data); operator page does not state a MM."
+    },
+    "address": "151 Cave View Drive, Camdenton, MO 65020",
+    "phone": "573-346-4301",
+    "website": "Listed on ozarksboating.com/marinas-fuel",
+    "email": null,
+    "hours": "Operator Facebook \"current hours\": Sun–Mon 9–5; Tue & Wed closed; Thu–Sat 9–5; call for off-season and holiday hours (page text undated; winter hours not confirmed).",
+    "price_range": null,
+    "status": "seasonal — call ahead",
+    "bookability": null,
+    "tags": [
+      "Unknown beyond marina listing presence"
+    ],
+    "notes": "Named Niangua-arm gap marina from 2026-09-06 starter gaps — not yet upgraded.",
+    "source_files": [
+      "ozarks-marinas/operators/cave-view-marina.md"
+    ],
+    "sources": [
+      "ozarksboating.com/marinas-fuel; starter gaps — 2026-10-05",
+      "Cave View Marina Facebook page; lozgas.com dock page (12.5 MM Niangua arm) — 2026-12-15"
+    ],
+    "services": "F (87, 89, 91 octane); ice, snacks, frozen custard/slushes/smoothies; beer & liquor",
+    "visitor_fact": "Named Niangua-arm gap marina from 2026-09-06 starter gaps — not yet upgraded.",
+    "subcategory": "marina (directory listing)",
+    "verification_status": "updated",
+    "verification_note": "First source and details found (was none). Another aggregator listing (Exa/Google data, Nov 2026) shows Wed 9–7 and Tue closed — conflicts with Facebook (Tue & Wed closed); Facebook (operator) used. LOZgas says off-season, call ahead before fueling."
+  },
+  {
+    "id": "coffman-marina-inc",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Coffman Marina Inc",
+    "source_url": "https://coffman-marina-inc.hub.biz/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "632 Quicksilver Dr",
+      "town": "Climax Springs",
+      "detail": "Upper lake west; no MM published by any source found."
+    },
+    "address": "632 Quicksilver Drive, Climax Springs, MO 65324",
+    "phone": "573-345-3895 (directory/BBB)",
+    "website": "Thin; directory listings",
+    "email": null,
+    "hours": "Mon, Wed–Sun 8 AM–5 PM; Tue closed (business listings; operator did not publish hours on any page found).",
+    "price_range": null,
+    "status": "needs phone",
+    "bookability": null,
+    "tags": [
+      "Marina — confirm fuel",
+      "slips by phone"
+    ],
+    "notes": "Upper-west lake geography filler beyond Gravois Mills.",
+    "source_files": [
+      "ozarks-marinas/operators/coffman-marina.md"
+    ],
+    "sources": [
+      "BBB/directory; ozarksboating listing — 2026-10-05",
+      "coffman-marina-inc.hub.biz; chamberofcommerce.com listing; Exa/Google place data — 2026-12-15"
+    ],
+    "services": "boat repair/engine service, parts, gas (attendant), wet/dry storage, boat/pontoon sales, retail store; est. 1967",
+    "visitor_fact": "Upper-west lake geography filler beyond Gravois Mills.",
+    "subcategory": "marina",
+    "verification_status": "updated",
+    "verification_note": "No operator-owned website found; confirmed address and phone 573-345-3895 on 3 directory-type sources (hub.biz, chamberofcommerce.com, Google place data). Hours come from directory data only. Facebook page fetch timed out (2 tries)."
+  },
+  {
+    "id": "formula-boats-of-missouri",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Formula Boats of Missouri",
+    "source_url": "https://www.formulaboatsmo.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "1",
+      "arm": "Grand Glaize Arm",
+      "road": "4810 Formula Drive",
+      "town": "Osage Beach (Grand Glaize)",
+      "detail": "1 MM Grand Glaize Arm per LOZ Guide map (Funlake Harbor Hop list) and LOZgas.com; official site does not state MM."
+    },
+    "address": "4810 Formula Drive, Osage Beach, MO 65065",
+    "phone": "573-302-8000",
+    "website": "https://www.formulaboatsmo.com/",
+    "email": null,
+    "hours": "Sales & gas dock Mon–Fri 9:00–5:00, Sat 9:00–4:00, Sun closed; Service & parts Mon–Fri 9:00–5:00, Sat–Sun closed (official contact page, Dec 15, 2026).",
+    "price_range": "Quote",
+    "status": "needs phone for fuel/slip confirmation",
+    "bookability": "Call",
+    "tags": [
+      "Boat sales (Formula)",
+      "marina",
+      "gas dock category on FunLake — confirm current fuel",
+      "slip menu by phone"
+    ],
+    "notes": "Brand dealer on Glaize — useful for Formula owners seeking service.",
+    "source_files": [
+      "ozarks-marinas/operators/formula-boats-missouri.md"
+    ],
+    "sources": [
+      "FunLake marine listings; Marinalife — 2026-10-05",
+      "formulaboatsmo.com home + contact page; lozguide.com map; lozgas.com — 2026-12-15"
+    ],
+    "services": "Formula dealer (sales/service/parts); gas dock; wet slips up to 50 ft and indoor storage up to 32 ft (Lake Area Chamber listing)",
+    "dock_notes": "Confirm guest fuel access",
+    "visitor_fact": "Brand dealer on Glaize — useful for Formula owners seeking service.",
+    "subcategory": "Formula dealer / marina services",
+    "verification_status": "updated",
+    "verification_note": "Source URL was missing; official site found. Hours from official contact page (a search summary showing Mon–Sat 8–5 disagreed; official used). Address 4810 Formula Dr and phone 573-302-8000 confirmed."
+  },
+  {
+    "id": "g-and-g-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "G&G Marina",
+    "source_url": "https://ggmarina.com/boat-marina/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "1",
+      "arm": "Little Niangua Arm",
+      "road": "1528 Maritime Lane",
+      "town": "Roach / Camdenton area (Little Niangua)",
+      "detail": "1 MM Little Niangua Arm"
+    },
+    "address": "1528 Maritime Lane, Roach, MO 65787",
+    "phone": "573-346-2433 (official marina page); FunLake also lists 573-346-2628 — prefer official 346-2433; note conflict",
+    "website": "https://ggmarina.com/",
+    "email": null,
+    "hours": "Office Tue–Sat 8:30 AM–5:00 PM. Gas dock Tue–Sat 8:30 AM–4:00 PM",
+    "price_range": "Storage/slip — call",
+    "status": "verified",
+    "bookability": "ggmarina.com + phone",
+    "tags": [
+      "F (89-octane ValvTect",
+      "ethanol-free)",
+      "boat sales",
+      "service",
+      "dock slips 12×24 to 12×32 with electric",
+      "dry storage covered",
+      "uncovered",
+      "seasonal summer",
+      "winter storage",
+      "F (ValvTect 89 octane listed in gas report). Slips",
+      "storage",
+      "pump-out not verified this pass — S?",
+      "St?",
+      "P? unknown"
+    ],
+    "notes": "Ethanol-free ValvTect 89 fuel on Little Niangua — useful for engine-sensitive boats.",
+    "source_files": [
+      "ozarks-marinas/operators/gg-marina.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "ggmarina.com/boat-marina — 2026-10-05",
+      "https://www.lakeexpo.com/boating/boat_gas_report/boat-gas-report-fuel-prices-on-lake-of-the-ozarks-labor-day-weekend-sep-5/article_d80a3eab-0b3e-4cf9-bc2d-e29a960a8280.html (accessed 2026-09-06)",
+      "ggmarina.com + /boat-marina/ — 2026-12-15"
+    ],
+    "services": "F (89-octane ValvTect, ethanol-free); boat sales; service; dock slips 12×24 to 12×32 with electric; dry storage covered/uncovered; seasonal summer/winter storage",
+    "dock_notes": "Little Niangua fuel landmark",
+    "visitor_fact": "Ethanol-free ValvTect 89 fuel on Little Niangua — useful for engine-sensitive boats.",
+    "subcategory": "full-service marina / fuel / storage / sales",
+    "verification_status": "confirmed",
+    "verification_note": "Official pages re-checked: 1528 Maritime Lane Roach; phone 573-346-2433 (FunLake 346-2628 not on site — official used); marina and gas dock hours Tue–Sat 8:30–5 / gas 8:30–4; 1 MM Little Niangua Arm; slips 12x24–12x32 with electric, dry/seasonal storage; gas 89 ethanol-free."
+  },
+  {
+    "id": "kelly-s-port-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Kelly's Port Marina",
+    "source_url": "https://www.kellysport.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "19–19.5 (not on official site; Funlake Harbor Hop list via LOZ Guide says 19.5, LOZgas says 19)",
+      "arm": null,
+      "road": "5250 Dude Ranch Rd",
+      "town": "Osage Beach",
+      "detail": "5250 Dude Ranch Rd, Osage Beach, MO 65065 (showroom: 3545 Osage Beach Pkwy)"
+    },
+    "address": "5250 Dude Ranch Rd, Osage Beach, MO 65065 (showroom: 3545 Osage Beach Pkwy)",
+    "phone": "Marina 573-348-4700; Showroom 573-348-3888",
+    "website": "https://www.kellysport.com/",
+    "email": null,
+    "hours": "Gas dock: in-season (approx Apr 15–Oct 17) 8:00–5:00; off-season (approx Oct 19–Nov 20 and Feb 15–Apr 14) 9:00–4:00; weather permitting; closed Sundays and Tuesdays. No Nov 21–Feb 14 gas dock hours published (official, Dec 15, 2026).",
+    "price_range": "Slip/dry storage — call; two wet docks, 40+ slips",
+    "status": "verified",
+    "bookability": "kellysport.com slip/dry-storage pages + phone",
+    "tags": [
+      "F",
+      "S",
+      "St",
+      "B (Bennington",
+      "Regal",
+      "etc.)"
+    ],
+    "notes": "Family-owned full-service marina with published closed-Tuesday schedule.",
+    "source_files": [
+      "ozarks-marinas/operators/kellys-port.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "kellysport.com — 2026-09-06",
+      "https://www.kellysport.com/slip-rentals-boats-dealership-lake-of-the-ozarks-missouri/--slip-rentals ; https://www.kellysport.com/dry-storage-boats-dealership--dry-storage (accessed 2026-09-06)",
+      "kellysport.com — 2026-12-15"
+    ],
+    "services": "F gas dock; 40+ wet slips across two docks; dry storage priced by footage; on-water ship store; Regal/other dealer, same-day service",
+    "dock_notes": "Deep no-wake cove; ship store; courtesy slips for dry-storage customers",
+    "visitor_fact": "Family-owned full-service marina with published closed-Tuesday schedule.",
+    "subcategory": "marina / fuel / storage / dealership",
+    "verification_status": "updated",
+    "verification_note": "Gas dock hours replaced with official seasonal hours (old: Mon/Wed–Sat 8–5, Sun 9–4, closed Tue). Winter (Nov 21–Feb 14) gas dock hours not published. MM not stated by Kelly's; third-party values differ 19 vs 19.5 (unresolved). Marina 573-348-4700 and showroom 573-348-3888 confirmed."
+  },
+  {
+    "id": "lake-of-the-ozarks-state-park-marina-grand-glaize",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Lake of the Ozarks State Park Marina (Grand Glaize)",
+    "source_url": "https://lotospmarina.com/locations/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "2",
+      "arm": "Grand Glaize",
+      "road": "711 Public Beach Rd",
+      "town": "Osage Beach",
+      "detail": "2 MM Grand Glaize Arm inside Lake of the Ozarks State Park (lotospmarina.com home)."
+    },
+    "address": "711 Public Beach Rd, Osage Beach, MO",
+    "phone": "573-348-1233",
+    "website": "https://lotospmarina.com/",
+    "email": null,
+    "hours": "Grand Glaize Marina (PB2): Peak daily 8–6 (page still dated 5/17/24–Labor Day); Off-season Apr/Sep/Oct Wed–Sun 9–5; Winter Feb/Mar/Nov Fri–Sun 9–5; Dec/Jan closed (lotospmarina.com, Dec 15, 2026).",
+    "price_range": "Rentals → Boats rate sheets historically chased; park day-use separate",
+    "status": "closed Dec–Jan per concession site",
+    "bookability": "Phone / park concession",
+    "tags": [
+      "Marina",
+      "gas dock + boat",
+      "PWC rentals (FunLake amenities). Exact F",
+      "S",
+      "P flags — confirm on call",
+      "season."
+    ],
+    "notes": "Public-park marina at Grand Glaize Beach — family swim + rental combo.",
+    "source_files": [
+      "ozarks-marinas/operators/loz-state-park-marina.md"
+    ],
+    "sources": [
+      "FunLake Boating listing — 2026-10-05",
+      "lotospmarina.com/locations + mostateparks.com marina-grand-glaize — 2026-12-15"
+    ],
+    "services": "F 2 fuel docks with pump-out (PB2); S 38 covered + 12 open rentable slips (MO State Parks); 3 multi-lane launch ramps; overnight trailer parking by permit; rentals (→ Boats)",
+    "dock_notes": "Adjacent Grand Glaize Beach swim area",
+    "visitor_fact": "Public-park marina at Grand Glaize Beach — family swim + rental combo.",
+    "subcategory": "state park marina / rentals / fuel",
+    "verification_status": "updated",
+    "verification_note": "Source URL was missing; concession site and MO State Parks marina page found. Shows closed Dec/Jan. Boats-vs-Play conflict: official supports Boats record (PB2 711 Public Beach Rd Osage Beach, PB1 257 Public Beach Dr Brumley; lotospmarina.com) — Play record 403 Hwy 134 is park HQ. Season dates on page are from 2024.",
+    "same_vendor_as": [
+      "boats--loz-state-park-marina"
+    ]
+  },
+  {
+    "id": "lodge-of-four-seasons-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Lodge of Four Seasons Marina",
+    "source_url": "https://4seasonsresort.com/marina/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "Conflicting — 12 (BomBay on-site dock page; LOZ Guide search summary), 13.5 (LOZgas/LOZ Guide map, LakeExpo), 16.1 approx (LOZ Guide fuel-dock page, Ameren data). Official site gives no MM. Unresolved.",
+      "arm": null,
+      "road": "315 Four Seasons Drive",
+      "town": "Lake Ozark / Village of Four Seasons / Porto Cima area",
+      "detail": "Official marina page publishes no mile marker."
+    },
+    "address": "315 Four Seasons Drive, Lake Ozark, MO 65049",
+    "phone": "Marina leases 573-365-8444; Lodge 573-365-3000 / 888-265-5500; Bombay rentals 573-723-3502; Ship Store 573-552-9478",
+    "website": "https://4seasonsresort.com/marina/",
+    "email": null,
+    "hours": "Gas dock hours not published on 4seasonsresort.com/marina (checked Dec 15, 2026); LOZ Guide says gas dock is seasonal — call 573-365-8444.",
+    "price_range": "Short-term/nightly slips (call Lodge/Bombay); monthly/annual leases",
+    "status": "verified",
+    "bookability": "4seasonsresort.com/marina + phones above",
+    "tags": [
+      "F",
+      "S",
+      "P",
+      "boat repair",
+      "detail via partner",
+      "rentals (Bombay) flagged",
+      "offers rentals (Bombay Boat Rentals partner — rates out of scope)"
+    ],
+    "notes": "Horseshoe Bend / Four Seasons peninsula — resort guest + seasonal slip hub.",
+    "source_files": [
+      "ozarks-marinas/operators/lodge-four-seasons-marina.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "4seasonsresort.com/marina — 2026-09-06",
+      "https://4seasonsresort.com/marina/ (accessed 2026-09-06)",
+      "4seasonsresort.com/marina; bombayboatrental.com; lozguide.com; lozgas.com — 2026-12-15"
+    ],
+    "services": "F / S / P; boat repair/detail via partner; rentals (Bombay) flagged",
+    "dock_notes": "Markets as Lake Ozark's largest full-service marina; free pump-out for slip lessees per lease benefits",
+    "visitor_fact": "Horseshoe Bend / Four Seasons peninsula — resort guest + seasonal slip hub.",
+    "subcategory": "full-service resort marina",
+    "verification_status": "updated",
+    "verification_note": "MM conflict still OPEN: 12 vs 13.5 (known) plus 16.1 approx from LOZ Guide; official page silent. Phones re-confirmed on official page: marina leases 573-365-8444; short-term slips 573-365-3000 / 888-265-5500; Bombay 573-723-3502. Full service gas dock + pump-out confirmed.",
+    "same_vendor_as": [
+      "stays--the-lodge-of-four-seasons",
+      "weddings--the-lodge-of-four-seasons"
+    ]
+  },
+  {
+    "id": "lucky-s-gas-dock-and-boat-rental",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Lucky's Gas Dock and Boat Rental",
+    "source_url": "https://luckysloz.com/",
+    "last_checked": "2026-10-05",
+    "location": {
+      "mile_marker": "6",
+      "arm": "Niangua Arm",
+      "road": "1705 Resorts Rd",
+      "town": "Camdenton",
+      "detail": "6 MM Niangua"
+    },
+    "address": "1705 Resorts Rd, Camdenton, MO 65020",
+    "phone": "573-222-5778",
+    "website": "https://luckysloz.com/",
+    "email": null,
+    "hours": "Official site as of 2026-10-05: CLOSED FOR THE SEASON — REOPENING MAY 2027. Treat as seasonal May–fall.",
+    "price_range": "Fuel/rental quote when open",
+    "status": "verified; seasonal closed until May 2027 per official",
+    "bookability": "Phone / site when in season",
+    "tags": [
+      "F",
+      "boat rentals (pontoons including fishing model)",
+      "snacks",
+      "beer",
+      "slushees",
+      "ice cream",
+      "offers rentals (rates out of scope). Slips",
+      "storage not verified in this pass — S?",
+      "St? unknown"
+    ],
+    "notes": "Slushee + ice cream factory stop at 6 MM Niangua — closed off-season through spring 2027.",
+    "source_files": [
+      "ozarks-marinas/operators/luckys-gas-dock.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "luckysloz.com — 2026-10-05",
+      "LakeExpo Boat Gas Report Labor Day weekend Sep 5–6 2026; https://lozguide.com/lake-of-the-ozarks-marinas-boating-guide/ (accessed 2026-09-06)"
+    ],
+    "services": "F; boat rentals (pontoons including fishing model); snacks/beer/slushees/ice cream",
+    "dock_notes": "Popular Niangua fuel pit stop",
+    "visitor_fact": "Slushee + ice cream factory stop at 6 MM Niangua — closed off-season through spring 2027.",
+    "subcategory": "fuel dock / rentals / c-store",
+    "verification_status": "unconfirmed",
+    "verification_note": "Site re-checked: address 1705 Resorts Rd, phone 573-222-5778, \"6 MM of the Niangua\" still shown, but the \"closed for the season — reopening May 2027\" notice seen Oct 5 is no longer on the page, so current open/closed status could not be re-confirmed. LOZgas lists 6 MM Niangua. Call before visiting."
+  },
+  {
+    "id": "marinemax-lake-ozark-port-arrowhead",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "MarineMax Lake Ozark (Port Arrowhead)",
+    "source_url": "https://www.marinemax.com/pages/locations/lake-ozark",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "17",
+      "arm": null,
+      "road": "3070 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "17 MM per LOZ Guide map and LOZgas.com (Port Arrowhead); not on MarineMax page."
+    },
+    "address": "3070 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "573-365-5382",
+    "website": "https://www.marinemax.com/pages/locations/lake-ozark",
+    "email": null,
+    "hours": "Mon–Sat 9:00–5:00, Sun 10:00–4:00 (MarineMax hours table); header line also lists Tuesday Sales 9–5 and Services & Parts 8–5 (page wording unclear).",
+    "price_range": "189 wet slips (32–58 ft); indoor/outdoor dry storage 200+ boats up to 32 ft — rates quote",
+    "status": "verified inventory claims; haul-out flag needs official confirm",
+    "bookability": "MarineMax location page / phone",
+    "tags": [
+      "F",
+      "S",
+      "St",
+      "P",
+      "B",
+      "haul-out",
+      "service capabilities on third-party profiles (H? confirm official)",
+      "B (new & pre-owned sales)",
+      "service capabilities widely listed on third-party marina profiles (H? — confirm on official service menu)"
+    ],
+    "notes": "One of the largest full-service dealer marinas (Sea Ray, Harris, Boston Whaler, etc.).",
+    "source_files": [
+      "ozarks-marinas/operators/marinemax-port-arrowhead.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "marinemax.com; lake.com; LakeExpo — 2026-09-06",
+      "https://www.marinemax.com/pages/locations/lake-ozark ; https://www.lake.com/marinas/marinemax-port-arrowhead/ ; LakeExpo Labor Day 2026 gas report (accessed 2026-09-06)",
+      "marinemax.com/pages/locations/lake-ozark; lozguide.com map; lozgas.com — 2026-12-15"
+    ],
+    "services": "189 wet slips (32–58 ft); indoor/outdoor dry storage 200+ boats up to 32 ft; full-service fuel dock; pump-out; laundry, showers, ship store, dealer/service",
+    "dock_notes": "Transient dockage listed on lake.com profile",
+    "visitor_fact": "One of the largest full-service dealer marinas (Sea Ray, Harris, Boston Whaler, etc.).",
+    "subcategory": "dealer marina / fuel / storage / sales",
+    "verification_status": "updated",
+    "verification_note": "Hours were \"unknown\"; official table now found. Slip/storage/fuel dock/pump-out details from official page. MM from third parties only."
+  },
+  {
+    "id": "mariners-pier-31-yacht-club-and-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Mariners Pier 31 Yacht Club & Marina",
+    "source_url": "https://marinerpier31.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "31",
+      "arm": null,
+      "road": "4514 Pier 31 Rd",
+      "town": "Camdenton",
+      "detail": "31 MM Main Channel"
+    },
+    "address": "4514 Pier 31 Rd, Camdenton, MO 65020",
+    "phone": "573-873-5283",
+    "website": "https://marinerpier31.com/",
+    "email": null,
+    "hours": "Gas dock marketed year-round — clock hours not on homepage; call",
+    "price_range": "Slip rental inquiry form; preferred customer gas discounts advertised — $ not published",
+    "status": "verified",
+    "bookability": "marinerpier31.com + phone / email marinerspier31@yahoo.com",
+    "tags": [
+      "F (year-round gas dock)",
+      "S (108 slips",
+      "boats 24'–56'",
+      "FunLake historically “200 boat”)",
+      "P (FunLake)",
+      "boat service",
+      "repair",
+      "haul-out or dockside service (up to 56')",
+      "winterization",
+      "rentals flagged",
+      "restaurant (FunLake)",
+      "motel 5 rooms + 1 suite"
+    ],
+    "notes": "Mid-lake Camdenton hub with year-round fuel + on-site lodging rooms.",
+    "source_files": [
+      "ozarks-marinas/operators/mariners-pier-31.md"
+    ],
+    "sources": [
+      "marinerpier31.com; FunLake rec=532 — 2026-10-05",
+      "marinerpier31.com — 2026-12-15"
+    ],
+    "services": "F (year-round gas dock); S (108 slips, boats 24'–56'; FunLake historically “200 boat”); P (FunLake); boat service/repair; haul-out or dockside service (up to 56'); winterization; rentals flagged; restaurant (FunLake); motel 5 rooms + 1 suite",
+    "dock_notes": "Quiet launch waters; gift shop at fuel",
+    "visitor_fact": "Mid-lake Camdenton hub with year-round fuel + on-site lodging rooms.",
+    "subcategory": "full-service marina / fuel / slips / haul-service / lodging",
+    "verification_status": "confirmed",
+    "verification_note": "Official page re-checked: 4514 Pier 31 Rd Camdenton, 573-873-5283, 31 MM, 108 slips (24–56 ft), gas dock open year-round. Gas dock clock hours not published — call."
+  },
+  {
+    "id": "mermaid-cove-marina-and-rv-resort",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Mermaid Cove Marina & RV Resort",
+    "source_url": "https://mermaidcovemarinarvresort.com/contact/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "5.5 (Mermaid Cove official earlier; LakeExpo/LOZgas list 5) — official site does not state MM now",
+      "arm": "Gravois Arm",
+      "road": "16319 P Rd",
+      "town": "Gravois Mills",
+      "detail": "16319 P Rd, Gravois Mills, MO 65037"
+    },
+    "address": "16319 P Rd, Gravois Mills, MO 65037",
+    "phone": "(573) 372-6112; also (865) 992-3091 shown on some pages",
+    "website": "https://mermaidcovemarinarvresort.com/",
+    "email": null,
+    "hours": "Office Apr–Oct Mon–Fri 8:00–4:00 (Sat–Sun call); Nov–Mar Mon–Thu 9:00–5:00, Fri 9:00–1:00 (Sat–Sun call); extended holiday hours — call (official contact page, Dec 15, 2026).",
+    "price_range": "Annual and nightly wet slips advertised — member-oriented; verify guest fuel access",
+    "status": "verified services/hours; needs phone",
+    "bookability": "Official marina-resort pages",
+    "tags": [
+      "F",
+      "S",
+      "P",
+      "H (**25-ton lift** listed)",
+      "covered slips 25'–48'",
+      "H (25-ton lift listed)",
+      "member-oriented marina"
+    ],
+    "notes": "Explicit 25-ton haul-out — scarce published H capacity lake-wide.",
+    "source_files": [
+      "ozarks-marinas/operators/mermaid-cove-marina.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "mermaidcovemarinarvresort.com/marina-resort — 2026-09-06",
+      "https://mermaidcovemarinarvresort.com/marina-resort/ (accessed 2026-09-06)",
+      "mermaidcovemarinarvresort.com/contact — 2026-12-15"
+    ],
+    "services": "F / S / P / H (25-ton lift listed); covered slips 25'–48'",
+    "dock_notes": "87 & 91 octane; pump-out; haul-out rare explicit H flag",
+    "visitor_fact": "Explicit 25-ton haul-out — scarce published H capacity lake-wide.",
+    "subcategory": "member marina / fuel / haul-out / RV",
+    "verification_status": "updated",
+    "verification_note": "Boats-vs-Marinas conflict RESOLVED to Boats: official contact page supports phone (573) 372-6112 and the Apr–Oct/Nov–Mar office hours; old Marinas hours (May–Oct high/low season table) not found on any current page. MM 5.5 vs 5 (LOZgas) not on official page (minor, open). Site still contains Norris Lake template text.",
+    "same_vendor_as": [
+      "boats--mermaid-cove-marina"
+    ]
+  },
+  {
+    "id": "millstone-marina-and-rv-resort",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Millstone Marina & RV Resort",
+    "source_url": "https://millstonemarinas.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "18096 Hwy O",
+      "town": "Gravois Mills",
+      "detail": "Mile Marker 7 per official home page; LOZ Guide map agrees. Arm not stated."
+    },
+    "address": "18096 Hwy O, Gravois Mills, MO 65037",
+    "phone": "573-372-6272",
+    "website": "https://millstonemarinas.com/",
+    "email": null,
+    "hours": "Unknown on about/directions pages reviewed",
+    "price_range": "Dockage — call / site dockage pages",
+    "status": "verified",
+    "bookability": "millstonemarinas.com dockage + phone",
+    "tags": [
+      "F",
+      "S",
+      "P (206 boat slips stated)"
+    ],
+    "notes": "Large RV resort attached — west/upper-main Gravois corridor coverage.",
+    "source_files": [
+      "ozarks-marinas/operators/millstone-marina.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "millstonemarinas.com about/dockage/directions — 2026-09-06",
+      "https://millstonemarinas.com/about-the-marina/ ; https://millstonemarinas.com/dockage-slips/ ; https://millstonemarinas.com/directions/ (accessed 2026-09-06)",
+      "millstonemarinas.com home + contact — 2026-12-15"
+    ],
+    "services": "F / S / P (206 boat slips stated)",
+    "dock_notes": "Seasonal and long-term dockage; guest dock for fuel/supplies; ship's store",
+    "visitor_fact": "Large RV resort attached — west/upper-main Gravois corridor coverage.",
+    "subcategory": "marina / fuel / RV resort",
+    "verification_status": "updated",
+    "verification_note": "Added MM 7 from official page (was blank). Phone 573-372-6272 and 18096 Hwy O confirmed on contact page. Marina office/gas hours not published (only Millstone Pizza & Wings hours).",
+    "same_vendor_as": [
+      "stays--millstone-marina-and-rv-resort"
+    ]
+  },
+  {
+    "id": "montego-bay-marina-and-resort",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Montego Bay Marina & Resort",
+    "source_url": "https://www.montegobaymarina.com/contact",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "5.5",
+      "arm": "Niangua Arm",
+      "road": "1629 Resorts Road",
+      "town": "Camdenton",
+      "detail": "5.5 MM per Funlake Harbor Hop list via LOZ Guide (Big Niangua Arm); not on official site."
+    },
+    "address": "1629 Resorts Road, Camdenton, MO (FunLake); confirm on call",
+    "phone": "(573) 212-4099 (main); alternate (573) 348-4911",
+    "website": "https://www.montegobaymarina.com/",
+    "email": null,
+    "hours": "Business hours Sun–Thu 9:00–6:00, Fri–Sat 9:00–7:00; service work by appointment only; holiday hours not listed (official contact page, Dec 15, 2026).",
+    "price_range": "Free service estimates within 1–2 business days; rental/slip rates quote",
+    "status": "verified (phone updated 2026-10-05)",
+    "bookability": "montegobaymarina.com + phone",
+    "tags": [
+      "F",
+      "Mercury-certified service",
+      "boat",
+      "wave runner rentals",
+      "**boat slip rentals** (about page)",
+      "repairs",
+      "convenience store",
+      "Mercury-certified service mentioned",
+      "offers rentals (rates out of scope). Slips implied by “marina & resort” but wet-slip program details thin on homepage — S?"
+    ],
+    "notes": "Family-owned since 2001 — Niangua Arm rental + fuel hub.",
+    "source_files": [
+      "ozarks-marinas/operators/montego-bay-marina.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "montegobaymarina.com/about; FunLake; LakeExpo — 2026-10-05",
+      "https://www.montegobaymarina.com/ ; LakeExpo gas reports (accessed 2026-09-06)",
+      "montegobaymarina.com contact + about + rental-fees; lozguide.com map — 2026-12-15"
+    ],
+    "services": "F; Mercury-certified service; boat/wave runner rentals; boat slip rentals (about page); repairs; convenience store",
+    "dock_notes": "Fuel grades 87/93/diesel cited in LakeExpo / indexed copy",
+    "visitor_fact": "Family-owned since 2001 — Niangua Arm rental + fuel hub.",
+    "subcategory": "marina / fuel / rentals / slips / service",
+    "verification_status": "updated",
+    "verification_note": "Boats-vs-Marinas conflict RESOLVED: hours — Boats supported (Sun–Thu 9–6, Fri–Sat 9–7); phone — official main (573) 212-4099, alternate (573) 348-4911 (both records valid); address — same 1629 Resorts Rd Camdenton in both, only format differs (street address not shown on official pages checked, so unverified). Services: boat/wave runner rentals (→ Boats), repairs, gas dock, slip rentals.",
+    "same_vendor_as": [
+      "boats--montego-bay-marina"
+    ]
+  },
+  {
+    "id": "ozark-yacht-club-big-thunder-marine",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Ozark Yacht Club (Big Thunder Marine)",
+    "source_url": "https://bigthundermarine.com/marina/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "1",
+      "arm": null,
+      "road": "500 Yacht Club Landing Dr",
+      "town": "Lake Ozark",
+      "detail": "1 MM per Big Thunder official page; LOZ Guide map agrees."
+    },
+    "address": "500 Yacht Club Landing Dr, Lake Ozark, MO 65049",
+    "phone": "573-365-4001 (marina); Big Thunder main 573-693-0409",
+    "website": "https://bigthundermarine.com/marina/",
+    "email": null,
+    "hours": "Service Thu–Mon 9 AM–3 PM; closed Tue & Wed; Gas dock: closed for the season (official, Dec 15, 2026).",
+    "price_range": "Lease terms not published on page reviewed",
+    "status": "verified",
+    "bookability": "Call Big Thunder marina",
+    "tags": [
+      "F",
+      "S",
+      "St"
+    ],
+    "notes": "Operated under Big Thunder Marine marina locations; active gas dock.",
+    "source_files": [
+      "ozarks-marinas/operators/ozark-yacht-club-big-thunder.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "bigthundermarine.com/marina — 2026-09-06 / 2026-10-05",
+      "https://bigthundermarine.com/marina/ (accessed 2026-09-06)",
+      "bigthundermarine.com/marina — 2026-12-15"
+    ],
+    "services": "F / S / St",
+    "dock_notes": "Wet/dry storage options listed",
+    "visitor_fact": "Operated under Big Thunder Marine marina locations; active gas dock.",
+    "subcategory": "marina / fuel / storage",
+    "verification_status": "updated",
+    "verification_note": "Hours replaced (old Sun–Thu 9–5, Fri–Sat 9–6). Gas dock closed for the season. Dry/wet slip storage."
+  },
+  {
+    "id": "paradise-marina-and-watersports",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Paradise Marina and Watersports",
+    "source_url": "https://www.paradisemarinaandwatersports.com/contact/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "Conflicting — Destination LOTO says 0 MM Osage Arm; LOZgas/LOZ Guide map say 1 MM. Official site publishes no MM. Unresolved.",
+      "arm": null,
+      "road": "1100 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "Near Bagnell Dam Bridge on Bagnell Dam Blvd; Destination LOTO: \"0 Mile Marker – Osage Arm\"."
+    },
+    "address": "1100 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "573-745-0700 (FunLake)",
+    "website": "https://www.paradisemarinaandwatersports.com/",
+    "email": null,
+    "hours": "Open May–September (official contact page footer, Dec 15, 2026) — seasonal, closed now; daily hours not published.",
+    "price_range": "Fuel prices not cataloged (volatile); slip program not documented on official site reviewed",
+    "status": "verified (contact + services); MM needs phone confirm",
+    "bookability": "Call / official site for rentals; fuel is walk-up",
+    "tags": [
+      "F (fuel)",
+      "day-dock for Bagnell Dam Strip during business hours (official)",
+      "rentals (rates → Ozarks Boats)",
+      "F",
+      "day-dock for Bagnell Dam Strip during business hours (per official site)",
+      "offers rentals (rates out of scope)"
+    ],
+    "notes": "Near Bagnell Dam Strip — convenient fuel/day-dock stop for Strip nightlife by boat.",
+    "source_files": [
+      "ozarks-marinas/operators/paradise-marina-watersports.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "paradise marina official; FunLake rec=572; LakeExpo Labor Day 2026 gas report — as-of 2026-10-05 / prior 2026-09-06",
+      "https://www.paradisemarinaandwatersports.com/ ; https://funlake.com/Boating?rec=572 ; https://www.lakeexpo.com/boating/boat_gas_report/boat-gas-report-fuel-prices-on-lake-of-the-ozarks-labor-day-weekend-sep-5/article_d80a3eab-0b3e-4cf9-bc2d-e29a960a8280.html (accessed 2026-09-06)",
+      "paradisemarinaandwatersports.com contact; destinationloto.com; lozguide.com; lozgas.com — 2026-12-15"
+    ],
+    "services": "F (fuel); day-dock for Bagnell Dam Strip during business hours (official); rentals (rates → Ozarks Boats)",
+    "dock_notes": "Day docking for Strip access during business hours",
+    "visitor_fact": "Near Bagnell Dam Strip — convenient fuel/day-dock stop for Strip nightlife by boat.",
+    "subcategory": "fuel dock / watersports / day dock",
+    "verification_status": "updated",
+    "verification_note": "Boats-vs-Marinas conflict: hours RESOLVED to Boats (official \"Open May–September\"); phone same; address same (Boulevard vs Blvd only); MM: Boats has 15 — not supported (every source puts it at 0–1 near Bagnell Dam); Marinas 0 vs 1 still OPEN (official silent; 1 MM from LOZgas/LOZ Guide, 0 from Destination LOTO). Rentals → Ozarks Boats.",
+    "same_vendor_as": [
+      "boats--paradise-marina-watersports"
+    ]
+  },
+  {
+    "id": "patriot-point-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Patriot Point Marina",
+    "source_url": "https://funlake.com/boating?rec=1711",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "60",
+      "arm": null,
+      "road": "34501 Rebel Rd",
+      "town": "Stover",
+      "detail": "Main channel, 60 MM; 12 miles off Hwy 135 on Ivy Bend Road (Funlake)."
+    },
+    "address": "34501 Rebel Rd, Stover, MO 65078",
+    "phone": "573-372-6713",
+    "website": "https://www.patriotpointmarina.com/",
+    "email": "brian@patriotpointmarina.com",
+    "hours": "Open all year per Funlake; clock hours not published.",
+    "price_range": "Unknown",
+    "status": "needs phone / official site",
+    "bookability": "Unknown",
+    "tags": [
+      "F (LakeExpo). Other services unknown.",
+      "F. Other marina services not verified this pass."
+    ],
+    "notes": "One of few published fuel stops near MM 60 — critical for upper-main range planning.",
+    "source_files": [
+      "ozarks-marinas/operators/patriot-point-marina.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "LakeExpo Labor Day 2026 gas report; ozarksboating.com/marinas-fuel — 2026-10-05",
+      "LakeExpo Boat Gas Report Labor Day weekend Sep 5–6 2026; https://www.ozarksboating.com/marinas-fuel (listing presence) (accessed 2026-09-06)",
+      "funlake.com rec=1711 (CVB); search summary of patriotpointmarina.com — 2026-12-15"
+    ],
+    "services": "F gas dock; slip rentals; covered boat storage; boat repair/service; bait & tackle; convenience store; restaurant/waterfront bar",
+    "dock_notes": "Upper-lake fuel coverage gap-filler",
+    "visitor_fact": "One of few published fuel stops near MM 60 — critical for upper-main range planning.",
+    "subcategory": "fuel dock (full marina services unverified)",
+    "verification_status": "updated",
+    "verification_note": "Old record had no address/phone and \"upper lake/Gravois Mills corridor\" (wrong). Official patriotpointmarina.com failed to load twice (2 tries); details re-checked via Funlake CVB listing (page © 2023) and search summary of official site (MM 60, same address/phone). Official hours not confirmed."
+  },
+  {
+    "id": "pirate-s-point-gas-dock-and-boat-rental",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Pirate's Point Gas Dock & Boat Rental",
+    "source_url": "https://funlake.com/on-the-water?rec=519",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "35",
+      "arm": null,
+      "road": "64 Water Court",
+      "town": "Sunrise Beach / Hurricane Deck",
+      "detail": "Main channel, 35 MM, next to Hurricane Deck Bridge off Hwy 5 (Funlake)."
+    },
+    "address": "64 Water Court, Sunrise Beach, MO 65079 (Hwy 5 / Hurricane Deck Bridge)",
+    "phone": "573-374-1260",
+    "website": "FunLake / Destination LOTO listings; rental rates → Boats",
+    "email": null,
+    "hours": "8 AM–8 PM, 7 days a week; seasonal May–September; off season call for appointment (Funlake CVB listing, Dec 15, 2026).",
+    "price_range": "Fuel not cataloged; rentals → Boats",
+    "status": "verified; seasonality labeled",
+    "bookability": "Call / FunLake",
+    "tags": [
+      "F",
+      "boat ramp (fee",
+      "pay box)",
+      "rentals flagged. Slips",
+      "storage not listed on CVB amenities reviewed.",
+      "offers rentals (rates out of scope). Slips"
+    ],
+    "notes": "Hurricane Deck Bridge corridor fuel stop — west-lake coverage.",
+    "source_files": [
+      "ozarks-marinas/operators/pirates-point.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "FunLake rec=519; Destination LOTO; LakeExpo — 2026-09-06",
+      "https://funlake.com/on-the-water?rec=519 ; LakeExpo Labor Day 2026 gas report (accessed 2026-09-06)",
+      "funlake.com rec=519 (CVB) — 2026-12-15"
+    ],
+    "services": "F; boat ramp (fee, pay box); rentals flagged. Slips/storage not listed on CVB amenities reviewed.",
+    "dock_notes": "Non-ethanol 87 and 93; store with boater supplies",
+    "visitor_fact": "Hurricane Deck Bridge corridor fuel stop — west-lake coverage.",
+    "subcategory": "fuel dock / rentals / ramp",
+    "verification_status": "updated",
+    "verification_note": "Added MM 35 (Funlake); season clarified May–Sept, off-season by appointment. Gas: non-ethanol 87 and 93. No operator site found; CVB page © 2023."
+  },
+  {
+    "id": "point-randall-resort-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Point Randall Resort Marina (Gas Dock & Mini-Mart)",
+    "source_url": "https://www.pointrandallresort.com/Boat-Rentals.html",
+    "last_checked": "2026-12-16",
+    "location": {
+      "mile_marker": "2",
+      "arm": null,
+      "road": "1584 Susan Rd",
+      "town": "Lake Ozark",
+      "detail": "2 mile marker of McCoy Branch Cove (official, both pages); Susan Road off Horseshoe Bend by land. LakeExpo often lists it as a ~2 MM Main Channel fuel stop."
+    },
+    "address": "1584 Susan Rd, Lake Ozark, MO",
+    "phone": "573-365-2081",
+    "website": "https://www.pointrandallresort.com/",
+    "email": null,
+    "hours": "Gas dock (official, 2026-12-16): 9am-5pm mid-March through April; 8am-8pm Friday of Memorial Day weekend through mid-August; mid-Aug through Labor Day Mon-Thu 9am-6pm, Fri-Sun 9am-7pm; off season (fall/spring) Mon-Sat 9am-5pm, Sunday varies; winter: open weather permitting, call 573-365-2081 for service or an appointment. Slip/marina office hours not published; resort open mid-March to early November (earlier pass).",
+    "price_range": "Fuel pump board changes; official page on 2026-12-16 showed 87 (ethanol free) $5.15 and 93 (ethanol free) $5.85, with $0.10/gal off for 50+ gallons per vessel. Verify day-of. Launch $10 ($20 in-and-out) and trailer parking $7-$20/day by trailer size, fees waived for resort guests (official Boat-Rentals page, 2026-12-16). Slip rates not published (call).",
+    "status": "verified",
+    "bookability": "Walk-up fuel (call ahead off-season); slips, launch and trailer parking by availability, call 573-365-2081; resort lodging separate",
+    "tags": [
+      "F (87 & 93, ethanol free)",
+      "S (27 covered slips, electric)",
+      "launch",
+      "trailer parking",
+      "mini-mart / C-store",
+      "rentals on site (Lake Area Boat Rentals, rates → Boats)"
+    ],
+    "notes": "Lower-lake McCoy Branch Cove fuel dock and resort slips at one dock complex, with a published volume discount on fuel.",
+    "source_files": [
+      "ozarks-marinas/catalog/starter.md",
+      "ozarks-marinas/operators/point-randall-resort.md"
+    ],
+    "sources": [
+      "pointrandallresort.com Gas Dock page — 2026-10-05",
+      "pointrandallresort.com gas dock page — 2026-12-15",
+      "LakeExpo Boat Gas Report Labor Day weekend Sep 5–6 2026 (accessed 2026-09-06)",
+      "pointrandallresort.com Boat-Rentals + home — 2026-12-15",
+      "pointrandallresort.com Gas-Dock-and-Mini-Mart + Boat-Rentals pages — 2026-12-16 (merge re-check)"
+    ],
+    "services": "F (87 & 93 ethanol free, 50+ gal volume discount); S: 27 covered, padded slips with electric on 4 docks (10x24 to 14x36 ft), nightly by availability; concrete launch; trailer and vehicle parking; fishing dock; C-store/mini-mart (oil & lube, beverages, ice, snacks, sunscreen, first aid, apparel, bait); Lake Area Boat Rentals on site (→ Boats)",
+    "dock_notes": "Gas dock + C-store/mini-mart; 27 covered padded slips with electric on 4 docks; concrete launch",
+    "verification_status": "updated",
+    "verification_note": "Source URL and location were missing; filled from official pages. Slip rates not published (call). 2026-12-16: merged with point-randall-resort-gas-dock-and-mini-mart (same dock complex, address, phone); both official pages re-checked. The gas dock record was confirmed on 2026-12-15 (confirmed). Fuel prices are a dated snapshot.",
+    "visitor_fact": "Lower-lake McCoy Branch Cove fuel with published volume discount policy.",
+    "subcategory": "resort marina / fuel dock / mini-mart",
+    "merged_from": [
+      "point-randall-resort-marina",
+      "point-randall-resort-gas-dock-and-mini-mart"
+    ]
+  },
+  {
+    "id": "port-of-indecision-marina-margaritaville-lake-resort",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Port of Indecision Marina (Margaritaville Lake Resort)",
+    "source_url": "https://www.margaritavilleresortlakeoftheozarks.com/play/marina",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "26",
+      "arm": "Grand Glaize Arm",
+      "road": "494 Tan Tar A Drive",
+      "town": "Osage Beach",
+      "detail": "26 MM per LOZ Guide map (Margaritaville website) and LOZgas; not on the resort marina page. Arm field kept as recorded."
+    },
+    "address": "494 Tan Tar A Drive, Osage Beach, MO 65065",
+    "phone": "(573) 348-8421 (marina direct); resort (573) 348-3131",
+    "website": "https://www.margaritavilleresortlakeoftheozarks.com/",
+    "email": null,
+    "hours": "Closed for the season; reopens Spring 2027 (official marina page, Dec 15, 2026). Daily hours not published.",
+    "price_range": "Overnight guest slips $40/night (official FAQ, stays catalog 2026-09-06)",
+    "status": "verified slip rate from prior official FAQ capture",
+    "bookability": "Resort FAQ / front desk — DRY-RUN only (no reservations this task)",
+    "tags": [
+      "Guest overnight slips",
+      "pontoon rentals (Boats scope)",
+      "LandShark boat-up dining"
+    ],
+    "notes": "MM 26 resort marina tied to Margaritaville nightlife/dining.",
+    "source_files": [
+      "ozarks-marinas/operators/port-of-indecision-margaritaville.md"
+    ],
+    "sources": [
+      "Margaritaville FAQ / stays catalog 2026-09-06; LandShark — 2026-10-05",
+      "margaritavilleresortlakeoftheozarks.com/play/marina — 2026-12-15"
+    ],
+    "services": "Guest overnight slips; pontoon rentals (Boats scope); LandShark boat-up dining",
+    "dock_notes": "Free docking claimed for LandShark diners (LandShark FAQ); no onsite public boat ramp (nearest MSP Grand Glaize ~5 mi land)",
+    "visitor_fact": "MM 26 resort marina tied to Margaritaville nightlife/dining.",
+    "subcategory": "resort marina / guest slips / rentals",
+    "verification_status": "updated",
+    "verification_note": "Boats-vs-Marinas conflict RESOLVED to Boats: official marina page lists marina phone (573) 348-8421 and resort 573-348-3131; hours — neither record had hours; official says closed for season, reopening spring 2027.",
+    "same_vendor_as": [
+      "boats--port-of-indecision-marina",
+      "stays--margaritaville-lake-resort-lake-of-the-ozarks",
+      "weddings--margaritaville-lake-resort-lake-of-the-ozarks-formerly-tan-tar-a"
+    ]
+  },
+  {
+    "id": "premier-advantage-marine-lighthouse-38-mm",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Premier Advantage Marine (Lighthouse / 38 MM)",
+    "source_url": "https://premieradvantagemarine.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "38.8",
+      "arm": null,
+      "road": "Marina 27 Lighthouse Marina Rd",
+      "town": "Sunrise Beach",
+      "detail": "38.8 MM (official)"
+    },
+    "address": "Marina 27 Lighthouse Marina Rd, Sunrise Beach, MO 65079; Highway 48 Beachwood Dr, Sunrise Beach, MO 65079",
+    "phone": "Marina 573-374-5256; Highway/sales 573-374-2231",
+    "website": "https://premieradvantagemarine.com/",
+    "email": null,
+    "hours": "Mon–Thu 9–5; Fri–Sun 8–8. Winter hours change — call ahead. Marina office Mon–Sat 8–5. Highway Mon–Sat 8–5 / Sun 8–3.",
+    "price_range": "Quote for storage/sales/service",
+    "status": "verified",
+    "bookability": "premieradvantagemarine.com + marina phone",
+    "tags": [
+      "F (premium + regular ethanol-free)",
+      "convenience store",
+      "sales",
+      "brokerage",
+      "service",
+      "parts",
+      "indoor",
+      "outdoor storage",
+      "in",
+      "out services (historic Lighthouse",
+      "Silver Sands site)"
+    ],
+    "notes": "West-lake / Hurricane Deck corridor full-service marina at ~39 MM (Lighthouse heritage).",
+    "source_files": [
+      "ozarks-marinas/operators/premier-advantage-marine.md"
+    ],
+    "sources": [
+      "premieradvantagemarine.com marina-services + gas-dock pages — 2026-10-05",
+      "premieradvantagemarine.com — 2026-12-15"
+    ],
+    "services": "F (premium + regular ethanol-free); convenience store; sales/brokerage; service/parts; indoor/outdoor storage; in/out services (historic Lighthouse / Silver Sands site)",
+    "dock_notes": "Multiple pumps; ice, beer, soda, accessories, tubes, swim mats",
+    "visitor_fact": "West-lake / Hurricane Deck corridor full-service marina at ~39 MM (Lighthouse heritage).",
+    "subcategory": "dealer marina / fuel / storage / sales / service",
+    "verification_status": "confirmed",
+    "verification_note": "Official home page re-checked: marina 27 Lighthouse Marina Rd, 573-374-5256; Highway/sales 48 Beachwood Dr, 573-374-2231; 38.8 MM; gas dock and convenience store, indoor/outdoor storage. Clock hours are not on the page, so old hours text is carried over unverified."
+  },
+  {
+    "id": "redhead-yacht-club-fuel-dock-and-marina-store",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Redhead Yacht Club Fuel Dock & Marina Store",
+    "source_url": "https://redheadyachtclub.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "21",
+      "arm": null,
+      "road": "1650 Yacht Club Drive",
+      "town": "Osage Beach",
+      "detail": "Mile Marker 21 per official home page."
+    },
+    "address": "1650 Yacht Club Drive, Osage Beach, MO 65065",
+    "phone": "573-873-2300 (fuel/marina); 573-693-1525 (club contact)",
+    "website": "https://redheadyachtclub.com/",
+    "email": null,
+    "hours": "Office Mon–Fri 9–5, Sat 10–5, Sun 10–2 (official home page; not fuel dock hours). Fuel dock hours not published — call 573-873-2300 x127.",
+    "price_range": "Not published",
+    "status": "verified contact; hours need phone",
+    "bookability": "Call fuel/marina line",
+    "tags": [
+      "F",
+      "St?",
+      "P",
+      "rentals flagged",
+      "St? (covered boat storage amenity on funlake)",
+      "offers rentals"
+    ],
+    "notes": "Major MM 21 fuel dock with yacht-club framing.",
+    "source_files": [
+      "ozarks-marinas/operators/redhead-yacht-club.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "FunLake rec=546; redheadyachtclub.com/contact — 2026-09-06",
+      "https://funlake.com/water-fun?rec=546 ; https://redheadyachtclub.com/contact/ (accessed 2026-09-06)",
+      "redheadyachtclub.com — 2026-12-15"
+    ],
+    "services": "F / St? / P; rentals flagged",
+    "dock_notes": "87 / 93 / diesel + pump-out + fresh water (FunLake)",
+    "visitor_fact": "Major MM 21 fuel dock with yacht-club framing.",
+    "subcategory": "yacht club fuel dock / marina store",
+    "verification_status": "updated",
+    "verification_note": "Added MM 21 (official). Hours labeled conflict: official page shows only office hours (Mon–Fri 9–5, Sat 10–5, Sun 10–2); fuel dock hours unpublished; 90 boat slips mentioned. Phones 573-873-2300 / 573-693-1525 confirmed."
+  },
+  {
+    "id": "shorty-pants-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Shorty Pants Marina",
+    "source_url": "https://shortypantslounge.com/marina/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "21",
+      "arm": null,
+      "road": "1680 Autumn Lane",
+      "town": "Osage Beach",
+      "detail": "21 MM (official); Destination LOTO 21.2 — treat as ~21"
+    },
+    "address": "1680 Autumn Lane, Osage Beach, MO 65065 (Salt Hollow Cove)",
+    "phone": "573-302-1004 (slips); restaurant 573-302-1745",
+    "website": "https://shortypantslounge.com/marina/",
+    "email": null,
+    "hours": "Marina 8 AM to sunset (restaurant page context); restaurant opens daily 11 AM (close unpublished)",
+    "price_range": "Covered slip rentals — call for availability",
+    "status": "verified",
+    "bookability": "Call slips line",
+    "tags": [
+      "F",
+      "S (35 covered slips",
+      "14'×36' to 20'×56'",
+      "plus PWC slips)"
+    ],
+    "notes": "Fuel + lounge at Salt Hollow — popular boat-up dining/marina combo.",
+    "source_files": [
+      "ozarks-marinas/operators/shorty-pants-marina.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "shortypantslounge.com/marina; Destination LOTO — 2026-09-06",
+      "https://shortypantslounge.com/marina/ ; https://destinationloto.com/shorty-pants/ (accessed 2026-09-06)",
+      "shortypantslounge.com/marina — 2026-12-15"
+    ],
+    "services": "F / S (35 covered slips, 14'×36' to 20'×56'; plus PWC slips)",
+    "dock_notes": "87/93/diesel; C-store; showers/laundry/WiFi/electric for slip customers",
+    "visitor_fact": "Fuel + lounge at Salt Hollow — popular boat-up dining/marina combo.",
+    "subcategory": "marina / fuel / lounge",
+    "verification_status": "confirmed",
+    "verification_note": "Official marina page re-checked: 1680 Autumn Lane, 21 MM Salt Hollow Cove, slips 14x36–20x56 + PWC slips (573-302-1004), 87/93/diesel; restaurant 573-302-1745. Marina hours \"8 AM to sunset\" not on this page (came from restaurant page) — carried over unverified. Eats-vs-Marinas note: official says 21 MM (Eats has 21.2) — supports Marinas value.",
+    "same_vendor_as": [
+      "eats--shorty-pants",
+      "nights--shorty-pants"
+    ]
+  },
+  {
+    "id": "station-46-marina-and-vacation-rentals",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Station 46 Marina and Vacation Rentals",
+    "source_url": "https://www.station46marina.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "46.5",
+      "arm": null,
+      "road": "1719 Cup Tree Rd",
+      "town": "Gravois Mills",
+      "detail": "46.5 MM per official home page."
+    },
+    "address": "1719 Cup Tree Rd, Gravois Mills, MO 65037",
+    "phone": "Marina 573-895-6001; vacation rentals 573-895-6005",
+    "website": "https://www.station46marina.com/",
+    "email": null,
+    "hours": "Sun–Thu 8–6; Fri–Sat 8–8",
+    "price_range": "Slip + vacation rental packages — site/call",
+    "status": "verified",
+    "bookability": "station46marina.com",
+    "tags": [
+      "F",
+      "S",
+      "boat ramp year-round",
+      "rentals flagged",
+      "offers rentals (rates out of scope)"
+    ],
+    "notes": "Upper-lake quieter segment fuel/slip + lodging combo.",
+    "source_files": [
+      "ozarks-marinas/operators/station-46-marina.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "station46marina.com/services; LakeExpo feature — 2026-09-06",
+      "https://www.station46marina.com/services ; https://www.lakeexpo.com/vacations/lodging/station-46-the-renewed-family-friendly-marina-getaway-at-lake-of-the-ozarks/article_66ac7c78-0639-11ee-b40d-03e312eeed47.html (accessed 2026-09-06)",
+      "station46marina.com — 2026-12-15"
+    ],
+    "services": "F / S; boat ramp year-round; rentals flagged",
+    "dock_notes": "Former Johnson Brothers site; reopened Memorial Day 2022",
+    "visitor_fact": "Upper-lake quieter segment fuel/slip + lodging combo.",
+    "subcategory": "marina / fuel / vacation rentals",
+    "verification_status": "updated",
+    "verification_note": "Added MM 46.5 (official; was blank). Phones 573-895-6001 (marina) / 573-895-6005 (rentals) confirmed. Store \"open year round\"; fuel 91 premium listed; clock hours not published (old Sun–Thu 8–6, Fri–Sat 8–8 carried over unverified).",
+    "same_vendor_as": [
+      "boats--station-46-marina"
+    ]
+  },
+  {
+    "id": "surdyke-s-port-20-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Surdyke's Port 20 Marina",
+    "source_url": "https://www.surdykeboatrental.com/port-20",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "20",
+      "arm": null,
+      "road": "5395 Spruce Lane",
+      "town": "Osage Beach",
+      "detail": "Official: Surdyke Port 20 is the 20 mile marker; separate Surdyke Yamaha & Marina is 26 MM (573-348-9283)."
+    },
+    "address": "5395 Spruce Lane, Osage Beach, MO 65065 (Surdyke Port 20 / Waze/directory; formerly Blue Moon context)",
+    "phone": "573-348-3178 (Surdyke boat rental Port 20 listing)",
+    "website": "https://www.surdykeboatrental.com/port-20",
+    "email": null,
+    "hours": "Official Port 20 rental page: closed Sundays and Mondays, except holiday dates listed (e.g. May 24, July 5, Sep 6 on page). Call to book those days. Off-season historically weather-dependent.",
+    "price_range": "Slip rental to 54 ft stated in marketplace copy — confirm official",
+    "status": "verified address/phone/hours pattern; confirm slip/fuel menu by phone",
+    "bookability": "Surdyke rental/marina channels + phone",
+    "tags": [
+      "F",
+      "S",
+      "St",
+      "P",
+      "B",
+      "rentals flagged",
+      "boat ramp",
+      "offers rentals (rates out of scope)"
+    ],
+    "notes": "Mid-channel Osage Beach fuel/slip stop at MM 20.",
+    "source_files": [
+      "ozarks-marinas/operators/surdyke-port-20.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "surdykeboatrental.com/port-20; LakeExpo marketplace; prior starter gaps — 2026-10-05",
+      "https://www.lakeexpo.com/marketplace/industry_manufacturing/marine_products/repair/surdyke-s-port/business_4000110274.html ; LakeExpo gas reports (accessed 2026-09-06)",
+      "surdykeboatrental.com/port-20 — 2026-12-15"
+    ],
+    "services": "F / S / St / P / B; rentals flagged; boat ramp",
+    "dock_notes": "Full-service framing; Surdyke also operates Yamaha / KK (~26 MM)",
+    "visitor_fact": "Mid-channel Osage Beach fuel/slip stop at MM 20.",
+    "subcategory": "marina / fuel / rentals / brokerage",
+    "verification_status": "updated",
+    "verification_note": "MM corrected 26 → 20 (the 26 MM belongs to Surdyke Yamaha & Marina). Address 5395 Spruce Lane and phone 573-348-3178 confirmed. Page hours (closed Sun & Mon except May 24, Jul 5, Sep 6) are 2026 holiday dates, not updated for 2027.",
+    "same_vendor_as": [
+      "boats--surdyke-boat-rentals"
+    ]
+  },
+  {
+    "id": "toad-cove-marina-camden-on-the-lake",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Toad Cove Marina (Camden on the Lake)",
+    "source_url": "https://www.camdenonthelake.com/toad-cove-gas-dock",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "2359 Bittersweet Rd",
+      "town": "Lake Ozark",
+      "detail": "2359 Bittersweet Rd, Lake Ozark, MO (Camden on the Lake / Toad Cove complex); 7 (Main Channel) — LakeExpo gas listings; lakeozarknow directory places Camden/Toad Cove at 7 MM"
+    },
+    "address": "2359 Bittersweet Rd, Lake Ozark, MO (Camden on the Lake / Toad Cove)",
+    "phone": "573-365-5620",
+    "website": "https://www.camdenonthelake.com/toad-cove-gas-dock",
+    "email": null,
+    "hours": "Gas dock marketed as 24/7 access — confirm current ops",
+    "price_range": "Membership / slip — quote via resort",
+    "status": "verified fuel; slip program needs second pass",
+    "bookability": "Resort / Yacht Club",
+    "tags": [
+      "F",
+      "Yacht Club",
+      "marina membership and slips referenced (S? confirm program)",
+      "marina membership and slips referenced on resort pages (S? — confirm slip program details on second pass)",
+      "24",
+      "7 fuel access claimed on gas-dock page"
+    ],
+    "notes": "Adjacent to H. Toad's entertainment complex — popular boat-up nightlife marina.",
+    "source_files": [
+      "ozarks-marinas/operators/toad-cove-marina.md",
+      "ozarks-marinas/catalog/starter.md"
+    ],
+    "sources": [
+      "camdenonthelake.com; LakeExpo Labor Day 2026 gas report",
+      "https://www.camdenonthelake.com/toad-cove-gas-dock ; LakeExpo Boat Gas Report Labor Day weekend Sep 5–6 2026 (accessed 2026-09-06)",
+      "camdenonthelake.com/toad-cove-gas-dock — 2026-12-15"
+    ],
+    "services": "F; Yacht Club / marina membership and slips referenced (S? confirm program)",
+    "dock_notes": "Premium resort marina; racing/high-octane historically in LakeExpo reports (prices not catalog facts)",
+    "visitor_fact": "Adjacent to H. Toad's entertainment complex — popular boat-up nightlife marina.",
+    "subcategory": "resort marina / fuel",
+    "verification_status": "confirmed",
+    "verification_note": "Official page re-checked: 573-365-5620, 2359 Bittersweet Rd, gas dock \"24/7 access\". 7 MM from LOZ Guide map (cites Camden on the Lake site); not on gas-dock page.",
+    "same_vendor_as": [
+      "stays--camden-on-the-lake-resort-and-spa",
+      "weddings--camden-on-the-lake-resort-spa-and-yacht-club"
+    ]
+  },
+  {
+    "id": "village-marina",
+    "category": "marinas",
+    "record_type": "place",
+    "name": "Village Marina",
+    "source_url": "https://www.villagemarina.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "3",
+      "arm": null,
+      "road": "107 Village Marina Rd",
+      "town": "Eldon",
+      "detail": "3 mile marker, North Shore (official FAQ). Official address 107 Village Marina Rd, Eldon, MO 65026."
+    },
+    "address": "107 Village Marina Rd, Lake Ozark / Eldon, MO 65026; showroom also 4287 Osage Beach Pkwy",
+    "phone": "573-365-1800",
+    "website": "https://www.villagemarina.com/",
+    "email": null,
+    "hours": "Sales & marina office daily 9:00–4:30; Service & parts Mon–Fri 7:00–3:30; 87 non-ethanol pay-at-pump 24/7; attendant dock (89/93) 8–6 daily May 15–Labor Day; closed Thanksgiving, Christmas Eve/Day, New Year's Day (official, Dec 15, 2026).",
+    "price_range": "Fuel/slips — call / site",
+    "status": "verified",
+    "bookability": "villagemarina.com + phone",
+    "tags": [
+      "F (87 non-ethanol)",
+      "**24-hour pay-at-the-pump**",
+      "pump-out",
+      "Cobalt sales",
+      "service",
+      "slips",
+      "ship store",
+      "beer & packaged liquor on dock",
+      "restaurant on site"
+    ],
+    "notes": "24-hour non-ethanol 87 at MM 3 — rare after-hours fuel option on lower lake.",
+    "source_files": [
+      "ozarks-marinas/operators/village-marina.md"
+    ],
+    "sources": [
+      "villagemarina.com pass-by gas dock + hours pages — 2026-10-05",
+      "villagemarina.com — 2026-12-15"
+    ],
+    "services": "F (87 non-ethanol); 24-hour pay-at-the-pump; pump-out; Cobalt sales; service; slips; ship store / beer & packaged liquor on dock; restaurant on site",
+    "dock_notes": "Claims one of only three lake locations with modern 24hr credit-card fueling",
+    "visitor_fact": "24-hour non-ethanol 87 at MM 3 — rare after-hours fuel option on lower lake.",
+    "subcategory": "Cobalt dealership marina / 24hr fuel / slips / pump-out",
+    "verification_status": "updated",
+    "verification_note": "Hours now published: replaced old gas dock text. Town per official address is Eldon (record said Lake Ozark/Eldon). Osage Beach showroom 4287 Osage Beach Pkwy open daily 10–4."
+  }
+]

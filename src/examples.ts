@@ -11,10 +11,20 @@ export const EXAMPLE_FAMILY =
 export const EXAMPLE_NIGHT_OUT =
   "got 14 rowdy guys wanting to come down and paint the town red. we need booze and rides and women.";
 
+export const EXAMPLE_GROUP_NIGHT =
+  "bachelorette night out for 14 adults Saturday, dinner then bars, need a party bus";
+
+export const EXAMPLE_BIRTHDAY_CRAWL = "birthday bar crawl for 20 people by boat and bus";
+
+export const EXAMPLE_FAMILY_NIGHT = "night out for 8 adults and 2 kids ages 10 and 12 with dinner first";
+
 export const EXAMPLES = [
   EXAMPLE_BACHELORETTE,
   EXAMPLE_FISHING,
   EXAMPLE_PONTOON,
   EXAMPLE_FAMILY,
   EXAMPLE_NIGHT_OUT,
+  EXAMPLE_GROUP_NIGHT,
+  EXAMPLE_BIRTHDAY_CRAWL,
+  EXAMPLE_FAMILY_NIGHT,
 ] as const;

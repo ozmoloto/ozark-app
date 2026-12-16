@@ -53,13 +53,21 @@ export function ItineraryView({ plan, searched, lineIds, childAges, onChildAge }
         </p>
       ) : null}
       {plan.dayPlans.map((day) => (
-        <DayBlock key={day.label} day={day} lineIds={lineIds} />
+        <DayBlock key={day.label} day={day} lineIds={lineIds} plan={plan} />
       ))}
     </section>
   );
 }
 
-function DayBlock({ day, lineIds }: { day: PlanDay; lineIds: ReadonlySet<string> }) {
+function DayBlock({
+  day,
+  lineIds,
+  plan,
+}: {
+  day: PlanDay;
+  lineIds: ReadonlySet<string>;
+  plan: TripPlan;
+}) {
   return (
     <article className="day">
       <h3>{day.label}</h3>
@@ -72,15 +80,20 @@ function DayBlock({ day, lineIds }: { day: PlanDay; lineIds: ReadonlySet<string>
               <p className="open-slot">Nothing requested</p>
             ) : (
               <ul className="stops">
-                {stops.map((stop) => (
+                {stops.map((stop) => {
+                  const line = plan.lines.find((item) => item.offeringId === stop.offeringId);
+                  return (
                   <li key={`${stop.offeringId}-${stop.continuation ? "again" : "once"}`}>
                     <span className="stop-name">{stop.name}</span>
                     {stop.continuation ? <span className="pill pill-quiet">Stay continues</span> : null}
+                    {line?.verificationStatus === "unconfirmed" ? <span className="pill pill-warn">Unconfirmed</span> : null}
+                    {line?.stale ? <span className="pill pill-warn">Stale</span> : null}
                     {stop.offSeason ? <span className="pill pill-warn">Off-season</span> : null}
                     {stop.limited ? <span className="pill pill-warn">Limited</span> : null}
                     {stop.note && !stop.continuation ? <span className="stop-note">{stop.note}</span> : null}
                   </li>
-                ))}
+                  );
+                })}
               </ul>
             )}
           </div>

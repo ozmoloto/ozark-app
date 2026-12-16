@@ -2,6 +2,28 @@ import { quoteAges, type PartyAges } from "./agePrice";
 import type { CartLine, MatchLine, Offering, PriceContext, PriceKind } from "./types";
 import { isOffSeason } from "./planner/season";
 
+export const ALL_AGES_PRICE_NOTE = "Per-person price, applies to all ages per source";
+export const KID_QUOTE_NOTE = "Quote needed for kids. No child price is published.";
+
+/** A published label that is an adult or 21+ rate, not a price for every age. */
+export function adultLabeledPrice(label: string | null | undefined): boolean {
+  if (!label) return false;
+  return /\badults?\b/i.test(label) || /\b21\s*(?:\+|and older|or older)\b/i.test(label);
+}
+
+/**
+ * One per-person price, no age bands, and the label is not an adult rate.
+ * Kids are charged this figure. An adult label or an age split is not this case.
+ */
+export function allAgesPersonPrice(
+  offering: Pick<Offering, "unit" | "unitPriceCents" | "priceLabel" | "ageTiers">,
+): boolean {
+  if (offering.unit !== "person" || offering.unitPriceCents == null) return false;
+  if ((offering.ageTiers ?? []).length > 0) return false;
+  if (adultLabeledPrice(offering.priceLabel)) return false;
+  return true;
+}
+
 function assertCents(unitPriceCents: number): void {
   if (!Number.isInteger(unitPriceCents) || unitPriceCents < 0) {
     throw new Error("unitPriceCents must be a non-negative integer");
@@ -148,14 +170,26 @@ export function lodgingFitNote(
 }
 
 export function stopFitNote(
-  offering: Pick<Offering, "category" | "capacity" | "keywords">,
+  offering: Pick<Offering, "category" | "capacity" | "keywords" | "capacityUnconfirmed">,
   partySize: number | null | undefined,
 ): string | null {
   const lodging = lodgingFitNote(offering, partySize);
   if (lodging) return lodging;
   if (offering.category === "ride" && partySize != null) {
-    if (offering.capacity === undefined) return `Confirm it seats ${partySize}.`;
+    if (offering.capacity === undefined) {
+      return offering.capacityUnconfirmed
+        ? "Capacity unconfirmed. This plan does not claim it fits the group."
+        : `Confirm it seats ${partySize}.`;
+    }
     if (offering.capacity >= partySize) return `Seats ${offering.capacity}, which covers a group of ${partySize}.`;
+  }
+  if (
+    offering.category === "boat" &&
+    partySize != null &&
+    offering.capacity === undefined &&
+    offering.capacityUnconfirmed
+  ) {
+    return "Capacity unconfirmed. This plan does not claim it fits the group.";
   }
   if (offering.keywords.some((keyword) => keyword.trim().toLowerCase() === "optional")) {
     return "Optional 21+ stop. Cover: quote needed.";
@@ -221,7 +255,23 @@ export function toCartLines(
       line.tierNote = ages.note;
       line.agePrompt = ages.prompt;
     }
+    if ((signals.kids ?? 0) > 0 && offering.unit === "person" && line.chargeMinCents == null && !line.tierNote) {
+      if (allAgesPersonPrice(offering) && line.unitPriceCents != null) {
+        line.tierNote = ALL_AGES_PRICE_NOTE;
+      } else if (adultLabeledPrice(offering.priceLabel) || offering.requiresKidQuote || (offering.ageTiers ?? []).length > 0) {
+        line.unitPriceCents = null;
+        line.priceKind = null;
+        line.priceSource = null;
+        line.tierNote = KID_QUOTE_NOTE;
+      }
+    }
     if (offering.capacity !== undefined) line.capacity = offering.capacity;
+    if (offering.verificationStatus) line.verificationStatus = offering.verificationStatus;
+    if (offering.lastChecked) line.lastChecked = offering.lastChecked;
+    if (offering.stale) line.stale = true;
+    if (offering.capacityUnconfirmed) line.capacityUnconfirmed = true;
+    if (offering.phone) line.phone = offering.phone;
+    if (offering.hoursText) line.hoursText = offering.hoursText;
     lines.push(line);
   }
   return lines;

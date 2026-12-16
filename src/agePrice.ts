@@ -51,7 +51,25 @@ function tierCents(tier: AgeTier, adultCents: number | null): number | null {
     const scaled = Math.round(adultCents * tier.fractionOfAdult);
     return Math.max(scaled, tier.minimumCents ?? 0);
   }
+  if (tier.name !== "adult") return null;
   return adultCents;
+}
+
+/**
+ * A child pays an adult band only when the page put an age bound on that band
+ * (for example ages 13 and up). An unbounded adult price is not a child price.
+ */
+function centsForChildAge(
+  tiers: readonly AgeTier[],
+  age: number,
+  base: number | null,
+): { tier: AgeTier; cents: number } | null {
+  const tier = tierForAge(tiers, age);
+  if (!tier) return null;
+  if (tier.name === "adult" && tier.minAge == null && tier.maxAge == null) return null;
+  const cents = tierCents(tier, base);
+  if (cents == null) return null;
+  return { tier, cents };
 }
 
 function slicesFrom(items: readonly { label: string; cents: number }[]): TierSlice[] {
@@ -110,8 +128,9 @@ export function quoteAges(
       priced.push({ label: adultLabel, cents: adultCents as number });
     }
     for (const age of knownChildren) {
-      const tier = tierForAge(tiers, age);
-      const cents = tier ? tierCents(tier, base) : null;
+      const pricedAge = centsForChildAge(tiers, age, base);
+      const tier = pricedAge?.tier ?? null;
+      const cents = pricedAge?.cents ?? null;
       if (!tier || cents == null) {
         return {
           mode: "unpriced",
@@ -187,8 +206,7 @@ function pricesForAges(
   let min = Infinity;
   let max = -Infinity;
   for (let age = minAge; age <= maxAge; age += 1) {
-    const tier = tierForAge(tiers, age);
-    const cents = tier ? tierCents(tier, base) : null;
+    const cents = centsForChildAge(tiers, age, base)?.cents ?? null;
     if (cents == null) return null;
     if (cents < min) min = cents;
     if (cents > max) max = cents;

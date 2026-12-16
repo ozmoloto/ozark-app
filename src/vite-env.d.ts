@@ -6,6 +6,7 @@ interface ImportMetaEnv {
   readonly VITE_STRIPE_PUBLISHABLE_KEY?: string;
   readonly VITE_MATCHER?: string;
   readonly VITE_MATCHER_URL?: string;
+  readonly VITE_API_BASE?: string;
 }
 
 declare module "virtual:pwa-register" {

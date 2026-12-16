@@ -1,0 +1,736 @@
+[
+  {
+    "id": "boke-s-shuttle-and-taxi-service-llc",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Boke’s Shuttle and Taxi Service LLC",
+    "source_url": "https://www.mylocalservices.com/Bokes+Shuttle+and+Taxi+Service+LLC-Lake+Ozark-Missouri-23299009.html",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1137 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": null
+    },
+    "address": "1137 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(618) 972-1321",
+    "website": "BBB taxi near Camdenton listing; https://www.bidhub.com/public/index.php/profiles/show/11341 — 2026-09-12",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [
+      "Taxi",
+      "group transportation",
+      "airport pickup"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-rides/catalog/starter.md"
+    ],
+    "sources": [
+      "BBB taxi near Camdenton listing; https://www.bidhub.com/public/index.php/profiles/show/11341 — 2026-09-12",
+      "https://www.mylocalservices.com/Bokes+Shuttle+and+Taxi+Service+LLC-Lake+Ozark-Missouri-23299009.html ; https://thelocalbrand.com/business-brand-directory/bokes-shuttle-and-taxi-service-llc/ — 2026-12-15"
+    ],
+    "verification_status": "updated",
+    "verification_note": "Old source bidhub.com now loads an empty app shell; re-confirmed via MyLocalServices + The Local Brand directories (same phone/address). Added directory-listed address; phone note removed. Operator site bokesshuttleandtaxiservicellc.com unreachable (TLS error) on 2026-12-15."
+  },
+  {
+    "id": "c-and-c-taxi",
+    "category": "rides",
+    "record_type": "service",
+    "name": "C&C Taxi",
+    "source_url": "https://www.taxyc.com/US/Osage-Beach/411557583032357/C%26C-Taxi",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "3577 Osage Beach Pkwy",
+      "town": "Osage Beach"
+    },
+    "address": "3577 Osage Beach Pkwy, Osage Beach, MO 65065",
+    "phone": "573-525-1948 (Taxyc listing)",
+    "website": "facebook.com",
+    "email": null,
+    "hours": null,
+    "price_range": "Not published",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": "Taxyc: \"Call Charlie for your next pickup!\"",
+    "source_files": [],
+    "sources": [
+      "https://www.taxyc.com/US/Osage-Beach/411557583032357/C%26C-Taxi — 2026-12-15"
+    ],
+    "subcategory": "taxi",
+    "verification_status": "confirmed",
+    "verification_note": "NEW 2026-12-15: Osage Beach taxi on Taxyc directory. Phone conflict: a Nextdoor community list (Jul 2025) gives 573.808.6664; Taxyc gives 573-525-1948.",
+    "new_record": true
+  },
+  {
+    "id": "city-taxi-shuttle-service-columbia-corridor",
+    "category": "rides",
+    "record_type": "service",
+    "name": "City Taxi Shuttle Service (Columbia corridor)",
+    "source_url": "https://citytaxishuttleservice.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "3503 Timber Run Dr",
+      "town": "Columbia",
+      "detail": "Columbia-based; advertises COU ↔ LOZ"
+    },
+    "address": "3503 Timber Run Dr, Columbia, MO 65203",
+    "phone": "(573) 529-5587",
+    "website": "https://citytaxishuttleservice.com/",
+    "email": null,
+    "hours": "24/7 (site: \"24/7 Always Available\")",
+    "price_range": "Not published",
+    "status": "medium-low — confirm LOZ staffing by phone",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-rides/operators/city-taxi-shuttle-cou.md",
+      "ozarks-rides/catalog/starter.md"
+    ],
+    "sources": [
+      "citytaxishuttleservice.com — 2026-09-12",
+      "https://citytaxishuttleservice.com/cou-airport-shuttle-to-lake-of-the-ozarks/ ; https://citytaxishuttleservice.com/ozarks-mo/ — 2026-09-12"
+    ],
+    "rates": "Not published",
+    "subcategory": "airport shuttle / taxi",
+    "fleet": "Taxi/shuttle vehicles — capacities not published.",
+    "verification_status": "updated",
+    "verification_note": "Site live; added operator-published Columbia address and 24/7 availability. LOZ shuttle pages still live; LOZ staffing still not independently confirmed."
+  },
+  {
+    "id": "david-s-transportation-llc",
+    "category": "rides",
+    "record_type": "service",
+    "name": "David's Transportation LLC",
+    "source_url": "https://davids-transportation.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Osage Beach",
+      "detail": "Site: operates from the Osage Beach and Lake Ozark area; generally within ~50 miles of ZIP 65049"
+    },
+    "address": null,
+    "phone": "(785) 547-6060",
+    "website": "https://davids-transportation.com/",
+    "email": "Rumbaughfarmret@yahoo.com",
+    "hours": "Available 24/7 (call to plan a ride, subject to availability)",
+    "price_range": "Not published",
+    "status": "verified contact",
+    "bookability": null,
+    "tags": [],
+    "notes": "Local airports Lee C. Fine & Grand Glaize + MCI/STL/SGF/COU advertised.",
+    "source_files": [
+      "ozarks-rides/operators/davids-transportation.md",
+      "ozarks-rides/catalog/starter.md"
+    ],
+    "sources": [
+      "davids-transportation.com — 2026-09-12",
+      "https://davids-transportation.com/ — 2026-09-12"
+    ],
+    "rates": "Not published",
+    "visitor_fact": "Local airports Lee C. Fine & Grand Glaize + MCI/STL/SGF/COU advertised.",
+    "subcategory": "taxi / private car / airport",
+    "fleet": "Toyota Camry executive sedan; Cadillac Escalade luxury SUV (up to 6 passengers)",
+    "verification_status": "updated",
+    "verification_note": "Site live (redesigned). Added published 24/7 availability, email, and fleet (Escalade up to 6). Rates still quote-only (flat-rate airport quotes by phone, no dollar amounts). No street address published."
+  },
+  {
+    "id": "glorified-shuttle-llc",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Glorified Shuttle LLC",
+    "source_url": "https://glorifiedshuttlellc.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "40 Truetken Point",
+      "town": "Lake Ozark",
+      "detail": null
+    },
+    "address": "40 Truetken Point, Lake Ozark, MO 65049",
+    "phone": "(573) 434-2776",
+    "website": "https://glorifiedshuttlellc.com/",
+    "email": "Glorifiedshuttle@gmail.com",
+    "hours": "Office hours Monday–Saturday 9 AM–6 PM (contact page)",
+    "price_range": "Rates starting at $15.00–$20.00 per person; rates may vary by destination; minimum 10 guests; scheduled services round-trip",
+    "status": "thin — verify by phone",
+    "bookability": null,
+    "tags": [],
+    "notes": "Claims ~15 years local; resorts/entertainment destinations.",
+    "source_files": [
+      "ozarks-rides/operators/glorified-shuttle.md",
+      "ozarks-rides/catalog/starter.md"
+    ],
+    "sources": [
+      "glorifiedshuttlellc.com — 2026-09-12",
+      "https://glorifiedshuttlellc.com/ — 2026-09-12"
+    ],
+    "fleet": "Shuttle buses incl. “B.I.G.” (official D.D.), Spike (accommodates 15 guests), Big Butch, Lil Foot",
+    "rates": "Rates starting at $15.00–$20.00 per person; rates may vary by destination; minimum 10 guests; scheduled services round-trip",
+    "visitor_fact": "Claims ~15 years local; resorts/entertainment destinations.",
+    "subcategory": "group bus shuttle / designated driver style",
+    "verification_status": "updated",
+    "verification_note": "Site live. Fixed location.road (was \"MO 65049\", a ZIP) to \"40 Truetken Point\". Added published office hours, per-person rates/10-guest minimum, and fleet names from contact page."
+  },
+  {
+    "id": "happy-cabs-llc",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Happy Cabs LLC",
+    "source_url": "https://happycabslo.com/",
+    "last_checked": "2026-09-12",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "21 Osage Ridge Rd #2",
+      "town": "Lake Ozark",
+      "detail": null
+    },
+    "address": "21 Osage Ridge Rd #2, Lake Ozark, MO 65049",
+    "phone": "(269) 245-1630",
+    "website": "https://happycabslo.com/ ; BBB Camdenton-area taxi category listing — 2026-09-12",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-rides/catalog/starter.md"
+    ],
+    "sources": [
+      "https://happycabslo.com/ ; BBB Camdenton-area taxi category listing — 2026-09-12"
+    ],
+    "verification_status": "unconfirmed",
+    "verification_note": "happycabslo.com now serves a parked-domain redirect (parklogic); operating status unclear. Directories (Loc8NearMe, Birdeye, GoByTaxi, MapQuest) still list 21 Osage Ridge Rd #2, Lake Ozark and (269) 245-1630; address added from those directories."
+  },
+  {
+    "id": "just-another-taxi-service-camdenton",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Just Another Taxi Service (Camdenton)",
+    "source_url": "https://www.mapquest.com/us/missouri/just-another-taxi-service-365630182",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "375 Ha Ha Tonka Rd",
+      "town": "Camdenton",
+      "detail": null
+    },
+    "address": "375 Ha Ha Tonka Rd, Camdenton, MO 65020",
+    "phone": "(573) 434-1969",
+    "website": "https://www.mapquest.com/us/missouri/just-another-taxi-service-365630182 — 2026-09-12",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-rides/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.mapquest.com/us/missouri/just-another-taxi-service-365630182 — 2026-09-12"
+    ],
+    "verification_status": "updated",
+    "verification_note": "MapQuest listing live; added listed address and phone (from listing data). MapQuest $8 fixed-rate text is directory-generated; still unverified, not added as a rate."
+  },
+  {
+    "id": "lake-express-concierge-taxi",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Lake Express Concierge — Taxi",
+    "source_url": "https://lakeexpressconcierge.com/taxi-services/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Lake of the Ozarks",
+      "detail": "Site: \"Serving the Entire Lake of The Ozarks Area\"; no street published"
+    },
+    "address": null,
+    "phone": "(573) 480-8291",
+    "website": "https://lakeexpressconcierge.com/taxi-services/",
+    "email": "lakeexpressconcierge@gmail.com",
+    "hours": null,
+    "price_range": "Not published",
+    "status": "verified contact",
+    "bookability": null,
+    "tags": [
+      "Taxi 24/7/365",
+      "pet sitting",
+      "errands (concierge)",
+      "airport rides"
+    ],
+    "notes": "Markets 24/7/365 taxi; schedule ahead for guaranteed availability.",
+    "source_files": [
+      "ozarks-rides/operators/lake-express-concierge.md",
+      "ozarks-rides/catalog/starter.md"
+    ],
+    "sources": [
+      "lakeexpressconcierge.com — 2026-09-12",
+      "https://lakeexpressconcierge.com/taxi-services/ ; https://lakeexpressconcierge.com/ — 2026-09-12"
+    ],
+    "rates": "Not published",
+    "visitor_fact": "Markets 24/7/365 taxi; schedule ahead for guaranteed availability.",
+    "subcategory": "taxi 24/7 + concierge",
+    "verification_status": "updated",
+    "verification_note": "Site live; contact/services unchanged. Cleaned town wording and split broken tags. No street address published."
+  },
+  {
+    "id": "lake-ozark-casual-cab",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Lake Ozark Casual Cab",
+    "source_url": "https://www.mapquest.com/us/missouri/lake-ozark-casual-cab-303854182",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "126 Oak Ridge Dr",
+      "town": "Lake Ozark",
+      "detail": "Address conflict: Nextdoor \"Lake Ozark Casual Cabs\" page lists 1005 Jeffries Rd, Osage Beach, MO 65065; MapQuest, Yellow Pages, DexKnows and Nextdoor \"365-Cabs\" list 126 Oak Ridge Dr, Lake Ozark"
+    },
+    "address": "126 Oak Ridge Dr, Lake Ozark, MO 65049 (directories; see location.detail)",
+    "phone": "(573) 365-2227",
+    "website": "https://www.mapquest.com/us/missouri/lake-ozark-casual-cab-303854182 ; https://www.yelp.com/biz/365-cabs-lake-ozark — 2026-09-12",
+    "email": null,
+    "hours": "Conflict unresolved — business blurb: 6 AM–4 AM, 365 days (MapQuest/Golocal247/DexKnows); directory hours tables: Open 24 Hours Mon–Sun (Yellow Pages, DexKnows); Nextdoor 365-Cabs: 7:00 AM–3:00 PM. No primary source; confirm by phone.",
+    "price_range": "Not published",
+    "status": "medium — directory/Yelp based",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-rides/operators/lake-ozark-casual-cab.md",
+      "ozarks-rides/catalog/starter.md"
+    ],
+    "sources": [
+      "MapQuest / Yelp — 2026-09-12",
+      "https://www.mapquest.com/us/missouri/lake-ozark-casual-cab-303854182 ; https://www.yelp.com/biz/365-cabs-lake-ozark — 2026-09-12"
+    ],
+    "rates": "Not published",
+    "subcategory": "taxi",
+    "fleet": "Taxi company; vehicle types/capacities not published on directory blurbs.",
+    "verification_status": "updated",
+    "verification_note": "Former site lakeozarkcasualcabs.com now serves Lake Ride Pros content (canonical lakeridepros.com). Hours conflict unresolved after re-check (6 AM–4 AM vs 24 hours vs 7 AM–3 PM), kept labeled. Added directory address 126 Oak Ridge Dr; Nextdoor also lists 1005 Jeffries Rd, Osage Beach."
+  },
+  {
+    "id": "lake-ride-pros",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Lake Ride Pros",
+    "source_url": "https://www.lakeridepros.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Lake of the Ozarks",
+      "detail": "Contact page: \"Lake of the Ozarks based but Operate Statewide\"; no street published"
+    },
+    "address": null,
+    "phone": "(573) 206-9499",
+    "website": "https://www.lakeridepros.com/",
+    "email": "contactus@lakeridepros.com",
+    "hours": "24/7 service available; office Mon–Fri 8 AM–6 PM (contact page)",
+    "price_range": "Hourly: Flex $80; Elite $100; LRP Black $120 (1-hr min); Limo Bus $130 (after first 3 hrs $110); Rescue Squad $130 (after first 3 hrs $110); Luxury Sprinter $175 (after first 3 hrs $155); Pink Patrol $225 weekday / $250 weekend (then $200 / $225); Luxury Shuttle $275 (2-hr min). Larger vehicles: weekday 3-hr min, weekend (Fri–Sun) 4-hr min. Booking fees $10 (Bus/Rescue/Sprinter), $20 (Pink Patrol/Shuttle). Fuel surcharge currently 5%. 3% card fee. Point-to-point first-5-mile package: Flex $15, Elite $20, LRP Black $25; miles 6–50 $2.25/$2.50/$2.90; after 50 mi $1.85/$2.15/$2.60.",
+    "status": "verified",
+    "bookability": "Online form + phone — DRY-RUN catalog only",
+    "tags": [],
+    "notes": "Explicit Bagnell Dam Strip / nightlife bar-crawl and wedding resort shuttle marketing.",
+    "source_files": [
+      "ozarks-rides/operators/lake-ride-pros.md"
+    ],
+    "sources": [
+      "lakeridepros.com pricing + fleet + nightlife pages — 2026-09-12 / 2026-10-05"
+    ],
+    "fleet": "Flex 1–4; Elite 1–7; LRP Black Suburban ~1–6; Executive Sprinter up to 13; Limo Bus up to 14; Rescue Squad up to 14; Pink Patrol ~23; Luxury/Executive Shuttle up to 37",
+    "rates": "Hourly: Flex $80; Elite $100; LRP Black $120 (1-hr min); Limo Bus $130 (after first 3 hrs $110); Rescue Squad $130 (after first 3 hrs $110); Luxury Sprinter $175 (after first 3 hrs $155); Pink Patrol $225 weekday / $250 weekend (then $200 / $225); Luxury Shuttle $275 (2-hr min). Larger vehicles: weekday 3-hr min, weekend (Fri–Sun) 4-hr min. Booking fees $10 (Bus/Rescue/Sprinter), $20 (Pink Patrol/Shuttle). Fuel surcharge currently 5%. 3% card fee. Point-to-point first-5-mile package: Flex $15, Elite $20, LRP Black $25; miles 6–50 $2.25/$2.50/$2.90; after 50 mi $1.85/$2.15/$2.60.",
+    "service_area": "Lake of the Ozarks (Osage Beach, Lake Ozark, Camdenton, Sunrise Beach coverage)",
+    "visitor_fact": "Explicit Bagnell Dam Strip / nightlife bar-crawl and wedding resort shuttle marketing.",
+    "subcategory": "party bus / limo bus / SUV / shuttle / taxi / airport transfer",
+    "verification_status": "updated",
+    "verification_note": "Pricing page changed: point-to-point now first-5-mile packages (was first-50-mile wording in Sep notes), new 5% fuel surcharge and booking fees; updated rates text. Added published hours. No street address published."
+  },
+  {
+    "id": "magic-dragon-ride-company",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Magic Dragon Ride Company",
+    "source_url": "https://www.bestlakeattractions.com/businesses/magic-dragon-ride-company",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Camdenton",
+      "detail": "Directory lists Camdenton; no street published"
+    },
+    "address": null,
+    "phone": "(573) 286-1811",
+    "website": null,
+    "email": null,
+    "hours": "Call for current availability and advance scheduling.",
+    "price_range": "Contact for rates",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [],
+    "sources": [
+      "https://www.bestlakeattractions.com/businesses/magic-dragon-ride-company ; https://nextdoor.com/pages/lake-ozark-casual-cabs-osage-beach-mo/ (community list) — 2026-12-15"
+    ],
+    "subcategory": "taxi / private transportation / airport",
+    "verification_status": "confirmed",
+    "verification_note": "NEW 2026-12-15: land taxi/private ride operator listed by Best Lake Attractions getting-around page and a Nextdoor community list; no operator website found.",
+    "new_record": true
+  },
+  {
+    "id": "oats-transit-camden-county",
+    "category": "rides",
+    "record_type": "service",
+    "name": "OATS Transit — Camden County",
+    "source_url": "https://www.oatstransit.org/camden",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Osage Beach / Camdenton / Kaiser / Lake Ozark corridor",
+      "detail": "County schedule page; no street address published"
+    },
+    "address": null,
+    "phone": "573-449-3789 or 800-269-6287",
+    "website": "https://www.oatstransit.org/camden",
+    "email": null,
+    "hours": "Office Mon–Fri 8 AM–4 PM; in-town Osage Beach space-available ~8:30 AM–2:30 PM examples on schedule page",
+    "price_range": "$2.00 one-way; pre-fund account ($10 min); no cash on bus",
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": "Daytime ADA shared ride — not for bar crawls.",
+    "source_files": [
+      "ozarks-rides/operators/oats-transit-camden.md"
+    ],
+    "sources": [
+      "oatstransit.org/camden — 2026-09-12"
+    ],
+    "rates": "$2.00 one-way; pre-fund account ($10 min); no cash on bus",
+    "visitor_fact": "Daytime ADA shared ride — not for bar crawls.",
+    "subcategory": "public demand-response shared ride (not nightlife)",
+    "verification_status": "confirmed",
+    "verification_note": "oatstransit.org/camden live; phones, office hours, schedule and $2.00 fare unchanged. No street address published."
+  },
+  {
+    "id": "off-the-hook-short-bus-safe-shuttle",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Off the Hook Short Bus Safe Shuttle",
+    "source_url": "https://safeshuttleservice.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "14120 N. Highway 5",
+      "town": "Sunrise Beach (west lake)",
+      "detail": null
+    },
+    "address": "14120 N. Highway 5, Sunrise Beach, MO 65079",
+    "phone": "573-374-4665",
+    "website": "https://safeshuttleservice.com/",
+    "email": "safeshuttleoffthehook@gmail.com",
+    "hours": null,
+    "price_range": "Off The Hook Short Bus: 6 hour rental $600, additional hour $100; Off The Hook Limo Bus: 6 hour rental $700, additional hour $100 (rates page; may vary by destination, length, hours)",
+    "status": "verified (new 2026-10-05 expansion)",
+    "bookability": null,
+    "tags": [],
+    "notes": "West-lake based short bus for bachelor/ette, pub crawls, casino, winery trips.",
+    "source_files": [
+      "ozarks-rides/operators/off-the-hook-safe-shuttle.md"
+    ],
+    "sources": [
+      "safeshuttleservice.com — 2026-10-05"
+    ],
+    "fleet": "Short bus up to 14 passengers for one price (sound + neon); also lists an Off The Hook Limo Bus",
+    "rates": "Off The Hook Short Bus: 6 hour rental $600, additional hour $100; Off The Hook Limo Bus: 6 hour rental $700, additional hour $100 (rates page; may vary by destination, length, hours)",
+    "visitor_fact": "West-lake based short bus for bachelor/ette, pub crawls, casino, winery trips.",
+    "subcategory": "party short bus / pub crawl shuttle",
+    "verification_status": "updated",
+    "verification_note": "Site live. Rates page publishes dollar rates (previously \"not published\"); added. URL normalized to https."
+  },
+  {
+    "id": "premier-lake-ride-llc",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Premier Lake Ride LLC",
+    "source_url": "https://premierlakeride.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Camdenton",
+      "detail": "Best Lake Attractions lists Camdenton; operator site says \"Lake of the Ozarks\"; no street on operator site"
+    },
+    "address": null,
+    "phone": "Call or text (573) 480-5847",
+    "website": "https://premierlakeride.com/",
+    "email": null,
+    "hours": null,
+    "price_range": "Contact for rates",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [],
+    "sources": [
+      "https://premierlakeride.com/ ; https://www.bestlakeattractions.com/businesses/premier-lake-ride-llc — 2026-12-15"
+    ],
+    "subcategory": "private chauffeur / airport / events",
+    "verification_status": "confirmed",
+    "verification_note": "NEW 2026-12-15: private chauffeur service; operator site live (airport, weddings, couples night out). Directory lists daily 8 AM–10 PM hours (not on operator site, so hours left null).",
+    "new_record": true
+  },
+  {
+    "id": "show-me-taxi",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Show-Me Taxi",
+    "source_url": "https://www.taxyc.com/US/Eldon/203913802973439/Show-Me-Taxi",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "293 State Highway W",
+      "town": "Eldon"
+    },
+    "address": "293 State Highway W, Eldon, MO 65026",
+    "phone": "(573) 280-5511",
+    "website": "facebook.com",
+    "email": null,
+    "hours": null,
+    "price_range": "Not published",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": "Listing: locally owned, full-service taxi operated in Lake Ozark, MO; services the entire Lake area; reservations or up-to-the-minute pickups.",
+    "source_files": [],
+    "sources": [
+      "https://www.taxyc.com/US/Eldon/203913802973439/Show-Me-Taxi — 2026-12-15"
+    ],
+    "subcategory": "taxi",
+    "verification_status": "confirmed",
+    "verification_note": "NEW 2026-12-15: taxi listed on Taxyc with posts dated June 2026; address from directory listing.",
+    "new_record": true
+  },
+  {
+    "id": "transportation-by-dave",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Transportation by Dave",
+    "source_url": "https://nextdoor.com/pages/transportation-by-dave-osage-beach-mo/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Osage Beach",
+      "detail": "Nextdoor page header lists Linn Creek, MO; page is titled Osage Beach. No street published."
+    },
+    "address": null,
+    "phone": "(573) 723-2653",
+    "website": null,
+    "email": null,
+    "hours": null,
+    "price_range": "Not published",
+    "status": "medium",
+    "bookability": null,
+    "tags": [],
+    "notes": "Airport/medical/group/winery/casino/Jeff City–Columbia corridors advertised (Nextdoor business posts).",
+    "source_files": [
+      "ozarks-rides/operators/transportation-by-dave.md",
+      "ozarks-rides/catalog/starter.md"
+    ],
+    "sources": [
+      "Nextdoor public listing summary — 2026-09-12",
+      "Nextdoor page “Transportation by Dave - Osage Beach” (public listing summary via search) — 2026-09-12",
+      "https://nextdoor.com/pages/transportation-by-dave-osage-beach-mo/ — 2026-12-15"
+    ],
+    "rates": "Not published",
+    "visitor_fact": "Airport/medical/group/winery/casino/Jeff City–Columbia corridors advertised (Nextdoor business posts).",
+    "subcategory": "private car / taxi-style",
+    "verification_status": "updated",
+    "verification_note": "Added source_url (Nextdoor business page, active posts Dec 2026). Location conflict noted: Nextdoor header says Linn Creek, MO vs Osage Beach; no street published."
+  },
+  {
+    "id": "uber-and-lyft-coverage-note-not-an-operator",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Uber & Lyft coverage note (not an operator)",
+    "source_url": "https://www.uber.com/global/en/r/cities/osage-beach-mo-us/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Stronger near Osage Beach & Lake Ozark; thinner remote/west lake",
+      "detail": "Coverage note, not a business location"
+    },
+    "address": null,
+    "phone": null,
+    "website": null,
+    "email": null,
+    "hours": null,
+    "price_range": "Dynamic — not cataloged",
+    "status": "verified coverage note",
+    "bookability": "Apps only",
+    "tags": [],
+    "notes": "Official Uber city pages exist for Osage Beach & Lake Ozark; ETAs may be longer than big cities; Reserve available. Long MCI/STL/SGF hops often better as private shuttle per local guides/operators.",
+    "source_files": [
+      "ozarks-rides/operators/uber-lyft-coverage-note.md"
+    ],
+    "sources": [
+      "uber.com city pages; lakeozarksguide.com Jan 2026; milehacker LOZ getting-around — 2026-09-12",
+      "https://www.uber.com/global/en/r/cities/osage-beach-mo-us/ ; https://www.uber.com/global/en/r/cities/lake-ozark-mo-us/ ; https://lakeozarksguide.com/taxi-rideshare-lake-of-the-ozarks/ — 2026-12-15"
+    ],
+    "rates": "Dynamic — not cataloged",
+    "service_area": "Stronger near Osage Beach & Lake Ozark; thinner remote/west lake",
+    "visitor_fact": "Official Uber city pages exist for Osage Beach & Lake Ozark; ETAs may be longer than big cities; Reserve available. Long MCI/STL/SGF hops often better as private shuttle per local guides/operators.",
+    "subcategory": "rideshare coverage reality",
+    "verification_status": "updated",
+    "verification_note": "Added source_url (Uber Osage Beach city page: Uber available, pickups may be longer, Reserve up to 90 days). Lyft has a Lake Ozark driver page; rider coverage still secondary-source only."
+  },
+  {
+    "id": "ultimate-loz-limo-llc",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Ultimate LOZ Limo LLC",
+    "source_url": "https://ultimatelozlimo.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Lake Ozark area",
+      "detail": "No street address published on site"
+    },
+    "address": null,
+    "phone": "(573) 693-8044",
+    "website": "https://ultimatelozlimo.com/",
+    "email": "ride@ultimatelozlimo.com",
+    "hours": "Not published beyond service offerings.",
+    "price_range": "SUVs $125/hr + 20% gratuity; Economy bus $150/hr (3-hr min) + 20%; First Class $205/hr (3-hr min) + 20%; $75 surcharge if origin >30 mi from Lake Ozark; point-to-point $200 minimum",
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": "Published rate card + deposit — clearer than most local operators.",
+    "source_files": [
+      "ozarks-rides/operators/ultimate-loz-limo.md",
+      "ozarks-rides/catalog/starter.md"
+    ],
+    "sources": [
+      "ultimatelozlimo.com — 2026-09-12",
+      "https://ultimatelozlimo.com/ — 2026-09-12"
+    ],
+    "fleet": "Mercedes GLS 550 up to 7; Cadillac Escalade up to 7; Economy Chevy limo bus up to 10; First Class Mercedes limo bus up to 10",
+    "rates": "SUVs $125/hr + 20% gratuity; Economy bus $150/hr (3-hr min) + 20%; First Class $205/hr (3-hr min) + 20%; $75 surcharge if origin >30 mi from Lake Ozark; point-to-point $200 minimum",
+    "deposit": "25% non-refundable at booking",
+    "visitor_fact": "Published rate card + deposit — clearer than most local operators.",
+    "subcategory": "luxury SUV / limo bus",
+    "verification_status": "confirmed",
+    "verification_note": "Site live; fleet, rates, $75 surcharge, $200 point-to-point minimum and 25% deposit unchanged. No street address published."
+  },
+  {
+    "id": "you-drink-i-drive",
+    "category": "rides",
+    "record_type": "service",
+    "name": "You Drink I Drive",
+    "source_url": "https://youdrinkilldrive.com/",
+    "last_checked": "2026-09-12",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Lake of the Ozarks (Osage Beach, Lake Ozark, Camdenton, Sunrise Beach)",
+      "detail": null
+    },
+    "address": null,
+    "phone": "(573) 355-4849",
+    "website": "https://youdrinkilldrive.com/",
+    "email": null,
+    "hours": "“Always available” per taxi page",
+    "price_range": "Not published — quote-only",
+    "status": "verified contact; thin rates",
+    "bookability": null,
+    "tags": [],
+    "notes": "Designated-driver option uses *your* vehicle.",
+    "source_files": [
+      "ozarks-rides/operators/you-drink-i-drive.md"
+    ],
+    "sources": [
+      "youdrinkilldrive.com — 2026-09-12"
+    ],
+    "fleet": "Party buses advertised; capacities not published",
+    "rates": "Not published — quote-only",
+    "visitor_fact": "Designated-driver option uses *your* vehicle.",
+    "subcategory": "party bus / taxi / designated driver / airport shuttle",
+    "verification_status": "unconfirmed",
+    "verification_note": "youdrinkilldrive.com redirects to hosting \"Account Suspended\" page (checked twice). Not confirmed closed: Best Lake Attractions still lists it with (573) 355-4849. Old last_checked kept."
+  },
+  {
+    "id": "zee-s-limo-service-zee-lake-auto-rentals",
+    "category": "rides",
+    "record_type": "service",
+    "name": "Zee's Limo Service / Zee Lake Auto Rentals",
+    "source_url": "https://zexpressbusandlimo.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Lake Ozark",
+      "detail": "Site lists \"Lake Ozark, Mo 65049\"; no street published"
+    },
+    "address": null,
+    "phone": "Text (618) 973-6629; also (573) 365-2366",
+    "website": "https://zexpressbusandlimo.com/",
+    "email": null,
+    "hours": null,
+    "price_range": "Not published on live homepage",
+    "status": "thin — needs phone",
+    "bookability": null,
+    "tags": [],
+    "notes": "Long-local limo/transport claim; quote-only.",
+    "source_files": [
+      "ozarks-rides/operators/zees-limo.md",
+      "ozarks-rides/catalog/starter.md"
+    ],
+    "sources": [
+      "zexpressbusandlimo.com; FunLake — 2026-09-12",
+      "https://zexpressbusandlimo.com/ ; FunLake directory listing for Zee Lake Auto, Bus & Limo — 2026-09-12"
+    ],
+    "rates": "Not published on live homepage",
+    "visitor_fact": "Long-local limo/transport claim; quote-only.",
+    "subcategory": "limo / bus / auto rental",
+    "verification_status": "confirmed",
+    "verification_note": "Site live; phones and Lake Ozark location unchanged; rates still not published. No street address published."
+  }
+]
