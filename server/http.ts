@@ -69,12 +69,46 @@ export function authorizeAdmin(request: Request, configured: string | null): Res
   return null;
 }
 
-function cors(response: Response): Response {
+const PAGES_ORIGIN = "https://ozmoloto.github.io";
+
+function isPublicReadOrPlan(pathname: string, method: string): boolean {
+  if (pathname === "/v1/plan" && (method === "POST" || method === "OPTIONS")) return true;
+  if (method !== "GET" && method !== "HEAD" && method !== "OPTIONS") return false;
+  return (
+    pathname === "/v1/health" ||
+    pathname === "/v1/version" ||
+    pathname === "/v1/catalog" ||
+    pathname.startsWith("/v1/vendors/") ||
+    pathname.startsWith("/v1/offerings/")
+  );
+}
+
+function cors(request: Request, response: Response): Response {
+  const origin = request.headers.get("origin");
+  if (!origin) return response;
+  let sameOrigin = "";
+  try {
+    sameOrigin = new URL(request.url).origin;
+  } catch {
+    return response;
+  }
+  const pathname = new URL(request.url).pathname;
+  const same = origin === sameOrigin;
+  const pages = origin === PAGES_ORIGIN && !pathname.startsWith("/admin") && isPublicReadOrPlan(pathname, request.method);
+  if (!same && !pages) return response;
   const headers = new Headers(response.headers);
-  headers.set("access-control-allow-origin", "*");
+  headers.set("access-control-allow-origin", origin);
   headers.set("access-control-allow-methods", "GET, POST, OPTIONS");
   headers.set("access-control-allow-headers", "content-type, authorization, x-admin-token");
+  headers.set("vary", "Origin");
   return new Response(response.body, { status: response.status, headers });
+}
+
+function planText(body: unknown): string {
+  if (!isRecord(body)) return "";
+  if (typeof body.text === "string") return body.text;
+  if (typeof body.request === "string") return body.request;
+  return "";
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {
@@ -135,16 +169,17 @@ export async function handleRequest(ctx: AppContext, request: Request): Promise<
   const url = new URL(request.url);
   const pathname = url.pathname;
   if (request.method === "OPTIONS" && (pathname.startsWith("/v1") || pathname.startsWith("/admin"))) {
-    return cors(new Response(null, { status: 204 }));
+    return cors(request, new Response(null, { status: 204 }));
   }
   try {
     if (pathname === "/v1/health" && request.method === "GET") {
       await ctx.db.query("SELECT 1 AS ok");
       const tally = await counts(ctx.db);
-      return cors(json({ ok: true, database: "up", api: API_VERSION, ...tally }));
+      return cors(request, json({ ok: true, database: "up", api: API_VERSION, ...tally }));
     }
     if (pathname === "/v1/version" && request.method === "GET") {
       return cors(
+        request,
         json({
           api: API_VERSION,
           name: "ozark-app",
@@ -175,6 +210,7 @@ export async function handleRequest(ctx: AppContext, request: Request): Promise<
         });
       }
       return cors(
+        request,
         json({
           asOf: new Date().toISOString(),
           vendors: [...vendors.values()],
@@ -186,9 +222,10 @@ export async function handleRequest(ctx: AppContext, request: Request): Promise<
     if (vendorMatch && request.method === "GET") {
       const id = decodeURIComponent(vendorMatch[1] ?? "");
       const found = findCatalogOffering(ctx.offerings, id);
-      if (!found) return cors(json({ error: "Not found" }, 404));
+      if (!found) return cors(request, json({ error: "Not found" }, 404));
       const rows = ctx.offerings.filter((row) => row.vendorId === found.offering.vendorId);
       return cors(
+        request,
         json({
           vendorId: found.offering.vendorId,
           redirected_from: found.redirectedFrom,
@@ -201,8 +238,9 @@ export async function handleRequest(ctx: AppContext, request: Request): Promise<
     if (offeringMatch && request.method === "GET") {
       const id = decodeURIComponent(offeringMatch[1] ?? "");
       const found = findCatalogOffering(ctx.offerings, id);
-      if (!found) return cors(json({ error: "Not found" }, 404));
+      if (!found) return cors(request, json({ error: "Not found" }, 404));
       return cors(
+        request,
         json({
           ...offeringJson(found.offering),
           redirected_from: found.redirectedFrom,
@@ -212,16 +250,17 @@ export async function handleRequest(ctx: AppContext, request: Request): Promise<
     }
     if (pathname === "/v1/plan" && request.method === "POST") {
       const body = (await request.json()) as unknown;
-      if (!isRecord(body) || typeof body.text !== "string" || body.text.trim() === "") {
-        return cors(json({ error: "text is required" }, 400));
+      const text = planText(body);
+      if (!isRecord(body) || text.trim() === "") {
+        return cors(request, json({ error: "text is required" }, 400));
       }
-      if (body.text.length > 2000) return cors(json({ error: "text is too long" }, 400));
+      if (text.length > 2000) return cors(request, json({ error: "text is too long" }, 400));
       const party = partyFrom(body.party);
       const dates = Array.isArray(body.dates)
         ? body.dates.filter((date): date is string => typeof date === "string" && date.length < 40).slice(0, 14)
         : undefined;
-      const result = planFromCatalog(body.text, ctx.offerings, party, dates);
-      return cors(json(result));
+      const result = planFromCatalog(text, ctx.offerings, party, dates);
+      return cors(request, json(result));
     }
     if (pathname === "/admin/export" && request.method === "GET") {
       const denied = authorizeAdmin(request, ctx.adminToken);
@@ -247,6 +286,6 @@ export async function handleRequest(ctx: AppContext, request: Request): Promise<
     const status = /must be|needs|required|too long/.test(message) ? 400 : 500;
     if (status === 500) console.error(error);
     const response = json({ error: status === 400 ? message : "The server hit a problem." }, status);
-    return pathname.startsWith("/v1") ? cors(response) : response;
+    return pathname.startsWith("/v1") ? cors(request, response) : response;
   }
 }

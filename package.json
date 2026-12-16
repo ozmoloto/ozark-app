@@ -4,11 +4,12 @@
   "version": "0.1.0",
   "type": "module",
   "engines": {
-    "node": ">=20"
+    "node": "22.x"
   },
   "scripts": {
     "dev": "vite --host 127.0.0.1",
-    "build": "tsc --noEmit && vite build",
+    "build": "NITRO=1 VITE_BASE=/ tsc --noEmit && NITRO=1 VITE_BASE=/ vite build",
+    "build:pages": "VITE_BASE=/ozark-app/ tsc --noEmit && VITE_BASE=/ozark-app/ vite build",
     "build:host": "VITE_BASE=/ tsc --noEmit && VITE_BASE=/ vite build",
     "preview": "vite preview --host 127.0.0.1 --strictPort",
     "prestart": "npm run build:host",
@@ -17,6 +18,7 @@
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.3.14",
+    "nitro": "^3.0.261211-rc",
     "pg": "^8.16.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

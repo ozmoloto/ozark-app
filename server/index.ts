@@ -4,6 +4,7 @@ import { createServer } from "node:http";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { bodyLimitFor, readLimitedBody } from "./bodyLimit";
+import { requestUrl } from "./requestUrl";
 import { migrate, openDatabase } from "./db";
 import { handleRequest, refreshCatalog, type AppContext } from "./http";
 import { seedIfEmpty } from "./store";
@@ -52,8 +53,7 @@ export async function buildContext(databaseUrl = process.env.DATABASE_URL): Prom
 const port = Number(process.env.PORT ?? 8787);
 const ctx = await buildContext();
 const server = createServer(async (req, res) => {
-  const host = req.headers.host ?? `127.0.0.1:${port}`;
-  const url = `http://${host}${req.url ?? "/"}`;
+  const url = requestUrl(req.url ?? "/");
   const limited = await readLimitedBody(req, bodyLimitFor(req.method ?? "GET", req.url ?? "/"));
   if (!limited.ok) {
     const payload = JSON.stringify({ error: "Request is too large" });

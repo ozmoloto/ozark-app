@@ -158,13 +158,17 @@ export async function replaceSeed(db: Db, seed: Seed): Promise<void> {
 }
 
 export async function seedIfEmpty(db: Db, root: string): Promise<{ seeded: boolean; vendors: number; offerings: number }> {
+  return seedIfEmptySeed(db, () => buildSeed(root));
+}
+
+export async function seedIfEmptySeed(db: Db, load: () => Seed): Promise<{ seeded: boolean; vendors: number; offerings: number }> {
   const existing = await db.query<{ count: string }>("SELECT count(*)::text AS count FROM vendors");
   const count = Number(existing[0]?.count ?? 0);
   if (count > 0) {
     const offers = await db.query<{ count: string }>("SELECT count(*)::text AS count FROM offerings");
     return { seeded: false, vendors: count, offerings: Number(offers[0]?.count ?? 0) };
   }
-  const seed = buildSeed(root);
+  const seed = load();
   await replaceSeed(db, seed);
   return { seeded: true, vendors: seed.vendors.length, offerings: seed.offerings.length };
 }

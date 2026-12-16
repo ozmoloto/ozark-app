@@ -15,7 +15,7 @@ export function bodyLimitFor(method: string, url: string): number {
   return DEFAULT_BODY_BYTES;
 }
 
-export type BodyRead = { ok: true; body: Buffer } | { ok: false; status: 413 };
+export type BodyRead = { ok: true; body: Buffer } | { ok: false; status: 400 | 413 };
 
 /**
  * Stop once the route's byte cap is passed. The extra bytes are not kept,
@@ -33,14 +33,54 @@ export async function readLimitedBody(req: IncomingMessage, limit: number): Prom
   }
   const chunks: Buffer[] = [];
   let total = 0;
-  for await (const chunk of req) {
-    const buf = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk);
-    if (total + buf.length > limit) {
-      req.destroy();
-      return { ok: false, status: 413 };
+  try {
+    for await (const chunk of req) {
+      const buf = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk);
+      if (total + buf.length > limit) {
+        req.destroy();
+        return { ok: false, status: 413 };
+      }
+      chunks.push(buf);
+      total += buf.length;
     }
-    chunks.push(buf);
-    total += buf.length;
+  } catch {
+    try {
+      req.destroy();
+    } catch {
+      // The stream is already closed.
+    }
+    return { ok: false, status: 400 };
+  }
+  return { ok: true, body: Buffer.concat(chunks) };
+}
+
+/** The same cap for a Web Request, including a stream that errors before it ends. */
+export async function readLimitedWebBody(request: Request, limit: number): Promise<BodyRead> {
+  if (limit <= 0 || request.body === null) return { ok: true, body: Buffer.alloc(0) };
+  const declared = headerNumber(request.headers.get("content-length") ?? undefined);
+  if (declared !== null && declared > limit) return { ok: false, status: 413 };
+  const reader = request.body.getReader();
+  const chunks: Buffer[] = [];
+  let total = 0;
+  try {
+    for (;;) {
+      const step = await reader.read();
+      if (step.done) break;
+      const buf = Buffer.from(step.value);
+      if (total + buf.length > limit) {
+        await reader.cancel();
+        return { ok: false, status: 413 };
+      }
+      chunks.push(buf);
+      total += buf.length;
+    }
+  } catch {
+    try {
+      await reader.cancel();
+    } catch {
+      // The stream is already closed.
+    }
+    return { ok: false, status: 400 };
   }
   return { ok: true, body: Buffer.concat(chunks) };
 }

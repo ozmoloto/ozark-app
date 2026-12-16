@@ -40,6 +40,15 @@ describe("request body limit", () => {
     expect("body" in result).toBe(false);
   });
 
+  it("returns 400 when the stream errors before it ends", async () => {
+    const req = fakeRequest({
+      chunks: [],
+      failAfter: Buffer.from("partial"),
+    });
+    const result = await readLimitedBody(req, PLAN_BODY_BYTES);
+    expect(result).toEqual({ ok: false, status: 400 });
+  });
+
   it("returns a plan-sized body that fits", async () => {
     const payload = Buffer.from(JSON.stringify({ text: "night out for 14 adults" }));
     const req = fakeRequest({ chunks: [payload] });
@@ -54,6 +63,7 @@ function fakeRequest(options: {
   headers?: Record<string, string>;
   onRead?: () => void;
   onChunk?: (chunk: Buffer) => void;
+  failAfter?: Buffer;
 }): IncomingMessage {
   const source = Readable.from(
     (async function* chunks() {
@@ -61,6 +71,10 @@ function fakeRequest(options: {
       for (const chunk of options.chunks) {
         options.onChunk?.(chunk);
         yield chunk;
+      }
+      if (options.failAfter) {
+        yield options.failAfter;
+        throw new Error("connection reset");
       }
     })(),
   );

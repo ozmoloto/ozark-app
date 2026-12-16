@@ -334,4 +334,43 @@ describe("night-out plans", () => {
     const line = body.plan.lines.find((item) => /breezes/i.test(item.name));
     expect(line?.offSeason).toBe(true);
   });
+
+  it("plans from a request field and only allows the page origin or GitHub Pages", async () => {
+    const planned = await call("/v1/plan", {
+      method: "POST",
+      headers: { "content-type": "application/json", origin: "https://evil.example" },
+      body: JSON.stringify({ request: "Night out for 14 adults by party bus" }),
+    });
+    expect(planned.status).toBe(200);
+    const plan = (await planned.json()) as { plan: { lines: unknown[] } };
+    expect(plan.plan.lines.length).toBeGreaterThan(0);
+    expect(planned.headers.get("access-control-allow-origin")).toBeNull();
+
+    const pages = await call("/v1/health", { headers: { origin: "https://ozmoloto.github.io" } });
+    expect(pages.headers.get("access-control-allow-origin")).toBe("https://ozmoloto.github.io");
+
+    const preflight = await call("/v1/plan", {
+      method: "OPTIONS",
+      headers: { origin: "https://ozmoloto.github.io", "access-control-request-method": "POST" },
+    });
+    expect(preflight.status).toBe(204);
+    expect(preflight.headers.get("access-control-allow-origin")).toBe("https://ozmoloto.github.io");
+
+    const adminPreflight = await call("/admin/export", {
+      method: "OPTIONS",
+      headers: { origin: "https://ozmoloto.github.io", "access-control-request-method": "GET" },
+    });
+    expect(adminPreflight.headers.get("access-control-allow-origin")).toBeNull();
+
+    const same = await call("/v1/health", { headers: { origin: "http://ozarks.test" } });
+    expect(same.headers.get("access-control-allow-origin")).toBe("http://ozarks.test");
+
+    const admin = await call("/admin/export", { headers: { origin: "https://ozmoloto.github.io" } });
+    expect(admin.status).toBe(401);
+    expect(admin.headers.get("access-control-allow-origin")).toBeNull();
+
+    const evilAdmin = await call("/admin/export", { headers: { origin: "https://evil.example" } });
+    expect(evilAdmin.status).toBe(401);
+    expect(evilAdmin.headers.get("access-control-allow-origin")).toBeNull();
+  });
 });

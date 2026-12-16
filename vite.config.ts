@@ -1,7 +1,29 @@
 /// <reference types="vitest/config" />
-import { defineConfig } from "vite";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { nitro } from "nitro/vite";
+import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
+import { catalogFromSeed } from "./src/catalogFromSeed";
+import { buildSeed } from "./server/hubFiles";
+
+const repoRoot = path.dirname(fileURLToPath(import.meta.url));
+
+function publicCatalogPlugin(): Plugin {
+  const virtual = "virtual:public-catalog";
+  const resolved = "\0public-catalog";
+  const source = `export default ${JSON.stringify(catalogFromSeed(buildSeed(repoRoot)))}`;
+  return {
+    name: "public-catalog",
+    resolveId(id) {
+      if (id === virtual) return resolved;
+    },
+    load(id) {
+      if (id === resolved) return source;
+    },
+  };
+}
 
 // GitHub Pages stays at /ozark-app/. The hosted app sets VITE_BASE=/.
 const base = process.env.VITE_BASE ?? "/ozark-app/";
@@ -13,6 +35,8 @@ const htmlPattern =
 export default defineConfig({
   base,
   plugins: [
+    ...(process.env.NITRO === "1" && !process.env.VITEST ? [nitro()] : []),
+    publicCatalogPlugin(),
     react(),
     ...(process.env.VITEST
       ? []
