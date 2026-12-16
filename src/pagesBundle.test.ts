@@ -32,7 +32,9 @@ describe("Pages bundle", () => {
     const bundled = files.map((file) => readFileSync(file, "utf8")).join("\n");
     expect(bundled).not.toMatch(/fetch\(\s*["'`]\/v1/);
     expect(bundled).not.toContain("Download the React DevTools");
+    expect(bundled).not.toContain("ozarks-boats/starter-catalog.json");
     expect(bundled).toContain("dog-days-bar-and-grill");
+    expect(readFileSync(path.join(outDir, "index.html"), "utf8")).toContain("/ozark-app/assets/");
 
     for (const text of PAGES_REQUESTS) {
       const result = planOffline(text, null);

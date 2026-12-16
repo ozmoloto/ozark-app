@@ -23,11 +23,11 @@ npm start
 
 `npm start` builds the site at `/` (`prestart` runs `build:host`), loads the hub files and `src/data/offerings.json` into Postgres when `DATABASE_URL` is set, or into a local database file the first time, then serves the API and that site on port 8787. `npm run dev` still runs Vite and proxies `/v1` to port 8787.
 
-`cursor-app.json` tells Grok Build this is a server app: `build` is `npm run build:host` (the front end at `/`) and `start` is `npm start` (the Node server). It does not name a static output folder, so hosting runs that server instead of publishing the GitHub Pages `dist`. `npm run build` stays the Pages bundle at `/ozark-app/`.
+Grok hosting builds this repo with `npm run build`. That command sets `VITE_BASE=/` and `NITRO=1`. Nitro is how a Vite app gets server routes on that host: `/v1` and `/admin` live in `host/routes` and run as server functions, and the page is built at `/`. `npm run build:pages` is the GitHub Pages bundle at `/ozark-app/`, and that site still plans in the browser. `npm start` still uses the local Node server.
 
 Set `VITE_API_BASE` to an absolute `http` or `https` URL when the page should call that API. The GitHub Pages build does not set it, so that site plans in the browser from the bundled hub files and does not call `/v1`. A same-origin server, the `npm start` build, still posts to its own `/v1/plan`.
 
-`GET /v1/health`, `GET /v1/version`, and `GET /v1/catalog` are public. `POST /v1/plan` is public too. It takes `{ "text", "party": { "adults", "childAges" }, "dates" }` and does not use a guest token. `GET /admin/export` and `POST /admin/import` need `Authorization: Bearer` plus the `ADMIN_TOKEN` secret. That value is not in the repo and is not in the client. Locally, the server writes a random token to `data/.admin-token` when `ADMIN_TOKEN` is unset.
+`GET /v1/health`, `GET /v1/version`, and `GET /v1/catalog` are public. `POST /v1/plan` is public too. It takes `text` or `request`, plus an optional `party` and `dates`, and does not use a guest token. `GET /admin/export` and `POST /admin/import` need `Authorization: Bearer` plus the `ADMIN_TOKEN` secret. That value is not in the repo and is not in the client. Locally, the server writes a random token to `data/.admin-token` when `ADMIN_TOKEN` is unset.
 
 On Grok hosting, set `ADMIN_TOKEN` in the Apps dashboard before the export route will return data. Until that secret is set, `GET /admin/export` and `POST /admin/import` answer 401. The nightly database copy calls `GET /admin/export` with that token. `cursor-app.json` names `ADMIN_TOKEN` as a required secret and asks hosting for Postgres.
 

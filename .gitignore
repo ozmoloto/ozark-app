@@ -1,6 +1,9 @@
 node_modules
 dist
 dist-pages-check
+.output
+.nitro
+.vercel
 dev-dist
 coverage
 .env
