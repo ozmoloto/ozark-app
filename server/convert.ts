@@ -1,5 +1,3 @@
-import { readFileSync } from "node:fs";
-import path from "node:path";
 import { offerings as appOfferings } from "../src/catalog";
 import { adultLabeledPrice, allAgesPersonPrice } from "../src/cart";
 import type { AgeTier, Category, Offering, PriceKind, RateBand, Unit } from "../src/types";
@@ -652,20 +650,6 @@ function bandFrom(offeringId: string, band: RateBand): BandRow {
   };
 }
 
-export function loadHub(root: string): HubRecord[] {
-  const records: HubRecord[] = [];
-  for (const name of HUB_FILES) {
-    const file = path.join(root, "data", "hub", `${name}.json`);
-    const parsed = JSON.parse(readFileSync(file, "utf8")) as unknown;
-    if (!Array.isArray(parsed)) throw new Error(`${name}.json is not a list`);
-    for (const record of parsed) {
-      if (!record || typeof record !== "object") continue;
-      records.push(record as HubRecord);
-    }
-  }
-  return records;
-}
-
 /** App rows the reviewed hub now owns. Old ids stay as aliases in APP_ID_ALIASES. */
 const REPLACED_BY_HUB = new Set(["paradise-restaurant", "shootout", "santa-monkey", "hot-summer-nights"]);
 
@@ -680,14 +664,14 @@ export const APP_ID_ALIASES: Record<string, string> = {
   "hot-summer-nights": "events--hot-summer-nights-finale-2026-09-11",
 };
 
-export function buildSeed(root: string, today = chicagoToday()): Seed {
+export function buildSeedFromRecords(records: readonly HubRecord[], today = chicagoToday()): Seed {
   const vendors: VendorRow[] = [];
   const offerings: OfferingRow[] = [];
   const prices: PriceRow[] = [];
   const bands: BandRow[] = [];
   const seenVendor = new Set<string>();
 
-  for (const record of loadHub(root)) {
+  for (const record of records) {
     if (!text(record.id) || !text(record.name) || !text(record.category)) continue;
     const vendor = vendorFromHub(record);
     if (seenVendor.has(vendor.id)) continue;
