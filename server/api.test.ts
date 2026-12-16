@@ -147,6 +147,83 @@ describe("night-out plans", () => {
     expect(body.plan.lines.some((line) => line.category === "nightlife" || line.category === "dining")).toBe(true);
   });
 
+  it("keeps Dog Days on a December night out with an off-season label", async () => {
+    const response = await call("/v1/plan", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ text: REQUESTS[0] }),
+    });
+    const body = (await response.json()) as {
+      plan: { lines: { name: string; offSeason?: boolean }[] };
+    };
+    const dogDays = body.plan.lines.filter((line) => /dog days/i.test(line.name));
+    expect(dogDays.length).toBeGreaterThan(0);
+    expect(dogDays.some((line) => line.offSeason)).toBe(true);
+  });
+
+  it("includes 21+ clubs for adults and omits them when the party has kids", async () => {
+    const adults = (await (
+      await call("/v1/plan", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ text: REQUESTS[0] }),
+      })
+    ).json()) as { plan: { lines: { name: string }[] } };
+    expect(adults.plan.lines.some((line) => /club gq|flirt/i.test(line.name))).toBe(true);
+    const family = (await (
+      await call("/v1/plan", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ text: REQUESTS[2] }),
+      })
+    ).json()) as { plan: { kids: number | null; lines: { name: string; offeringId: string }[] } };
+    expect(family.plan.kids).toBe(2);
+    const adultOnly = new Set(
+      ctx.offerings.filter((item) => item.keywords.some((keyword) => keyword === "optional" || keyword === "gentlemen")).map(
+        (item) => item.id,
+      ),
+    );
+    expect(adultOnly.size).toBeGreaterThan(0);
+    expect(family.plan.lines.some((line) => adultOnly.has(line.offeringId))).toBe(false);
+  });
+
+  it("charges kids a single per-person price and refuses an adult-labeled price", async () => {
+    const karts = (await (
+      await call("/v1/plan", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ text: "go-karts in December for 2 kids ages 8 to 12" }),
+      })
+    ).json()) as {
+      plan: { lines: { offeringId: string; unitPriceCents: number | null; tierNote: string | null }[] };
+      audit: { adultPriceChargedToKid: string[] };
+    };
+    expect(karts.plan.lines.find((line) => line.offeringId === "gran-rally-go-karts")).toMatchObject({
+      unitPriceCents: 1400,
+      tierNote: "Per-person price, applies to all ages per source",
+    });
+    expect(karts.audit.adultPriceChargedToKid).toEqual([]);
+    const cruise = (await (
+      await call("/v1/plan", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ text: "narrated dinner cruise for 2 adults and 1 kid age 8" }),
+      })
+    ).json()) as {
+      plan: { lines: { priceLabel?: string | null; unit?: string | null; unitPriceCents: number | null; tierNote: string | null }[] };
+      audit: { adultPriceChargedToKid: string[] };
+    };
+    const adultLabeled = cruise.plan.lines.filter(
+      (line) => line.unit === "person" && line.priceLabel != null && /\badults?\b/i.test(line.priceLabel),
+    );
+    expect(adultLabeled.length).toBeGreaterThan(0);
+    for (const line of adultLabeled) {
+      expect(line.unitPriceCents).toBeNull();
+      expect(line.tierNote).toMatch(/Quote needed for kids/);
+    }
+    expect(cruise.audit.adultPriceChargedToKid).toEqual([]);
+  });
+
   it("asks for a quote for kids and does not bill them an adult rate", async () => {
     const response = await call("/v1/plan", {
       method: "POST",

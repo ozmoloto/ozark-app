@@ -1,7 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { offerings } from "./catalog";
-import { cartTotalCents } from "./cart";
-import { EXAMPLE_BACHELORETTE, EXAMPLE_FAMILY, EXAMPLE_FISHING, EXAMPLE_NIGHT_OUT, EXAMPLE_PONTOON } from "./examples";
+import { ALL_AGES_PRICE_NOTE, cartTotalCents } from "./cart";
+import {
+  EXAMPLE_BACHELORETTE,
+  EXAMPLE_FAMILY,
+  EXAMPLE_FAMILY_NIGHT,
+  EXAMPLE_FISHING,
+  EXAMPLE_NIGHT_OUT,
+  EXAMPLE_PONTOON,
+} from "./examples";
 import { createMatcher, keywordTripMatcher, matchKeyword, parseParty, parseRequest } from "./match";
 import { repriceChildAges } from "./cart";
 import { planTrip } from "./planner/keywordPlanner";
@@ -348,6 +355,43 @@ describe("family plans", () => {
       unitPriceCents: 1400,
       offSeason: true,
     });
+  });
+});
+
+describe("owner pricing and night-out rules", () => {
+  it("keeps an off-season bar in a December night out and marks it", () => {
+    const plan = planTrip(EXAMPLE_NIGHT_OUT, offerings);
+    const backwater = plan.lines.find((item) => item.offeringId === "backwater-jacks");
+    expect(backwater).toBeTruthy();
+    expect(backwater?.offSeason).toBe(true);
+    expect(plan.offSeasonCount).toBeGreaterThan(0);
+  });
+
+  it("includes optional 21+ clubs for adults and leaves them out when kids are in the party", () => {
+    const adults = planTrip(EXAMPLE_NIGHT_OUT, offerings);
+    expect(adults.lines.some((item) => item.offeringId === "club-gq" || item.offeringId === "flirt")).toBe(true);
+    const family = planTrip(EXAMPLE_FAMILY_NIGHT, offerings);
+    expect(family.kids).toBe(2);
+    expect(family.lines.some((item) => item.offeringId === "club-gq" || item.offeringId === "flirt")).toBe(false);
+  });
+
+  it("charges kids one published per-person price and not an adult-labeled price", () => {
+    const karts = planTrip("go-karts in December for 2 kids ages 8 to 12", offerings);
+    expect(karts.lines.find((item) => item.offeringId === "gran-rally-go-karts")).toMatchObject({
+      quantity: 2,
+      unitPriceCents: 1400,
+      tierNote: ALL_AGES_PRICE_NOTE,
+    });
+    const cruise = planTrip("dinner cruise for 2 adults and 1 kid age 8", offerings);
+    expect(cruise.lines.find((item) => item.offeringId === "evening-narrated-cruise")).toMatchObject({
+      unitPriceCents: null,
+      tierNote: "Quote needed for kids. No child price is published.",
+    });
+    const hopper = planTrip("bar hop cruise for 2 adults and 1 kid age 10", offerings);
+    const line = hopper.lines.find((item) => item.offeringId === "lake-bar-hopper");
+    expect(line).toBeTruthy();
+    expect(line?.unitPriceCents).toBeNull();
+    expect(line?.tierNote).toMatch(/Quote needed for kids/);
   });
 });
 

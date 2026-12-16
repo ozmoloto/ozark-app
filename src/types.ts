@@ -98,8 +98,9 @@ export interface Offering {
   /** Page that published `capacity`. Absent when capacity is not claimed. */
   capacitySourceUrl?: string | null;
   /**
-   * The only stored price is not a child price. A party with kids must not be
-   * billed that price per child.
+   * The stored per-person price is an adult label or an age split with no child
+   * figure. A party with kids must not be billed that price per child.
+   * A single per-person price with no age split stays billable for every age.
    */
   requiresKidQuote?: boolean;
   phone?: string | null;

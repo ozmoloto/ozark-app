@@ -479,6 +479,7 @@ function pickNightVenues(pool: readonly Offering[], signals: RequestSignals, que
     if (chosen.length >= 5) break;
     chosen.push(offering);
   }
+  if ((signals.kids ?? 0) > 0) return chosen;
   const extras = [...optional].sort((left, right) => routeIndex(left) - routeIndex(right));
   for (const offering of extras) {
     if (chosen.filter((item) => hasKeyword(item, "optional")).length >= 2) break;

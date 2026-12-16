@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { offerings as appOfferings } from "../src/catalog";
+import { adultLabeledPrice, allAgesPersonPrice } from "../src/cart";
 import type { AgeTier, Category, Offering, PriceKind, RateBand, Unit } from "../src/types";
 
 export const HUB_FILES = [
@@ -515,14 +516,12 @@ function hostOf(url: string | null): string {
   }
 }
 
-function offeringFromApp(offering: Offering, taken: Set<string>): {
+function offeringFromApp(offering: Offering): {
   vendor: VendorRow;
   offering: OfferingRow;
   prices: PriceRow[];
   bands: BandRow[];
 } | null {
-  const nameKey = `${offering.category}:${coreName(offering.name)}`;
-  if (taken.has(nameKey)) return null;
   const vendorId = `app:${offering.id}`;
   const childPriced = (offering.ageTiers ?? []).some(
     (tier) => tier.name !== "adult" && (tier.priceCents !== null || tier.fractionOfAdult !== null),
@@ -578,7 +577,12 @@ function offeringFromApp(offering: Offering, taken: Set<string>): {
     capacity_source_url: offering.capacity !== undefined ? offering.sourceUrl : null,
     capacity_text: null,
     capacity_unconfirmed: (offering.category === "ride" || offering.category === "boat") && offering.capacity === undefined,
-    requires_kid_quote: offering.unit === "person" && offering.unitPriceCents !== null && !childPriced,
+    requires_kid_quote:
+      offering.unit === "person" &&
+      offering.unitPriceCents !== null &&
+      !childPriced &&
+      !allAgesPersonPrice(offering) &&
+      (adultLabeledPrice(offering.priceLabel) || (offering.ageTiers ?? []).length > 0),
     rates_kids: null,
     closed_months: offering.closedMonths,
     reopen_on: offering.reopenOn,
@@ -647,7 +651,6 @@ export function buildSeed(root: string, today = chicagoToday()): Seed {
   const offerings: OfferingRow[] = [];
   const prices: PriceRow[] = [];
   const bands: BandRow[] = [];
-  const taken = new Set<string>();
   const seenVendor = new Set<string>();
 
   for (const record of loadHub(root)) {
@@ -659,12 +662,10 @@ export function buildSeed(root: string, today = chicagoToday()): Seed {
     const offering = offeringFromHub(record, vendor, today);
     if (!offering) continue;
     offerings.push(offering);
-    const appCategory = APP_CATEGORY[record.category];
-    if (appCategory) taken.add(`${appCategory}:${coreName(record.name)}`);
   }
 
   for (const offering of appOfferings) {
-    const built = offeringFromApp(offering, taken);
+    const built = offeringFromApp(offering);
     if (!built) continue;
     if (hostOf(built.offering.source_url) === "") continue;
     vendors.push(built.vendor);

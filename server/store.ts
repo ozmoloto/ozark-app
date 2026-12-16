@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 import type { AgeTier, CartLine, Category, Offering, PriceKind, RateBand, Unit } from "../src/types";
-import { cartSummary, repriceChildAges } from "../src/cart";
+import { ALL_AGES_PRICE_NOTE, adultLabeledPrice, allAgesPersonPrice, cartSummary, KID_QUOTE_NOTE, repriceChildAges } from "../src/cart";
 import { parseRequest, requestWantsCategory } from "../src/match";
 import { groupItinerary } from "../src/planner/itinerary";
 import { planTrip, type TripPlan } from "../src/planner/keywordPlanner";
@@ -413,8 +413,11 @@ export function planFromCatalog(
 
 function annotateKids(line: CartLine): CartLine {
   if (line.tierNote || (line.tierSlices && line.tierSlices.length > 0)) return line;
+  if (line.unit === "person" && line.unitPriceCents != null && !adultLabeledPrice(line.priceLabel)) {
+    return { ...line, tierNote: ALL_AGES_PRICE_NOTE };
+  }
   if (line.unit === "person" || line.unitPriceCents == null) {
-    return { ...line, tierNote: "Quote needed for kids. No child price is published." };
+    return { ...line, tierNote: KID_QUOTE_NOTE };
   }
   return line;
 }
@@ -437,7 +440,9 @@ export function auditPlan(plan: TripPlan, catalog: readonly Offering[]): PlanRes
       const childPrice = (offering?.ageTiers ?? []).some(
         (tier) => tier.name !== "adult" && (tier.priceCents != null || tier.fractionOfAdult != null),
       );
-      if (!childPrice) adultPriceChargedToKid.push(line.offeringId);
+      const allAges = offering ? allAgesPersonPrice(offering) : line.tierNote === ALL_AGES_PRICE_NOTE;
+      const labeledAdult = adultLabeledPrice(line.priceLabel) || (offering ? adultLabeledPrice(offering.priceLabel) : false);
+      if (labeledAdult || (!childPrice && !allAges)) adultPriceChargedToKid.push(line.offeringId);
     }
     if (offering?.verificationStatus === "unconfirmed" && line.verificationStatus !== "unconfirmed") {
       unlabeledUnconfirmed.push(line.offeringId);
