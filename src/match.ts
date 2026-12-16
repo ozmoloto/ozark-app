@@ -605,7 +605,7 @@ export function matchKeyword(query: string, catalog: readonly Offering[]): Match
     let chosen: Offering[] = [];
     if (category === "nightlife" && nightOut(normalized)) {
       chosen = pickNightVenues(pool, signals, normalized);
-    } else if (ranked.length > 0) {
+    } else if (ranked.length > 0 && !(category === "dining" && nightOut(normalized) && !categoryMentioned(normalized, "dining"))) {
       const first = ranked[0]?.offering;
       if (first) {
         chosen = [first];
