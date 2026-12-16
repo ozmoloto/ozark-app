@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "alhonna-resort",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Alhonna Resort",
+    "source_url": "https://thealhonnaresort.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "677 Outer Drive",
+      "town": "Lake Ozark (Horseshoe Bend)",
+      "detail": null
+    },
+    "address": "677 Outer Drive, Lake Ozark, MO 65049",
+    "phone": "573-365-2634",
+    "website": "https://thealhonnaresort.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "verified",
+    "bookability": "thealhonnaresort.com",
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/properties/alhonna-resort.md"
+    ],
+    "sources": [
+      "thealhonnaresort.com — prior catalogs"
+    ],
+    "subcategory": "resort / marina lodging",
+    "amenities": "Lodging + marina + Blue CAT Lounge; year-round fuel framing",
+    "book_path": "thealhonnaresort.com",
+    "verification_status": "confirmed",
+    "verification_note": "Official site 2026-12-15: address 677 Outer Dr, Lake Ozark MO 65049 and phone (573) 365-2634 unchanged; open all year. last_checked was missing, now set."
+  },
+  {
+    "id": "bay-point-lakefront-condo-vrbo-example-listing",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Bay Point lakefront condo (VRBO example listing)",
+    "source_url": "https://www.vrbo.com/en-gb/p3814330vb",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "24 1/2",
+      "arm": "Osage",
+      "road": "2500 Bay Point Lane",
+      "town": "Osage Beach — Bay Point complex; MM 24½",
+      "detail": "VRBO title gives MM 24 1/2 (hub had mile_marker '24'); arm 'Osage Arm' and road from Four Seasons Property Management's Baypoint Village listing (bookings-fspmlake.escapia.com/Unit/Details/267352), a manager listing for the same complex."
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.vrbo.com/en-gb/p3814330vb — retrieved 2026-09-06. Prefer contacting Bay Point / local managers when possible vs aggregator-only.",
+    "email": null,
+    "hours": null,
+    "price_range": "VRBO showed a sample converted price (~£705 for a specific night — not usable as a USD nightly band); treat as quote via listing calendar.",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.vrbo.com/en-gb/p3814330vb — retrieved 2026-09-06. Prefer contacting Bay Point / local managers when possible vs aggregator-only."
+    ],
+    "amenities": "Complex pool; boat lift (~26 ft V-hull); OTA-only party/age/pet rules thin — confirm manager before bride booking. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `bay-point-condo`.",
+    "price_band": "VRBO showed a sample converted price (~£705 for a specific night — not usable as a USD nightly band); treat as quote via listing calendar.",
+    "verification_status": "updated",
+    "verification_note": "VRBO listing still live (OTA source; sleeps 8, 3BR). Location completed: mile_marker 24 -> 24 1/2 per listing title, arm Osage and road 2500 Bay Point Lane added from FSPM Baypoint Village listing. Not the Horseshoe Bend 'Bay Point' at 10 MM (baypointcondos.org)."
+  },
+  {
+    "id": "baymont-by-wyndham-osage-beach",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Baymont by Wyndham Osage Beach",
+    "source_url": "https://www.wyndhamhotels.com/baymont/osage-beach-missouri/baymont-inn-and-suites-osage-beach/overview",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "5887 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": null
+    },
+    "address": "5887 Osage Beach Pkwy, Osage Beach, MO 65065",
+    "phone": "+1-573-552-9183",
+    "website": "https://www.wyndhamhotels.com/baymont/osage-beach-missouri/baymont-inn-and-suites-osage-beach/overview",
+    "email": null,
+    "hours": null,
+    "price_range": "Official site uses live calendar (no static rack on overview). Google Hotels-style snapshot cited typical ~$58–$84/night for sampled dates — OTA/meta band only; verify on Wyndham.",
+    "status": "verified",
+    "bookability": "Wyndham",
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/properties/baymont-osage-beach.md",
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "Wyndham — 2026-09-06",
+      "https://www.wyndhamhotels.com/baymont/osage-beach-missouri/baymont-inn-and-suites-osage-beach/overview — retrieved 2026-09-06."
+    ],
+    "subcategory": "hotel",
+    "amenities": "Indoor + outdoor heated pools; free breakfast; fitness; guest laundry",
+    "book_path": "Wyndham",
+    "price_band": "Official site uses live calendar (no static rack on overview). Google Hotels-style snapshot cited typical ~$58–$84/night for sampled dates — OTA/meta band only; verify on Wyndham.",
+    "verification_status": "updated",
+    "verification_note": "Wyndham official page 2026-12-15: address 5887 Osage Beach Pkwy unchanged; phone was null, filled +1-573-552-9183 from official page."
+  },
+  {
+    "id": "bear-bottom-resort",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Bear Bottom Resort",
+    "source_url": "https://www.bearbottomresort.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "123 Bear Bottom Drive",
+      "town": "Sunrise Beach",
+      "detail": null
+    },
+    "address": "123 Bear Bottom Drive, Sunrise Beach, MO 65079",
+    "phone": "573-374-6905",
+    "website": "https://www.bearbottomresort.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "closed for the season (official site banner 2026-12-15: 'CLOSED FOR THE SEASON! THANK YOU FOR A GREAT 2026 SEASON! SEE YOU IN 2027!')",
+    "bookability": "bearbottomresort.com",
+    "tags": [],
+    "notes": "West-lake entertainment resort with lodging + boat-up bars.",
+    "source_files": [
+      "ozarks-stays/properties/bear-bottom-resort.md"
+    ],
+    "sources": [
+      "bearbottomresort.com — 2026-10-05"
+    ],
+    "subcategory": "resort / lodging + nightlife complex",
+    "amenities": "Resort lodging; docks/covered slips; Black Bear Restaurant + Bear Den Pub (see Nights)",
+    "book_path": "bearbottomresort.com",
+    "visitor_fact": "West-lake entertainment resort with lodging + boat-up bars.",
+    "verification_status": "updated",
+    "verification_note": "Official site: address 123 Bear Bottom Drive, Sunrise Beach and phone 573-374-6905 unchanged (live+stays phone conflict is formatting only, same number). Seasonal status added: site says closed for the season, back in 2027."
+  },
+  {
+    "id": "camden-on-the-lake-resort-and-spa",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Camden on the Lake Resort & Spa",
+    "source_url": "https://www.camdenonthelake.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "2359 Bittersweet Rd",
+      "town": "Lake Ozark (Toad Cove)",
+      "detail": null
+    },
+    "address": "2359 Bittersweet Rd, Lake Ozark, MO",
+    "phone": "573-365-5620",
+    "website": "https://www.camdenonthelake.com/",
+    "email": null,
+    "hours": null,
+    "price_range": "Official site — rate not published (book/inquiry). OTA examples: from ~$145 (Priceline), ~$200 (Varoom), Hotwire sample ~$247 + resort fee ~$18.31/night — OTA bands only.",
+    "status": "verified",
+    "bookability": "camdenonthelake.com",
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/properties/camden-on-the-lake.md",
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "camdenonthelake.com — 2026-09-06",
+      "https://www.camdenonthelake.com/studios-suites ; https://www.camdenonthelake.com/marina ; https://www.camdenonthelake.com/toad-cove-yacht-club ; Booking.com hotel page — retrieved 2026-09-06."
+    ],
+    "subcategory": "resort / suites",
+    "amenities": "Studios/suites sleep up to 6; pool + swim-up; Toad Cove marina; H. Toad's entertainment; spa",
+    "book_path": "camdenonthelake.com",
+    "dock": "Covered slips 30–72 ft (Yacht Club)",
+    "price_band": "Official site — rate not published (book/inquiry). OTA examples: from ~$145 (Priceline), ~$200 (Varoom), Hotwire sample ~$247 + resort fee ~$18.31/night — OTA bands only.",
+    "verification_status": "confirmed",
+    "verification_note": "Official site 2026-12-15: name, 2359 Bittersweet Rd, Lake Ozark, phone (573) 365-5620 unchanged. MM 7 kept from prior record; homepage did not restate it."
+  },
+  {
+    "id": "country-club-hotel-and-spa",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Regalia Hotel & Conference Center (formerly Country Club Hotel & Spa)",
+    "source_url": "https://theregaliahotel.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "250 Racquet Club Rd.",
+      "town": "Lake Ozark",
+      "detail": "Official Regalia site gives 250 Racquet Club Rd.; older 301 Carol Rd citation not seen on official site."
+    },
+    "address": "250 Racquet Club Rd., Lake Ozark, Missouri 65049",
+    "phone": "+1 573-723-3000",
+    "website": "https://theregaliahotel.com/",
+    "email": null,
+    "hours": null,
+    "price_range": "Aggregator samples from ~$68–$191+/night — unofficial; confirm directly. Official live rates not captured this pass.",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "Directory/OTA summaries (ibooked, AllPages, Zentila) — retrieved 2026-09-06. Lower confidence than #1–#15."
+    ],
+    "amenities": "Now Regalia Hotel (250 Racquet Club): swim-up bar, kiddie pool, Foxxy Sports Bar, Evolve Gym; spa/indoor pool/tennis from legacy listings stale — call 573-723-3000. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `country-club-hotel-spa-regalia`.",
+    "price_band": "Aggregator samples from ~$68–$191+/night — unofficial; confirm directly. Official live rates not captured this pass.",
+    "verification_status": "updated",
+    "verification_note": "Renamed: official site is The Regalia Hotel & Conference Center (footer still 'Country Club LLC'). source_url, address 250 Racquet Club Rd., phone +1 573-723-3000 filled from official site; location completed."
+  },
+  {
+    "id": "dogwood-hills-golf-resort",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Dogwood Hills Golf Resort",
+    "source_url": "https://www.golfmissouri.com/golfcourses/dogwood-hills-golf-resort",
+    "last_checked": "2026-09-06",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1252 State Hwy KK",
+      "town": "Osage Beach",
+      "detail": null
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.golfmissouri.com/golfcourses/dogwood-hills-golf-resort ; dogwoodhillsresort.com (referenced) — retrieved 2026-09-06.",
+    "email": null,
+    "hours": null,
+    "price_range": "Lodging rack not published on sources reviewed this pass — quote-only (573-348-1735 / 800-220-6571). *(Note: a similarly named Alabama “Dogwood Hills” cabin site has published per-person golf-cabin rates — do not confuse with this Osage Beach property.)*",
+    "status": "permanently closed (golfmissouri.com listing says 'Permanently closed'; LakeExpo Nov 2014 reported hotel closed Nov 8, 2014)",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.golfmissouri.com/golfcourses/dogwood-hills-golf-resort ; dogwoodhillsresort.com (referenced) — retrieved 2026-09-06."
+    ],
+    "amenities": "Outdoor pool + hot tub; 18-hole golf + lighted range; Mitch & Duff’s; Fairway Villas with kitchens; thin official SoT — quote by phone. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `dogwood-hills-golf-resort`.",
+    "price_band": "Lodging rack not published on sources reviewed this pass — quote-only (573-348-1735 / 800-220-6571). *(Note: a similarly named Alabama “Dogwood Hills” cabin site has published per-person golf-cabin rates — do not confuse with this Osage Beach property.)*",
+    "closed": true,
+    "verification_status": "unconfirmed",
+    "verification_note": "Permanently closed: golfmissouri.com lists it 'Permanently closed' and LakeExpo (Nov 10, 2014) reported the hotel closed Nov 8, 2014; dogwoodhillsresort.com is now an unrelated golf blog. Kept per rule, closed: true. Road/town filled from golfmissouri listing."
+  },
+  {
+    "id": "golden-horseshoe-condo-rentals",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Golden Horseshoe Condo Rentals",
+    "source_url": "https://lakeresort.com/rental-rates/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "38 Golden Drive",
+      "town": "Lake Ozark",
+      "detail": null
+    },
+    "address": "38 Golden Drive, Lake Ozark, MO 65049",
+    "phone": "573-365-2642",
+    "website": "https://lakeresort.com/rental-rates/",
+    "email": "kunger@charter.net",
+    "hours": null,
+    "price_range": "Summer 1BR $129 / 2BR $179; Fall/Spring $99/$125; Winter $85/$105; slip $30/night",
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": "Clear published rack — but poor fit for all-adult bachelor parties of 6–8.",
+    "source_files": [
+      "ozarks-stays/properties/golden-horseshoe-condos.md",
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "lakeresort.com — 2026-09-06",
+      "https://lakeresort.com/rental-rates/ — retrieved 2026-09-06."
+    ],
+    "subcategory": "condo",
+    "price_band": "Summer 1BR $129 / 2BR $179; Fall/Spring $99/$125; Winter $85/$105; slip $30/night",
+    "visitor_fact": "Clear published rack — but poor fit for all-adult bachelor parties of 6–8.",
+    "amenities": "Heated pool; Robinwood hot tub; guest slips $30/nt; full kitchen + W/D; 28+ / max 4 adults (2BR); no pets/smoking — poor all-adult-5+ fit. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `golden-horseshoe-condo-rentals`.",
+    "verification_status": "updated",
+    "verification_note": "Official rates page 2026-12-15: 2026 rates and rules unchanged (1BR $129/$99/$85/$99; 2BR $179/$125/$105/$125; 28+; 2BR max 4 adults + 2 children); address 38 Golden Drive unchanged. Phone and email were null, filled from official page."
+  },
+  {
+    "id": "holiday-inn-express-osage-beach",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Holiday Inn Express Osage Beach",
+    "source_url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/osage-beach/osbmo/hoteldetail",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "4533 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": null
+    },
+    "address": "4533 Osage Beach Pkwy, Osage Beach, MO 65065",
+    "phone": "+1-573-3020330",
+    "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/osage-beach/osbmo/hoteldetail",
+    "email": null,
+    "hours": null,
+    "price_range": "OTA samples from ~$98/night (KAYAK “cheapest” style snapshots); averages much higher in peak season — dynamic; confirm on IHG.",
+    "status": "verified",
+    "bookability": "IHG",
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/properties/holiday-inn-express-osage-beach.md",
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "IHG — 2026-09-06",
+      "https://www.ihg.com/holidayinnexpress/hotels/us/en/osage-beach/osbmo/hoteldetail ; KAYAK hotel page — retrieved 2026-09-06."
+    ],
+    "subcategory": "hotel (IHG)",
+    "amenities": "Indoor pool + fitness; free breakfast; free WiFi/parking; no marina",
+    "book_path": "IHG",
+    "price_band": "OTA samples from ~$98/night (KAYAK “cheapest” style snapshots); averages much higher in peak season — dynamic; confirm on IHG.",
+    "verification_status": "updated",
+    "verification_note": "IHG official page (curl got 403; read via web fetch) 2026-12-15: address 4533 Osage Beach Pkwy unchanged; indoor heated pool listed; min check-in age 21. Phone was null, filled +1-573-3020330."
+  },
+  {
+    "id": "inn-at-grand-glaize",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Inn at Grand Glaize",
+    "source_url": "https://innatgrandglaize.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "5142 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": null
+    },
+    "address": "5142 Osage Beach Pkwy, Osage Beach, MO 65065",
+    "phone": "(573) 348-4731",
+    "website": "https://innatgrandglaize.com/",
+    "email": null,
+    "hours": null,
+    "price_range": "Dynamic. Official site previously advertised a limited spring special (“2 nights for $149” Sun–Thu through June 30 — seasonal; may no longer apply after Jun 2026). General nightly rack — quote-only / check live rates.",
+    "status": "verified",
+    "bookability": "innatgrandglaize.com",
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/properties/inn-at-grand-glaize.md",
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "innatgrandglaize.com — 2026-09-06",
+      "https://innatgrandglaize.com/ (search synthesis + prior fetch timeout on full page) — retrieved 2026-09-06. Homepage WebFetch timed out once; core facts from search index of official site."
+    ],
+    "subcategory": "hotel / inn",
+    "amenities": "153 rooms + 4 suites; outdoor pool + tiki; indoor hot tub/sauna; dock/ramp + rentals; Stan’s Bistro; pet rooms $30",
+    "book_path": "innatgrandglaize.com",
+    "price_band": "Dynamic. Official site previously advertised a limited spring special (“2 nights for $149” Sun–Thu through June 30 — seasonal; may no longer apply after Jun 2026). General nightly rack — quote-only / check live rates.",
+    "verification_status": "updated",
+    "verification_note": "Official site 2026-12-15: address 5142 Osage Beach Pkwy unchanged; 153 guestrooms incl. 4 suites. Phone was null, filled (573) 348-4731 (also 1.800.348.4731)."
+  },
+  {
+    "id": "lands-end-resort-condo-boat-slip-pool-access-osage-beach-retreat-vacasa",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Lands End Resort condo — “Boat Slip + Pool Access: Osage Beach Retreat” (Vacasa)",
+    "source_url": "https://www.vacasa.com/unit/1024275",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Lands End Parkway",
+      "town": "Osage Beach — Lands End Resort community",
+      "detail": "Vacasa page hides exact address until booking; road from Four Seasons Property Management Lands End listing (1225 Lands End Parkway, Osage Beach; bookings-fspmlake.escapia.com/Unit/Details/286802), which places the Lands End complex at the 19-mile marker (arm not stated)."
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.vacasa.com/unit/1024275 (search extract; full unit HTML not returned by fetch provider) — retrieved 2026-09-06.",
+    "email": null,
+    "hours": null,
+    "price_range": "Quote-only on Vacasa (calendar pricing); no fixed band captured in this pass.",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.vacasa.com/unit/1024275 (search extract; full unit HTML not returned by fetch provider) — retrieved 2026-09-06."
+    ],
+    "amenities": "Lands End pools/splash pad/clubhouse/fitness; 16×40 slip (confirm inclusion); W/D + elevator; 25+; no pets / no parties. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `lands-end-vacasa`.",
+    "price_band": "Quote-only on Vacasa (calendar pricing); no fixed band captured in this pass.",
+    "verification_status": "updated",
+    "verification_note": "Vacasa listing still live (max 8 guests, sleeps 6 in beds; 25+ to rent; page footer now mentions Evolve). Location completed with road Lands End Parkway + town Osage Beach from FSPM Lands End listing."
+  },
+  {
+    "id": "margaritaville-lake-resort-lake-of-the-ozarks",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Margaritaville Lake Resort Lake of the Ozarks",
+    "source_url": "https://www.margaritavilleresortlakeoftheozarks.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "26",
+      "arm": "Grand Glaize",
+      "road": "494 Tan Tar A Drive",
+      "town": "Osage Beach",
+      "detail": null
+    },
+    "address": "494 Tan Tar A Drive, Osage Beach, MO 65065",
+    "phone": "573-348-3131",
+    "website": "https://www.margaritavilleresortlakeoftheozarks.com/",
+    "email": null,
+    "hours": null,
+    "price_range": "Dynamic; OTA samples illustrative only",
+    "status": "verified",
+    "bookability": "Official site / packages — DRY-RUN only",
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/properties/margaritaville-lake-resort.md",
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "margaritaville site FAQ/specials — 2026-09-06",
+      "https://www.margaritavilleresortlakeoftheozarks.com/guest-rooms ; https://www.margaritavilleresortlakeoftheozarks.com/faqs ; https://www.margaritavilleresortlakeoftheozarks.com/special-offers — retrieved 2026-09-06. Guest-rooms page WebFetch blocked by Cloudflare; details taken from search index + successfully fetched specials/FAQ pages."
+    ],
+    "subcategory": "resort / hotel",
+    "amenities": "~520 rooms/suites; pools; Jolly Mon water park (ticketed); Port of Indecision marina; dining/bars; Driftwood Spa; Fin City; Oaks golf; resort fee ~$20/nt",
+    "book_path": "Official site / packages — DRY-RUN only",
+    "price_band": "Dynamic; OTA samples illustrative only",
+    "dock": "Overnight guest slips $40/night (FAQ); no onsite public ramp",
+    "verification_status": "updated",
+    "verification_note": "Official site 2026-12-15: address 494 Tan Tar A Drive unchanged. Added MM 26 + Grand Glaize arm from official FAQ; phone filled 573-348-3131 (was vague). Outdoor pools closed for season, reopen May 2027."
+  },
+  {
+    "id": "millstone-marina-and-rv-resort",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Millstone Marina & RV Resort",
+    "source_url": "https://millstonemarinas.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "18096 Hwy O",
+      "town": "Gravois Mills",
+      "detail": "Official site: 'prime location at Mile Marker 7' (arm not stated)."
+    },
+    "address": "18096 Hwy O, Gravois Mills, MO 65037",
+    "phone": "573-372-6272",
+    "website": "https://millstonemarinas.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "verified",
+    "bookability": "millstonemarinas.com",
+    "tags": [],
+    "notes": "Gravois Mills RV + slip base for upper-main boaters.",
+    "source_files": [
+      "ozarks-stays/properties/millstone-rv-marina.md"
+    ],
+    "sources": [
+      "millstonemarinas.com — marina pass"
+    ],
+    "subcategory": "RV resort + marina slips",
+    "amenities": "RV sites + 206 boat slips + fuel/pump-out",
+    "book_path": "millstonemarinas.com",
+    "visitor_fact": "Gravois Mills RV + slip base for upper-main boaters.",
+    "verification_status": "updated",
+    "verification_note": "Official site 2026-12-15: address 18096 Hwy. O, Gravois Mills and phone 573-372-6272 unchanged (site name 'Millstone RV Resort and Marina'). mile_marker was null, filled '7' from official site (arm not stated). last_checked was missing, now set."
+  },
+  {
+    "id": "old-kinderhook-lodge-and-golf-resort",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Old Kinderhook Lodge & Golf Resort",
+    "source_url": "https://oldkinderhook.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "678 Old Kinderhook Dr",
+      "town": "Camdenton",
+      "detail": null
+    },
+    "address": "678 Old Kinderhook Dr, Camdenton, MO 65020",
+    "phone": "573-317-3500",
+    "website": "https://oldkinderhook.com/",
+    "email": null,
+    "hours": null,
+    "price_range": "Breakfast $199/nt Mon–Thu; Stay & Cave $229/nt (2026-09-06 capture)",
+    "status": "verified",
+    "bookability": "oldkinderhook.com/thelodge",
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/properties/old-kinderhook.md",
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "oldkinderhook.com — 2026-09-06",
+      "https://oldkinderhook.com/thelodge/ ; https://oldkinderhook.com/ — retrieved 2026-09-06."
+    ],
+    "subcategory": "resort / lodge / villas",
+    "amenities": "84 lodge rooms; villas/cottages; indoor+outdoor saltwater pools; private ramp/slips; Trophy Room; spa; Weiskopf golf; no pets (service animals OK)",
+    "book_path": "oldkinderhook.com/thelodge",
+    "verification_status": "updated",
+    "verification_note": "Official site 2026-12-15: operating year-round; site calls itself 'Old Kinderhook Resort & Golf Club'. Address and phone were null, filled 678 Old Kinderhook Dr, Camdenton and 573-317-3500; location completed."
+  },
+  {
+    "id": "papa-chubby-s-lakeside-resort",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Papa Chubby's RV Resort & Food and Booze",
+    "source_url": "https://www.papachubbys.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "9 Peace Maker Drive",
+      "town": "Sunrise Beach",
+      "detail": null
+    },
+    "address": "9 Peacemaker Drive, Sunrise Beach, MO 65079",
+    "phone": "(573) 374-8000",
+    "website": "https://www.papachubbys.com/",
+    "email": "info@papachubbys.com",
+    "hours": null,
+    "price_range": null,
+    "status": "verified (new 2026-10-05)",
+    "bookability": "papachubbys.com Book Now",
+    "tags": [],
+    "notes": "Family lakeside RV/cabin resort with on-site live-music restaurant — west lake.",
+    "source_files": [
+      "ozarks-stays/properties/papa-chubbys-lakeside.md"
+    ],
+    "sources": [
+      "papachubbys.com — 2026-10-05"
+    ],
+    "subcategory": "RV / cabins / tent + restaurant",
+    "amenities": "54 RV sites; 6 furnished cabins; tent camping; beach; restaurant with live music Thu–Sun in season; boat rentals added; marina expansion noted; year-round access claim",
+    "book_path": "papachubbys.com Book Now",
+    "visitor_fact": "Family lakeside RV/cabin resort with on-site live-music restaurant — west lake.",
+    "verification_status": "updated",
+    "verification_note": "Official site 2026-12-15 brands itself 'Papa Chubby's RV Resort & Food and Booze' (hub name was 'Papa Chubby's Lakeside Resort'); name updated. Address shown as '9 Peace Maker Drive' (spelling only). Phone/email unchanged. 54 RV sites, six cabins, tent camping."
+  },
+  {
+    "id": "rock-harbor-resort-and-motel",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Rock Harbor Resort & Motel",
+    "source_url": "https://www.rockharborresort.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "973 Rock Harbor Road",
+      "town": "Sunrise Beach",
+      "detail": null
+    },
+    "address": "973 Rock Harbor Road, Sunrise Beach, MO 65079",
+    "phone": "573-374-5586",
+    "website": "https://www.rockharborresort.com/",
+    "email": "rockharborresort@gmail.com",
+    "hours": null,
+    "price_range": null,
+    "status": "verified (new 2026-10-05)",
+    "bookability": "rockharborresort.com",
+    "tags": [],
+    "notes": "Family-run since 1973 in quiet Sunrise Beach cove near Bear Bottom / Franky & Louie’s west-side scene.",
+    "source_files": [
+      "ozarks-stays/properties/rock-harbor-resort.md"
+    ],
+    "sources": [
+      "rockharborresort.com — 2026-10-05"
+    ],
+    "subcategory": "motel / cottages / resort",
+    "amenities": "Motel units to 4BR cottages; heated pool + kiddie pool; 29 covered boat slips (daily rent, electric); concrete launch; playground; game room; laundry; pet-friendly select units; kayak/pontoon/fishing boat rentals on site",
+    "book_path": "rockharborresort.com",
+    "visitor_fact": "Family-run since 1973 in quiet Sunrise Beach cove near Bear Bottom / Franky & Louie’s west-side scene.",
+    "verification_status": "confirmed",
+    "verification_note": "Official site 2026-12-15: name, 973 Rock Harbor Road, Sunrise Beach, phone 573-374-5586, email unchanged; 29 covered slips."
+  },
+  {
+    "id": "scenic-oasis-lakedays-rentals",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Scenic Oasis (LakeDays Rentals)",
+    "source_url": "https://www.lakedays.rentals/vacation-rentals/rental/scenic-oasis/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "12",
+      "arm": null,
+      "road": "32 Scenic Circle",
+      "town": "Sunrise Beach — quiet cove (~12 MM interior per listing copy)",
+      "detail": "Road from address data embedded in the LakeDays Rentals manager page; listing says 12 MM of the main channel (main channel is not an arm, so arm left null)."
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.lakedays.rentals/vacation-rentals/rental/scenic-oasis/ — retrieved 2026-09-06.",
+    "email": null,
+    "hours": null,
+    "price_range": "Quote-only (site calendar did not return a static nightly figure without dates).",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.lakedays.rentals/vacation-rentals/rental/scenic-oasis/ — retrieved 2026-09-06."
+    ],
+    "amenities": "Private dock (boat + 2 PWC slips) + swim platform; full kitchen W/D; WiFi; 25+; no pets/smoking; hot-tub/game-room status uncertain — confirm. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `scenic-oasis`.",
+    "price_band": "Quote-only (site calendar did not return a static nightly figure without dates).",
+    "verification_status": "updated",
+    "verification_note": "Manager page 2026-12-15 live: 5BR, sleeps 20, min age 25. Location completed with road 32 Scenic Circle (embedded in manager page) + town Sunrise Beach. Host now described as 'LakeDays Rentals - Casago'."
+  },
+  {
+    "id": "shelter-cove-house-tan-tar-a-estates-vrbo-stayz-listing",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Shelter Cove house — Tan-Tar-A Estates (VRBO / Stayz listing)",
+    "source_url": "https://www.stayz.com.au/holiday-rental/p2711502vb",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "25",
+      "arm": null,
+      "road": "16 Shelter Cove",
+      "town": "Osage Beach — Tan-Tar-A Estates; ~25 MM by water; near Margaritaville",
+      "detail": "Road from Four Seasons Property Management listing for the same house (bookings-fspmlake.escapia.com/Unit/Details/267337); listing says 25 mile marker by water, arm not stated."
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.stayz.com.au/holiday-rental/p2711502vb (mirror of VRBO-style listing p2711502) — retrieved 2026-09-06.",
+    "email": null,
+    "hours": null,
+    "price_range": "Quote-only via listing calendar.",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.stayz.com.au/holiday-rental/p2711502vb (mirror of VRBO-style listing p2711502) — retrieved 2026-09-06."
+    ],
+    "amenities": "Private dock (PWC; main slip may be owner-occupied); Estates pools + Hidden Lakes 9-hole access; partial Margaritaville public amenities; confirm estate rules. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `shelter-cove`.",
+    "price_band": "Quote-only via listing calendar.",
+    "verification_status": "updated",
+    "verification_note": "Stayz listing still live (OTA; sleeps 22). Manager page FSPM Unit 267337 live and gives address 16 Shelter Cove, Osage Beach; road filled, location completed."
+  },
+  {
+    "id": "shore-house-waterfront-7br-four-seasons-property-management",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Shore House — Waterfront 7BR (Four Seasons Property Management)",
+    "source_url": "https://bookings-fspmlake.escapia.com/Unit/Details/267326",
+    "last_checked": "2026-09-06",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Sunrise Beach — 100 Allies Alley Dr; ~36-mile marker",
+      "detail": null
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://bookings-fspmlake.escapia.com/Unit/Details/267326 — retrieved 2026-09-06.",
+    "email": null,
+    "hours": null,
+    "price_range": "Quote-only (Escapia calendar — select dates for rate).",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "https://bookings-fspmlake.escapia.com/Unit/Details/267326 — retrieved 2026-09-06."
+    ],
+    "amenities": "Large dock (lift + slips + swim dock/slide); dual kitchens; game space; cameras; parking tight; min age not printed — confirm FSPM. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `shore-house`.",
+    "price_band": "Quote-only (Escapia calendar — select dates for rate).",
+    "verification_status": "unconfirmed",
+    "verification_note": "Manager page bookings-fspmlake.escapia.com/Unit/Details/267326 returns HTTP 500 server error (curl twice, web fetch failed), and unit 267326 is not among the 44 units on the FSPM Escapia listing pages. May be delisted; not confirmed closed. Location left as recorded (Sunrise Beach, 100 Allies Alley Dr)."
+  },
+  {
+    "id": "tan-tar-a-estates-houses-via-margaritaville",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Tan-Tar-A Estates Houses (via Margaritaville)",
+    "source_url": "https://www.margaritavilleresortlakeoftheozarks.com/tan-tar-a-estates",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "494 Tan Tar A Drive",
+      "town": "Osage Beach — Tan Tar A Drive / Margaritaville complex",
+      "detail": "Address printed on the official Tan-Tar-A Estates pages is the resort address 494 Tan Tar A Drive, Osage Beach."
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.margaritavilleresortlakeoftheozarks.com/special-offers — retrieved 2026-09-06.",
+    "email": null,
+    "hours": null,
+    "price_range": "Rate not published as a fixed band on official specials page; OTA aggregators show sample bands roughly mid-$100s–$200s+ (date-dependent) — quote via resort.",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.margaritavilleresortlakeoftheozarks.com/special-offers — retrieved 2026-09-06."
+    ],
+    "amenities": "Share Margaritaville resort amenities via shuttle (pools, marina, dining, spa, golf, Fin City). Houses: full kitchen + private outdoor space; docks/laundry/parking not published per-house on estates page. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `tan-tar-a-estates-houses`.",
+    "price_band": "Rate not published as a fixed band on official specials page; OTA aggregators show sample bands roughly mid-$100s–$200s+ (date-dependent) — quote via resort.",
+    "verification_status": "updated",
+    "verification_note": "Official Tan-Tar-A Estates pages live 2026-12-15 (30+ residential-style units; 2-5 bedroom standalone houses; 4-5BR by phone 1-800-826-8272). source_url moved from /special-offers to the Estates page; road filled from address on official page; location completed."
+  },
+  {
+    "id": "the-knolls-resort-condo-cluster",
+    "category": "stays",
+    "record_type": "place",
+    "name": "The Knolls Resort (condo cluster)",
+    "source_url": "https://www.yourlakevacation.com/search-by-complex/knolls-resort-rentals/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "22",
+      "arm": null,
+      "road": "5940 Baydy Peak Road",
+      "town": "Osage Beach",
+      "detail": "MM 22 - Main Channel per Your Lake Vacation unit pages."
+    },
+    "address": "5940 Baydy Peak Rd area; MM 22",
+    "phone": null,
+    "website": "https://www.yourlakevacation.com/search-by-complex/knolls-resort-rentals/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "verified cluster (sample units in starter)",
+    "bookability": "yourlakevacation.com / managers — confirm HOA party rules",
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/properties/the-knolls-cluster.md"
+    ],
+    "sources": [
+      "stays starter 2026-09-06"
+    ],
+    "subcategory": "condo resort cluster",
+    "amenities": "Indoor/outdoor pools, hot tub/sauna/steam, fitness, tennis, boat launch; slips rentable or included on some units",
+    "book_path": "yourlakevacation.com / managers — confirm HOA party rules",
+    "verification_status": "updated",
+    "verification_note": "source_url was missing; filled with Your Lake Vacation's Knolls complex page. Road normalized to 5940 Baydy Peak Road (manager unit data) and MM 22 added."
+  },
+  {
+    "id": "the-knolls-resort-knolls-0311-your-lake-vacation",
+    "category": "stays",
+    "record_type": "place",
+    "name": "The Knolls Resort — Knolls 0311 (Your Lake Vacation)",
+    "source_url": "https://www.yourlakevacation.com/vacation-rentals/rental/knolls_0311/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "22",
+      "arm": null,
+      "road": "5940 Baydy Peak Rd.",
+      "town": "Osage Beach — The Knolls, 5940 Baydy Peak Rd; MM 22 main channel",
+      "detail": "Road from address data embedded in the manager page; MM '22 MM - Main Channel' (main channel is not an arm)."
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.yourlakevacation.com/vacation-rentals/rental/knolls_0311/ ; https://www.findrentals.com/your-lake/p161797 — retrieved 2026-09-06.",
+    "email": null,
+    "hours": null,
+    "price_range": "Third-party listing “from $175/night” (FindRentals / Your Lake Vacation network); confirm on manager site — band from listing, not a locked rack.",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.yourlakevacation.com/vacation-rentals/rental/knolls_0311/ ; https://www.findrentals.com/your-lake/p161797 — retrieved 2026-09-06."
+    ],
+    "amenities": "Complex: indoor/outdoor pools, hot tub/sauna/steam, fitness, tennis, boat launch; unit W/D + kitchen; slip rentable; confirm party/HOA rules. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `the-knolls`.",
+    "price_band": "Third-party listing “from $175/night” (FindRentals / Your Lake Vacation network); confirm on manager site — band from listing, not a locked rack.",
+    "verification_status": "updated",
+    "verification_note": "Manager page live: 3BR/3BA, Sleeps 8 (description text says 'up to 7 guests' - internal conflict, not resolved). Road filled from embedded address; location completed."
+  },
+  {
+    "id": "the-knolls-resort-knolls-0424-your-lake-vacation-network",
+    "category": "stays",
+    "record_type": "place",
+    "name": "The Knolls Resort — Knolls 0424 (Your Lake Vacation network)",
+    "source_url": "https://www.yourlakevacation.com/vacation-rentals/rental/knolls_0424/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "22",
+      "arm": null,
+      "road": "5940 Baydy Peak Road",
+      "town": "Osage Beach — The Knolls; MM 22; waterfront",
+      "detail": "Address '5940 Baydy Peak Road Unit 424'; MM '22 MM - Main Channel'."
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.findrentals.com/your-lake/p142193 — retrieved 2026-09-06.",
+    "email": null,
+    "hours": null,
+    "price_range": "Listing “from $155/night” — confirm live.",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.findrentals.com/your-lake/p142193 — retrieved 2026-09-06."
+    ],
+    "amenities": "Same Knolls complex amenities; 10×24 slip included per listing; confirm party/noise rules. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `the-knolls`.",
+    "price_band": "Listing “from $155/night” — confirm live.",
+    "verification_status": "updated",
+    "verification_note": "Manager page yourlakevacation.com/vacation-rentals/rental/knolls_0424/ live: 3BR, sleeps 8. source_url moved from findrentals.com network page to manager page; road filled; location completed."
+  },
+  {
+    "id": "the-knolls-resort-knolls-0913-your-lake-vacation-network",
+    "category": "stays",
+    "record_type": "place",
+    "name": "The Knolls Resort — Knolls 0913 (Your Lake Vacation network)",
+    "source_url": "https://www.yourlakevacation.com/vacation-rentals/rental/knolls_0913/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "22",
+      "arm": null,
+      "road": "5940 Baydy Peak Road",
+      "town": "Osage Beach — The Knolls; MM 22; waterfront",
+      "detail": "MM '22 MM - Main Channel'."
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.findrentals.com/your-lake/p140512 — retrieved 2026-09-06.",
+    "email": null,
+    "hours": null,
+    "price_range": "Listing “from $125/night” — confirm live.",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.findrentals.com/your-lake/p140512 — retrieved 2026-09-06."
+    ],
+    "amenities": "Same Knolls complex amenities; slip available for rent; sleeps 6 condo footprint. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `the-knolls`.",
+    "price_band": "Listing “from $125/night” — confirm live.",
+    "verification_status": "updated",
+    "verification_note": "Manager page yourlakevacation.com/vacation-rentals/rental/knolls_0913/ live: 2BR, sleeps 6 (max occupancy 6). source_url moved from findrentals.com network page to manager page; road filled; location completed."
+  },
+  {
+    "id": "the-lake-house-inn",
+    "category": "stays",
+    "record_type": "place",
+    "name": "The Lake House Inn",
+    "source_url": "https://www.lhimotel.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "245 S. Main Street",
+      "town": "Laurie",
+      "detail": null
+    },
+    "address": "245 S. Main Street, Laurie, MO 65038",
+    "phone": "573-303-0003",
+    "website": "https://www.lhimotel.com/",
+    "email": "awglenninc@gmail.com / manager@lhimotel.com",
+    "hours": null,
+    "price_range": null,
+    "status": "verified (new 2026-10-05)",
+    "bookability": "lhimotel.com",
+    "tags": [],
+    "notes": "West-lake Hwy 5 motel after major 2025 renovation — Laurie/Gravois corridor base.",
+    "source_files": [
+      "ozarks-stays/properties/lake-house-inn-laurie.md"
+    ],
+    "sources": [
+      "lhimotel.com/about — 2026-10-05"
+    ],
+    "subcategory": "boutique motel",
+    "amenities": "Renovated rooms (new ownership since Mar 2025); WiFi; cable; self check-in codes; outdoor picnic/nature area/fire pit; pet friendly; no smoking indoors",
+    "book_path": "lhimotel.com",
+    "visitor_fact": "West-lake Hwy 5 motel after major 2025 renovation — Laurie/Gravois corridor base.",
+    "verification_status": "confirmed",
+    "verification_note": "Official site 2026-12-15: name, 245 S. Main Street, Laurie, phone 573-303-0003 unchanged. Winter special Nov-Mar weekly $350 advertised."
+  },
+  {
+    "id": "the-lodge-of-four-seasons",
+    "category": "stays",
+    "record_type": "place",
+    "name": "The Lodge of Four Seasons",
+    "source_url": "https://4seasonsresort.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "315 Four Seasons Drive",
+      "town": "Lake Ozark / Village of Four Seasons",
+      "detail": null
+    },
+    "address": "315 Four Seasons Drive, Lake Ozark, MO 65049",
+    "phone": "888-265-5500",
+    "website": "https://4seasonsresort.com/",
+    "email": null,
+    "hours": null,
+    "price_range": "Official rooms page — rate not published (call 888-265-5500). OTA samples vary widely (~$85–$240+ depending on date/source) — label uncertainty; use official booking for true rate.",
+    "status": "verified",
+    "bookability": "4seasonsresort.com/rooms-suites",
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/properties/lodge-of-four-seasons.md",
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "4seasonsresort.com — 2026-09-06",
+      "https://4seasonsresort.com/rooms-suites/ — retrieved 2026-09-06. (Official page lists both 354 and 356 rooms in different blocks — sources disagree slightly on inventory count.)"
+    ],
+    "subcategory": "resort / hotel",
+    "amenities": "~354–356 rooms; Avila 2BR suites; 4 pools; marina; Spa Kyoto; golf; Cordoba theatre; resort fee $21/nt",
+    "book_path": "4seasonsresort.com/rooms-suites",
+    "price_band": "Official rooms page — rate not published (call 888-265-5500). OTA samples vary widely (~$85–$240+ depending on date/source) — label uncertainty; use official booking for true rate.",
+    "verification_status": "confirmed",
+    "verification_note": "Official site 2026-12-15: 315 Four Seasons Drive, Lake Ozark; reservations 888-265-5500; 354 rooms and suites. Unchanged."
+  },
+  {
+    "id": "val-e-vue-resort",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Val-E-Vue Resort",
+    "source_url": "https://www.val-e-vueresort.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1629 Resorts Road",
+      "town": "Camdenton (Big Niangua / Montego Bay corridor)",
+      "detail": null
+    },
+    "address": "1629 Resorts Road, Camdenton, MO 65020",
+    "phone": "573-873-5068",
+    "website": "https://www.val-e-vueresort.com/",
+    "email": "info@val-e-vueresort.com",
+    "hours": null,
+    "price_range": "Not published as static rack — calendar quote",
+    "status": "verified (new 2026-10-05)",
+    "bookability": "val-e-vueresort.com calendar — DRY-RUN only",
+    "tags": [],
+    "notes": "Quiet Niangua family resort next to Montego Bay marina rentals.",
+    "source_files": [
+      "ozarks-stays/properties/val-e-vue-resort.md"
+    ],
+    "sources": [
+      "val-e-vueresort.com — 2026-10-05"
+    ],
+    "subcategory": "cabins / condos / lakeside home",
+    "amenities": "Steps to water; swim dock; fishing dock; full kitchens; WiFi; charcoal grills; adjacent Montego Bay Marina rentals/fuel/gas dock snacks",
+    "book_path": "val-e-vueresort.com calendar — DRY-RUN only",
+    "price_band": "Not published as static rack — calendar quote",
+    "visitor_fact": "Quiet Niangua family resort next to Montego Bay marina rentals.",
+    "inventory": "6 cabins + 6 condo units + 4BR / 3BA ~2500 sq ft lake house",
+    "verification_status": "confirmed",
+    "verification_note": "Official site 2026-12-15: 1629 Resorts Road, Camdenton, phone 573-873-5068 unchanged; 6 cabins + 6 condo units + lake home."
+  },
+  {
+    "id": "waterside-one-lakefront-penthouse-vrbo-example",
+    "category": "stays",
+    "record_type": "place",
+    "name": "Waterside One lakefront penthouse (VRBO example)",
+    "source_url": "https://www.vrbo.com/en-gb/p2907242vb",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "4910 World Mark Dr",
+      "town": "Osage Beach — Waterside One (small ~20-unit complex, central Osage Beach)",
+      "detail": "Road from Waterside One Condos association contact page (watersideonecoa.com/contact-us/); some MLS listings spell it 'Worldmark Ln'."
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.vrbo.com/en-gb/p2907242vb — retrieved 2026-09-06.",
+    "email": null,
+    "hours": null,
+    "price_range": "Aggregator sample only (foreign-currency snapshot) — quote-only via listing.",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-stays/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.vrbo.com/en-gb/p2907242vb — retrieved 2026-09-06."
+    ],
+    "amenities": "Complex pool; private boat + PWC slips; elevator; listing min age 21 (mirrors disagree 21 vs 25); no pets; smoke-free — OTA-thin. Detail: [`catalog-amenities.md`](../amenities/catalog-amenities.md) → `waterside-one`.",
+    "price_band": "Aggregator sample only (foreign-currency snapshot) — quote-only via listing.",
+    "verification_status": "updated",
+    "verification_note": "VRBO listing still live (OTA; sleeps 8). Location completed with road 4910 World Mark Dr (condo association site) + town Osage Beach."
+  }
+]

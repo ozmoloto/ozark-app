@@ -93,7 +93,7 @@ const CATEGORY_PHRASES: Record<Category, readonly string[]> = {
     "bar",
     "party",
   ],
-  ride: ["party bus", "limousine", "transport", "shuttle", "driver", "limo", "a ride"],
+  ride: ["party bus", "limousine", "transport", "shuttle", "driver", "limo", "a ride", "bus"],
   event: ["aquapalooza", "shootout", "fireworks", "festival", "concert", "car show", "cruise", "event"],
 };
 
@@ -235,6 +235,15 @@ export function parseParty(query: string): PartyCounts {
     query.match(/\b(?:kids?|children|child)\s+(\d{1,2})\s+to\s+(\d{1,2})\b/);
   let ageMin = ageMatch?.[1] ? countInRange(Number(ageMatch[1])) : null;
   let ageMax = ageMatch?.[2] ? countInRange(Number(ageMatch[2])) : null;
+  if (ageMin === null || ageMax === null) {
+    const andAges = query.match(/\b(?:ages?|aged)\s+(\d{1,2})\s+and\s+(\d{1,2})\b/);
+    const first = andAges?.[1] ? countInRange(Number(andAges[1])) : null;
+    const second = andAges?.[2] ? countInRange(Number(andAges[2])) : null;
+    if (first !== null && second !== null) {
+      ageMin = Math.min(first, second);
+      ageMax = Math.max(first, second);
+    }
+  }
   if (ageMin === null || ageMax === null) {
     const singleAge = countInRange(Number(query.match(/\bage\s+(\d{1,2})\b/)?.[1]));
     if (singleAge !== null) {
@@ -409,9 +418,14 @@ const NIGHT_ROUTE = [
   "flirt",
 ] as const;
 
+const NIGHT_NAMES = ["roxie", "santa monkey", "dog days", "backwater", "club gq", "flirt"] as const;
+
 function routeIndex(offering: Offering): number {
-  const index = NIGHT_ROUTE.indexOf(offering.id as (typeof NIGHT_ROUTE)[number]);
-  return index < 0 ? NIGHT_ROUTE.length : index;
+  const byId = NIGHT_ROUTE.findIndex((id) => offering.id === id || offering.id.endsWith(`--${id}`));
+  if (byId >= 0) return byId;
+  const name = offering.name.toLowerCase();
+  const byName = NIGHT_NAMES.findIndex((key) => name.includes(key));
+  return byName >= 0 ? byName : NIGHT_ROUTE.length;
 }
 
 function nightOut(query: string): boolean {
@@ -549,6 +563,13 @@ function categoryMentioned(query: string, category: Category): boolean {
   return CATEGORY_PHRASES[category].some((phrase) => phraseHits(query, phrase));
 }
 
+/** Nightlife stays in a night-out plan. Every other category has to be asked for. */
+export function requestWantsCategory(query: string, category: Category): boolean {
+  const normalized = normalize(query);
+  if (category === "nightlife" && nightOut(normalized)) return true;
+  return categoryMentioned(normalized, category);
+}
+
 function keywordsDisjoint(query: string, first: Offering, other: Offering): boolean {
   const covered = new Set(matchedKeywords(query, first).map((keyword) => normalize(keyword)));
   return matchedKeywords(query, other).some((keyword) => !covered.has(normalize(keyword)));
@@ -590,7 +611,7 @@ export function matchKeyword(query: string, catalog: readonly Offering[]): Match
           if (second) chosen.push(second.offering);
         }
       }
-    } else if (category === "activity" && kidOuting(normalized)) {
+    } else if (category === "activity" && kidOuting(normalized) && !nightOut(normalized)) {
       chosen = pickKidActivities(pool, signals);
     } else if (categoryMentioned(normalized, category)) {
       const generic = pickGeneric(pool, signals);

@@ -89,6 +89,22 @@ export interface Offering {
   ageTiers: AgeTier[] | null;
   capacity?: number;
   featured?: boolean;
+  /** Hub verification. Unconfirmed records stay visible. */
+  verificationStatus?: string | null;
+  lastChecked?: string | null;
+  stale?: boolean;
+  /** True when a ride or boat has no single published seat count. */
+  capacityUnconfirmed?: boolean;
+  /** Page that published `capacity`. Absent when capacity is not claimed. */
+  capacitySourceUrl?: string | null;
+  /**
+   * The only stored price is not a child price. A party with kids must not be
+   * billed that price per child.
+   */
+  requiresKidQuote?: boolean;
+  phone?: string | null;
+  hoursText?: string | null;
+  closed?: boolean;
 }
 
 export interface MatchLine {
@@ -134,4 +150,10 @@ export interface CartLine {
   tierNote: string | null;
   /** Set when the plan needs each child's age before the total can be exact. */
   agePrompt: string | null;
+  verificationStatus?: string | null;
+  lastChecked?: string | null;
+  stale?: boolean;
+  capacityUnconfirmed?: boolean;
+  phone?: string | null;
+  hoursText?: string | null;
 }

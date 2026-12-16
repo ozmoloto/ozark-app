@@ -118,6 +118,22 @@ describe("matchKeyword", () => {
     ]);
   });
 
+  it("reads two kid ages joined by and", () => {
+    expect(parseRequest("night out for 8 adults and 2 kids ages 10 and 12 with dinner first")).toMatchObject({
+      adults: 8,
+      kids: 2,
+      partySize: 10,
+      ageMin: 10,
+      ageMax: 12,
+    });
+  });
+
+  it("keeps a cave off a night out that also names kids", () => {
+    const plan = planTrip("night out for 8 adults and 2 kids ages 10 and 12 with dinner first", offerings);
+    expect(plan.lines.some((line) => line.category === "activity")).toBe(false);
+    expect(plan.lines.some((line) => line.category === "dining")).toBe(true);
+  });
+
   it("plans a bar crawl as several nightlife stops and does not add a ride", () => {
     expect(parseRequest("bar crawl on the strip for 6").partySize).toBe(6);
     const plan = planTrip("bar crawl on the strip for 6", offerings);

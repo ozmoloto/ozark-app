@@ -148,14 +148,26 @@ export function lodgingFitNote(
 }
 
 export function stopFitNote(
-  offering: Pick<Offering, "category" | "capacity" | "keywords">,
+  offering: Pick<Offering, "category" | "capacity" | "keywords" | "capacityUnconfirmed">,
   partySize: number | null | undefined,
 ): string | null {
   const lodging = lodgingFitNote(offering, partySize);
   if (lodging) return lodging;
   if (offering.category === "ride" && partySize != null) {
-    if (offering.capacity === undefined) return `Confirm it seats ${partySize}.`;
+    if (offering.capacity === undefined) {
+      return offering.capacityUnconfirmed
+        ? "Capacity unconfirmed. This plan does not claim it fits the group."
+        : `Confirm it seats ${partySize}.`;
+    }
     if (offering.capacity >= partySize) return `Seats ${offering.capacity}, which covers a group of ${partySize}.`;
+  }
+  if (
+    offering.category === "boat" &&
+    partySize != null &&
+    offering.capacity === undefined &&
+    offering.capacityUnconfirmed
+  ) {
+    return "Capacity unconfirmed. This plan does not claim it fits the group.";
   }
   if (offering.keywords.some((keyword) => keyword.trim().toLowerCase() === "optional")) {
     return "Optional 21+ stop. Cover: quote needed.";
@@ -221,7 +233,25 @@ export function toCartLines(
       line.tierNote = ages.note;
       line.agePrompt = ages.prompt;
     }
+    if (
+      offering.requiresKidQuote &&
+      (signals.kids ?? 0) > 0 &&
+      offering.unit === "person" &&
+      line.unitPriceCents != null &&
+      line.chargeMinCents == null
+    ) {
+      line.unitPriceCents = null;
+      line.priceKind = null;
+      line.priceSource = null;
+      line.tierNote = line.tierNote ?? "Quote needed for kids. No child price is published.";
+    }
     if (offering.capacity !== undefined) line.capacity = offering.capacity;
+    if (offering.verificationStatus) line.verificationStatus = offering.verificationStatus;
+    if (offering.lastChecked) line.lastChecked = offering.lastChecked;
+    if (offering.stale) line.stale = true;
+    if (offering.capacityUnconfirmed) line.capacityUnconfirmed = true;
+    if (offering.phone) line.phone = offering.phone;
+    if (offering.hoursText) line.hoursText = offering.hoursText;
     lines.push(line);
   }
   return lines;

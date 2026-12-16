@@ -18,6 +18,14 @@ Requires Node 20 or newer.
 
 ```bash
 npm install
+npm start
+```
+
+`npm start` builds the site at `/`, loads the hub files and `src/data/offerings.json` into Postgres when `DATABASE_URL` is set, or into a local database file the first time, then serves the API and that site on port 8787. `npm run dev` still runs Vite and proxies `/v1` to port 8787.
+
+`GET /v1/health`, `GET /v1/version`, and `GET /v1/catalog` are public. `POST /v1/plan` takes `{ "text", "party": { "adults", "childAges" }, "dates" }`. `GET /admin/export` and `POST /admin/import` need `Authorization: Bearer` plus the `ADMIN_TOKEN` secret. That value is not in the repo. Locally, the server writes a random token to `data/.admin-token` when `ADMIN_TOKEN` is unset.
+
+```bash
 npm run dev
 ```
 

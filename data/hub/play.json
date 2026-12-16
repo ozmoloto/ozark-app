@@ -1,0 +1,1479 @@
+[
+  {
+    "id": "adrenaline-zipline-co",
+    "category": "play",
+    "record_type": "place",
+    "name": "Adrenaline Zipline Co.",
+    "source_url": "https://www.adrenalineziplines.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1996 S Business Route 5",
+      "town": "Camdenton",
+      "detail": null
+    },
+    "address": "1996 S Business Route 5, Camdenton, MO 65020",
+    "phone": "573-525-7001",
+    "website": "https://www.adrenalineziplines.com/",
+    "email": "info@adrenalineziplines.com",
+    "hours": "Sun, Mon, Fri, Sat 9:00–5:00; Closed Tue, Wed, Thu (official homepage, checked 2026-12-15). Reservations strongly recommended; credit card required to hold spot, no cash.",
+    "price_range": "Osage-8 Canopy Tour (90 min, ages 4+): Adult (13+) $89.95; Child (12 & under) $79.95",
+    "status": "verified contact/hours/address",
+    "bookability": "Official site booking — DRY-RUN only",
+    "tags": [],
+    "notes": "Canopy zipline near Camdenton / Ha Ha Tonka corridor — land adventure without a boat. Email info@adrenalineziplines.com. Max weight 275 lb; under 16 with adult 16+; closed-toe shoes; free cancellation with 48-hr notice; tours may be cancelled/delayed for weather.",
+    "source_files": [
+      "ozarks-play/venues/adrenaline-zipline.md"
+    ],
+    "sources": [
+      "adrenalineziplines.com/faqs — 2026-10-05",
+      "https://www.adrenalineziplines.com/ - checked 2026-12-15"
+    ],
+    "subcategory": "adventure / zipline tour",
+    "rules": "Closed-toe shoes; arrive 30 min early; weight limit 275 lb; under 16 with adult 16+; rain or shine (lightning delay); late >10 min no refund/reschedule",
+    "visitor_fact": "Canopy zipline near Camdenton / Ha Ha Tonka corridor — land adventure without a boat.",
+    "verification_status": "updated",
+    "verification_note": "Hours corrected (was Mon–Sun 9–5; official homepage now lists Tue–Thu closed) and prices now official: adult $89.95 / child $79.95. Homepage says 'Now open for the 2026 season' with no winter-closure notice; the page's dated season text may be stale, so call 573-525-7001 to confirm December operation."
+  },
+  {
+    "id": "bridal-cave-and-thunder-mountain-park",
+    "category": "play",
+    "record_type": "place",
+    "name": "Bridal Cave & Thunder Mountain Park",
+    "source_url": "https://bridalcave.com/hours-rates/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "10.5",
+      "arm": "Big Niangua Arm",
+      "road": "526 Bridal Cave Rd",
+      "town": "Camdenton",
+      "detail": "526 Bridal Cave Rd, Camdenton, MO 65020; by water ~MM 10.5 Big Niangua Arm (bridalcave.blogspot.com 2016-06-16: 'on the 10.5 mile marker')"
+    },
+    "address": "526 Bridal Cave Rd, Camdenton, MO 65020; by water ~MM 10.5 Big Niangua Arm (boat docks near entrance, per Bridal Cave's own blog)",
+    "phone": "573-346-2676",
+    "website": "https://bridalcave.com/",
+    "email": null,
+    "hours": "Daily through Oct 30: 9:00am–5:00pm; daily beginning Oct 31: 9:00am–4:00pm (so 9–4 in December). Closed New Year's Day, Thanksgiving, Christmas Day. Special tours/events may differ. (Hours & Rates page and homepage agree, checked 2026-12-15)",
+    "price_range": "Guided cave: Adults (13+) $30.00; Children 5–12 $16.00; 4 & under free. Lantern Tour (adults & children) $39.95 (not rec. under 5; 7pm Sat Memorial Day–Labor Day). Black Light Adventure (adults & children) $36.00 (not rec. under 10; select dates). Season pass: Adults $35, Children 5–12 $21.",
+    "status": "verified 2026-12-15 (open year round per official site)",
+    "bookability": null,
+    "tags": [],
+    "notes": "Boat-up possible on Niangua; wedding packages also exist (Weddings domain).",
+    "source_files": [
+      "ozarks-play/venues/bridal-cave.md",
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "bridalcave.com/hours-rates — 2026-09-06",
+      "https://bridalcave.com/hours-rates/",
+      "https://bridalcave.com/hours-rates/ - checked 2026-12-15",
+      "http://bridalcave.blogspot.com/2016/06/a-calm-relaxing-day-trip-by-boat-on-big.html - 2016-06-16 (10.5 MM)"
+    ],
+    "subcategory": "cave tour",
+    "visitor_fact": "Boat-up possible on Niangua; wedding packages also exist (Weddings domain).",
+    "indoor_outdoor": "Indoor cave (~60°F) + outdoor trail",
+    "uncertainty": "Special tours/events may have different hours; call 573-346-2676. Lantern tours run Memorial Day–Labor Day Saturdays so not available in December.",
+    "verification_status": "updated",
+    "verification_note": "CONFLICT RESOLVED: homepage (earlier 9–5 through late Oct) and Hours & Rates now agree: 9–5 through Oct 30, 9–4 from Oct 31. Play MM 10 vs weddings ~10½: Bridal Cave's own blog (2016-06-16, 2017, 2019) says 10.5 MM Big Niangua Arm, so MM updated to 10.5 (bridalcave.com itself states no MM). Open year round; closed Dec 25."
+  },
+  {
+    "id": "camdenton-aquatic-center",
+    "category": "play",
+    "record_type": "place",
+    "name": "Camdenton Aquatic Center",
+    "source_url": "https://camdentoncity.com/department/park_and_recreation/aquatic_center.php",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "109 City Park Road",
+      "town": "Camdenton",
+      "detail": "109 City Park Road, Camdenton, MO 65020 (city page); RecDesk lists 139 — conflict"
+    },
+    "address": "109 City Park Road, Camdenton, MO 65020 (city page)",
+    "phone": "(573) 346-2355",
+    "website": "https://camdentoncity.com/department/park_and_recreation/aquatic_center.php",
+    "email": null,
+    "hours": "Mon–Sat 11 AM–6 PM; Sun Noon–6 PM; opens Sat before Memorial Day; opens only if air ≥70°",
+    "price_range": "Not published on fetched city page (season-pass heading present; no dollars in HTML)",
+    "status": "Seasonal: opens Saturday before Memorial Day; closed in December (season-pass/lesson prices heading on city page, no dollar amounts)",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://camdentoncity.com/department/park_and_recreation/aquatic_center.php",
+      "https://camdentoncity.com/department/park_and_recreation/aquatic_center.php - checked 2026-12-15"
+    ],
+    "subcategory": "Municipal outdoor pool / slide complex",
+    "indoor_outdoor": "Outdoor",
+    "uncertainty": "Address 109 vs 139; late-season hour cuts claimed by tourism sites not confirmed on city page for 2026.",
+    "verification_status": "updated",
+    "verification_note": "City page re-read 2026-12-15: address 109 City Park Road, hours, 70° rule unchanged; phone (573) 346-2355 added. Seasonal outdoor pool — closed in December. Admission price still not published on city page (only a 2020 news item cites $5 adult day / $100 season; too old to adopt). 109 vs RecDesk 139 conflict left as-is: city page says 109."
+  },
+  {
+    "id": "camdenton-city-park",
+    "category": "play",
+    "record_type": "place",
+    "name": "Camdenton City Park",
+    "source_url": "https://camdentoncity.com/department/park_and_recreation/city_park.php",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "City Park Road",
+      "town": "Camdenton",
+      "detail": "City Park Rd / Pam May Drive, Camdenton, MO 65020; Parks Dept 573-346-3600 (city page)"
+    },
+    "address": "City Park Rd / Pam May Drive, Camdenton, MO 65020",
+    "phone": "573-346-3600",
+    "website": "https://camdentoncity.com/department/park_and_recreation/city_park.php",
+    "email": null,
+    "hours": "Closes at sunset (shelter page); skate park facility listed 7:00 AM–8:00 PM",
+    "price_range": "$ — shelter reservations no charge per city special-use PDF",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://camdentoncity.com/department/park_and_recreation/city_park.php",
+      "https://camdentoncity.com/department/park_and_recreation/city_park.php - checked 2026-12-15"
+    ],
+    "subcategory": "Park",
+    "indoor_outdoor": "Outdoor",
+    "uncertainty": "Exact morning open time for whole park not clearly published.",
+    "verification_status": "confirmed",
+    "verification_note": "City page re-read 2026-12-15: 120-acre park (picnic, trails, aquatic center, skate park, basketball, tennis, horseshoe, disc golf, ball fields, restrooms, two reservable pavilions). Open-all-year outdoor park; seasonal facilities (aquatic center, tennis lights through Oct) not available in December. Opening time of whole park still unpublished; phone 573-346-3600 is the Parks Director line shown on page."
+  },
+  {
+    "id": "driftwood-spa-and-salon-margaritaville",
+    "category": "play",
+    "record_type": "place",
+    "name": "Driftwood Spa & Salon (Margaritaville)",
+    "source_url": "https://www.driftwoodspasalon.com/osagebeachservices",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "494 Tan Tar A Drive",
+      "town": "Osage Beach",
+      "detail": "Margaritaville Lake Resort, 494 Tan Tar A Drive, Osage Beach, MO 65065"
+    },
+    "address": "Margaritaville Lake Resort, 494 Tan Tar A Drive, Osage Beach, MO 65065",
+    "phone": "573-348-3535",
+    "website": "https://www.driftwoodspasalon.com/osagebeachservices",
+    "email": null,
+    "hours": "Not published on official spa/resort pages",
+    "price_range": "$$–$$$ — massage 30–90 min $80–$140; packages $190–$300; steam day pass $30",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.driftwoodspasalon.com/osagebeachservices",
+      "https://www.driftwoodspasalon.com/osagebeachservices - checked 2026-12-15",
+      "https://www.driftwoodspasalon.com/ - checked 2026-12-15"
+    ],
+    "subcategory": "Spa",
+    "indoor_outdoor": "Indoor",
+    "uncertainty": "Do not invent hours from review aggregators.",
+    "verification_status": "updated",
+    "verification_note": "Official Driftwood site re-read 2026-12-15: homepage confirms spa is inside Margaritaville Lake Resort, Osage Beach; services/prices unchanged (massage 30–90 min $80–$140; packages $190/$260/$300; steam room day pass $30; steam room complimentary with any service); phone 573-348-3535 added from site. Operating hours still not published (not invented). Indoor, open year round presumably but unconfirmed — call."
+  },
+  {
+    "id": "fin-city-entertainment-center-margaritaville",
+    "category": "play",
+    "record_type": "place",
+    "name": "Fin City Entertainment Center (Margaritaville)",
+    "source_url": "https://www.margaritavilleresortlakeoftheozarks.com/fin-city-entertainment",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "494 Tan Tar A Drive",
+      "town": "Osage Beach",
+      "detail": "494 Tan Tar A Drive, Osage Beach, MO 65065"
+    },
+    "address": "494 Tan Tar A Drive, Osage Beach, MO 65065",
+    "phone": "573-348-3131",
+    "website": "https://www.margaritavilleresortlakeoftheozarks.com/fin-city-entertainment",
+    "email": null,
+    "hours": "Bowling: open daily; hours vary based on time of year and availability (no clock hours published). Arcade: open daily 10am–10pm. Billiards/darts/air hockey (inside Fin City Pizza): open daily 7am–10pm. Resort says to check its resort app/phone for current activity hours.",
+    "price_range": "Bowling $12 per person per game or $50 per lane per hour (max 5 people per lane); min age 4; socks required. Arcade and billiards per-game rates not published.",
+    "status": "Indoor; open year round ('rain, shine…'); 8 lanes; Glow Bowling Saturday nights",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.margaritavilleresortlakeoftheozarks.com/fin-city-entertainment",
+      "https://www.margaritavilleresortlakeoftheozarks.com/fin-city-entertainment - checked 2026-12-15",
+      "https://www.margaritavilleresortlakeoftheozarks.com/play/resort-activities - checked 2026-12-15"
+    ],
+    "subcategory": "Combo (bowling + arcade + billiards)",
+    "indoor_outdoor": "Indoor",
+    "verification_status": "updated",
+    "verification_note": "CONFLICT RESOLVED: one official Fin City page (checked 2026-12-15) gives per-activity hours: bowling 'open daily, hours vary', arcade 10am–10pm, billiards 7am–10pm. The earlier 'arcade 10–10 vs activities page hours vary' clash is just different scopes (the resort activities page says 'open daily; hours vary'). Third-party bowling directory weekday 2–10/weekend 12–10 not adopted. Phone 573-348-3131 (resort main)."
+  },
+  {
+    "id": "gran-rally-go-karts",
+    "category": "play",
+    "record_type": "place",
+    "name": "Gran Rally Go-Karts",
+    "source_url": "https://puttnstuffgolf.com/gran-rally/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "5730 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": "5730 Osage Beach Pkwy, Osage Beach, MO 65065 (take Nichols Road exit off Hwy 54, left at stop light onto Osage Beach Pkwy)"
+    },
+    "address": "5730 Osage Beach Pkwy, Osage Beach, MO 65065",
+    "phone": "(573) 348-2012",
+    "website": "https://puttnstuffgolf.com/gran-rally/",
+    "email": null,
+    "hours": "Sunday–Friday 10am–5pm; Saturday 10am–8pm. Weather permitting (must be above 50 degrees). Extra hours on request for parties of 8+.",
+    "price_range": "Single-seater go-kart $14; two-seater (two riders) $16",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://puttnstuffgolf.com/gran-rally/",
+      "https://puttnstuffgolf.com/gran-rally/ - checked 2026-12-15"
+    ],
+    "subcategory": "Go-karts",
+    "indoor_outdoor": "Outdoor",
+    "verification_status": "updated",
+    "verification_note": "Hours corrected (was Sun–Thu 10–10, Fri–Sat 10–11; official page now Sun–Fri 10–5, Sat 10–8); prices unchanged ($14/$16); phone (573) 348-2012 added. Outdoor; page gives no season dates, only 'above 50 degrees' rule, so December operation is weather-dependent and unconfirmed — call."
+  },
+  {
+    "id": "grand-glaize-beach-public-beach-2",
+    "category": "play",
+    "record_type": "place",
+    "name": "Grand Glaize Beach / Public Beach #2",
+    "source_url": "https://mostateparks.com/key-location/grand-glaize-beach",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Off Hwy 54, west of the Grand Glaize bridge (Public Beach Road)",
+      "town": "Osage Beach",
+      "detail": "Grand Glaize area of Lake of the Ozarks State Park; MSP coordinates 38.11594, -92.671181; adjacent Grand Glaize Marina (PB2) is 711 Public Beach Road, Osage Beach, MO 65065 (lotospmarina.com). No mile marker published on MSP pages."
+    },
+    "address": "Grand Glaize area LOTOSP, off Hwy 54 west of Grand Glaize bridge (Osage Beach area)",
+    "phone": "573-348-2694",
+    "website": "https://mostateparks.com/key-location/grand-glaize-beach",
+    "email": null,
+    "hours": "Swim season May 22–Sep 7; sunrise–sunset",
+    "price_range": "$ — no day-use admission; shelter $40/day reserved",
+    "status": "Beach closed for the season (MSP, 2026-12-15)",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://mostateparks.com/key-location/grand-glaize-beach",
+      "https://mostateparks.com/key-location/grand-glaize-beach - checked 2026-12-15",
+      "https://lotospmarina.com/locations/ - checked 2026-12-15"
+    ],
+    "subcategory": "Beach",
+    "indoor_outdoor": "Outdoor",
+    "uncertainty": "Aggregator mile markers not confirmed on MSP.",
+    "verification_status": "updated",
+    "verification_note": "Town Osage Beach filled from lotospmarina.com address of the adjacent PB2 marina (the MSP page gives only 'Grand Glaize area off Hwy 54 west of the Grand Glaize bridge'). MSP page: 'Beach closed for the season' (Dec 2026). Swim season dates and $40 shelter fee from earlier check, not restated. No mile marker published; none guessed. PB2 marina closed Dec/Jan."
+  },
+  {
+    "id": "ha-ha-tonka-state-park",
+    "category": "play",
+    "record_type": "place",
+    "name": "Ha Ha Tonka State Park",
+    "source_url": "https://mostateparks.com/hours/501/park/ha-ha-tonka-state-park",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1491 State Road D",
+      "town": "Camdenton",
+      "detail": "1491 State Road D, Camdenton, MO 65020"
+    },
+    "address": "1491 State Road D, Camdenton, MO 65020",
+    "phone": "573-346-2986",
+    "website": "https://mostateparks.com/park/ha-ha-tonka-state-park",
+    "email": null,
+    "hours": "Park grounds: Apr–Oct 7 a.m. to sunset daily; Nov–Mar 8 a.m. to sunset daily (gates close at sunset). Park office/visitor center: Apr–Oct 10 a.m.–5 p.m. daily; Nov–Mar not regularly staffed (office phone monitored 8 a.m.–4 p.m. Mon–Fri). Buildings closed on state holidays.",
+    "price_range": "No entrance fee published",
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": "Castle ruins / spring / bluffs — top non-boat day trip for lake visitors.",
+    "source_files": [
+      "ozarks-play/venues/ha-ha-tonka-state-park.md",
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "mostateparks.com — 2026-09-06",
+      "https://mostateparks.com/park/ha-ha-tonka-state-park · hours page `/hours/501/...`",
+      "https://mostateparks.com/hours/501/park/ha-ha-tonka-state-park - checked 2026-12-15",
+      "https://mostateparks.com/park/ha-ha-tonka-state-park - checked 2026-12-15"
+    ],
+    "subcategory": "park / hiking / castle ruins",
+    "visitor_fact": "Castle ruins / spring / bluffs — top non-boat day trip for lake visitors.",
+    "indoor_outdoor": "Outdoor",
+    "verification_status": "updated",
+    "verification_note": "Official hours page re-read 2026-12-15: grounds hours unchanged, visitor center hours clarified (Apr–Oct 10–5 daily; closed/not regularly staffed Nov–Mar, so limited in December). Office phone 573-346-2986 added from park page. Address 1491 State Road D confirmed. Outdoor park open in December (check Park and Site Status Map for trail closures)."
+  },
+  {
+    "id": "harbor-master-mini-golf-margaritaville",
+    "category": "play",
+    "record_type": "place",
+    "name": "Harbor Master Mini Golf (Margaritaville)",
+    "source_url": "https://www.margaritavilleresortlakeoftheozarks.com/play/resort-activities",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "494 Tan Tar A Drive",
+      "town": "Osage Beach",
+      "detail": "Margaritaville Lake Resort, 494 Tan Tar A Drive, Osage Beach, MO 65065"
+    },
+    "address": "Margaritaville Lake Resort, 494 Tan Tar A Drive, Osage Beach, MO 65065",
+    "phone": "573-348-3131",
+    "website": "https://www.margaritavilleresortlakeoftheozarks.com/play/resort-activities",
+    "email": null,
+    "hours": "Open daily, weather permitting (no clock hours published)",
+    "price_range": "$ — $10 guests / $12 non-guests",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.margaritavilleresortlakeoftheozarks.com/play/resort-activities",
+      "https://www.margaritavilleresortlakeoftheozarks.com/play/resort-activities - checked 2026-12-15"
+    ],
+    "subcategory": "Mini golf",
+    "indoor_outdoor": "Outdoor",
+    "verification_status": "updated",
+    "verification_note": "Official resort activities page re-read 2026-12-15: $10 per person resort guests / $12 non-resort; 'open daily, weather permitting'; page also says some activities are seasonal and to verify with resort/app. No clock hours published (not invented). Outdoor — December availability weather-dependent/unconfirmed; same page lists outdoor pools and marina closed until Spring 2027. Phone 573-348-3131 added."
+  },
+  {
+    "id": "jacob-s-cave",
+    "category": "play",
+    "record_type": "place",
+    "name": "Jacob's Cave",
+    "source_url": "https://jacobscave.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "23114 Hwy TT",
+      "town": "Versailles",
+      "detail": "23114 Hwy TT, Versailles, MO 65084; between Versailles and Gravois Mills off Missouri Hwy 5 (official site). No MM published."
+    },
+    "address": "23114 Hwy TT, Versailles, MO 65084",
+    "phone": "573-378-4374",
+    "website": "https://jacobscave.com/",
+    "email": null,
+    "hours": "Public walk-through tours: CLOSED for renovation (homepage banner 2026-12-15). Private tours still available: reserve 48+ hours ahead, call or text 573-378-4374. (Previous published schedule, now not in effect: Apr–Oct Mon/Tue/Thu/Fri/Sat 9–5, Nov–Mar 9–4; closed Wed & Sun.)",
+    "price_range": "Prior published admission (not re-confirmed while cave is closed): Adults $26; Children 5–12 $16; under 4 free. Private-tour pricing not published on homepage.",
+    "status": "Closed for renovation (public tours); private tours by reservation",
+    "bookability": null,
+    "tags": [],
+    "notes": "Edge-of-lake Versailles cave — cooler ~53°F year-round.",
+    "source_files": [
+      "ozarks-play/venues/jacobs-cave.md",
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "jacobscave.com — 2026-09-06",
+      "https://jacobscave.com/ · https://jacobscave.com/daily-tours/",
+      "https://jacobscave.com/ - checked 2026-12-15"
+    ],
+    "subcategory": "cave tour",
+    "visitor_fact": "Edge-of-lake Versailles cave — cooler ~53°F year-round.",
+    "indoor_outdoor": "Indoor (~53°F)",
+    "uncertainty": "Closed-day wording clearer on homepage than daily-tours page.",
+    "verification_status": "updated",
+    "verification_note": "Official homepage banner: 'the cave is closed for renovation; private tours still available (reserve 48+ hours in advance, 573-378-4374)'. No reopening date published. Address 23114 Hwy TT, Versailles MO 65084 confirmed. Prior hours/prices kept as history only; do not present as current. Kept (temporary closure, not permanent).",
+    "closed_temporarily": true
+  },
+  {
+    "id": "jetz-trampoline-park",
+    "category": "play",
+    "record_type": "place",
+    "name": "Jetz Trampoline Park",
+    "source_url": "https://jetztrampolinepark.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1075 Passover Rd",
+      "town": "Osage Beach",
+      "detail": "1075 Passover Rd, Osage Beach, MO 65065"
+    },
+    "address": "1075 Passover Rd, Osage Beach, MO 65065",
+    "phone": "(573) 693-1851",
+    "website": "https://jetztrampolinepark.com/",
+    "email": null,
+    "hours": "Mon 10am–8pm; Tue 10am–8pm; Wed Closed; Thu 10am–8pm; Fri 10am–8pm; Sat 9am–9pm; Sun 12pm–8pm",
+    "price_range": "Toddler Time (Sat 9–11am, kids 46\" and under): $9/1 hr or $14/2 hr per child; 1 parent jumps free with a child; extra parent tickets $11/1 hr, $17/2 hr. Student Night (Sat 7–9pm, student ID): $10/hr. Last-hour $7 (per site). Standard open-jump rates not shown on homepage. Grip socks required.",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://jetztrampolinepark.com/",
+      "https://jetztrampolinepark.com/ - checked 2026-12-15"
+    ],
+    "subcategory": "Trampoline (+ arcade elements)",
+    "indoor_outdoor": "Indoor",
+    "verification_status": "updated",
+    "verification_note": "Official homepage (2026-12-15): hours and Toddler Time/Student Night prices unchanged; phone (573) 693-1851 and extra-parent tickets added. Standard open-jump rates still not published on the homepage (not invented). Indoor, open in December."
+  },
+  {
+    "id": "jolly-mon-indoor-water-park-margaritaville",
+    "category": "play",
+    "record_type": "place",
+    "name": "Jolly Mon Indoor Water Park (Margaritaville)",
+    "source_url": "https://www.margaritavilleresortlakeoftheozarks.com/play/jolly-mon-indoor-water-park",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "494 Tan Tar A Drive",
+      "town": "Osage Beach",
+      "detail": null
+    },
+    "address": "Margaritaville Lake Resort, 494 Tan Tar A Drive, Osage Beach, MO 65065",
+    "phone": "573-348-3131",
+    "website": "https://www.margaritavilleresortlakeoftheozarks.com/play/jolly-mon-indoor-water-park",
+    "email": null,
+    "hours": "Sep 8, 2026–May 2027: Fri 12–10 PM; Sat 10 AM–10 PM; Sun 10 AM–7 PM; Mon–Thu CLOSED. Winter Break Dec 26, 2026–Jan 3, 2027: Dec 25 CLOSED; Dec 26 10 AM–10 PM; Dec 27–30 10 AM–7 PM; Dec 31 & Jan 1 12–10 PM; Jan 2 10 AM–10 PM; Jan 3 10 AM–7 PM. Spring Break Mar 12–Apr 4, 2027: open 7 days (Mon–Thu 12–7 PM).",
+    "price_range": "Per person per day: resort guests $20.00; non-resort guests $25.00; observers $5.00; ages 2 and under free. No reservation required (tickets at Jolly Mon desk).",
+    "status": "Open now (Dec 2026) on Fri–Sun schedule; closed Mon–Thu",
+    "bookability": null,
+    "tags": [],
+    "notes": "Year-round indoor water option when outdoor SuperSplash is closed.",
+    "source_files": [
+      "ozarks-play/venues/jolly-mon-indoor-water-park.md"
+    ],
+    "sources": [
+      "margaritaville resort play pages — 2026-10-05",
+      "https://www.margaritavilleresortlakeoftheozarks.com/play/jolly-mon-indoor-water-park - checked 2026-12-15"
+    ],
+    "subcategory": "indoor water park (resort)",
+    "visitor_fact": "Year-round indoor water option when outdoor SuperSplash is closed.",
+    "verification_status": "updated",
+    "verification_note": "Official page now gives firm prices ($20 guests / $25 non-guests / $5 observers / ≤2 free; was ~prices from search) and a dated hours schedule incl. Thanksgiving, Dec 25 closed, Winter Break Dec 26–Jan 3 daily; regular Mon–Thu closure unchanged. Phone 573-348-3131 (resort main)."
+  },
+  {
+    "id": "lake-of-the-ozarks-state-park",
+    "category": "play",
+    "record_type": "place",
+    "name": "Lake of the Ozarks State Park",
+    "source_url": "https://mostateparks.com/hours/301/park/ha-ha-tonka-state-park",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "403 Highway 134",
+      "town": "Brumley",
+      "detail": "403 Highway 134, Brumley, MO 65017"
+    },
+    "address": "403 Highway 134, Brumley, MO 65017",
+    "phone": "573-348-2694",
+    "website": "https://mostateparks.com/park/lake-ozarks-state-park",
+    "email": null,
+    "hours": "Park grounds: sunrise to one-half hour after sunset (anglers exempt at boat ramps). Park office: 8 a.m.–4:30 p.m. Monday–Friday. Buildings closed on Missouri state holidays. Both swim beaches closed for the season. Park/Site Status Map shows temporary closures.",
+    "price_range": "$ — no gate admission published for day use",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://mostateparks.com/park/lake-ozarks-state-park",
+      "https://mostateparks.com/hours/301/park/ha-ha-tonka-state-park - Lake of the Ozarks SP facility hours, checked 2026-12-15",
+      "https://mostateparks.com/park/lake-ozarks-state-park - checked 2026-12-15",
+      "https://lotospmarina.com/locations/ - checked 2026-12-15"
+    ],
+    "subcategory": "Park",
+    "indoor_outdoor": "Outdoor (caves separate)",
+    "verification_status": "updated",
+    "verification_note": "Official MSP facility-hours page re-read 2026-12-15 (hours unchanged; office phone 573-348-2694 added; address 403 Highway 134, Brumley confirmed on park page). BOATS CONFLICT RESOLVED as separate facts: this record = the park visit (park address 403 Hwy 134 Brumley, mostateparks.com). Marina concession (boats record) is lotospmarina.com: Grand Glaize PB2 711 Public Beach Rd Osage Beach (573-348-1233) and PB1 257 Public Beach Dr Brumley (573-302-1044); per lotospmarina.com/locations (2026-12-15) PB2 closed Dec/Jan, PB1 closed Nov–Feb. No gate admission published."
+  },
+  {
+    "id": "lemans-go-karts",
+    "category": "play",
+    "record_type": "place",
+    "name": "Lemans Go Karts",
+    "source_url": "http://lemansgokarts.net/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "100 Stanton Dr.",
+      "town": "Lake Ozark",
+      "detail": "100 Stanton Dr., Lake Ozark, MO (Bagnell Dam Strip)"
+    },
+    "address": "100 Stanton Dr., Lake Ozark, MO",
+    "phone": "573-365-5551",
+    "website": "http://lemansgokarts.net/",
+    "email": null,
+    "hours": "Closed for the season (official site 2026-12-15: 'We are now closed for the Season!'). Site directs to its Facebook page (facebook.com/LemansFunPark) for current hours. Prior in-season hours (Sep 2026, not in effect): Mon–Thu 11–10; Fri 11–9; Sat 10:30–10; Sunday hours were a typo/unpublished.",
+    "price_range": "kiddie $12; single $15; double $18; super doubles $20",
+    "status": "Closed for the season",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/venues/lemans-go-karts.md",
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "lemansgokarts.net — 2026-09-06",
+      "http://lemansgokarts.net/ · http://lemansgokarts.net/pricing",
+      "http://lemansgokarts.net/ - checked 2026-12-15"
+    ],
+    "subcategory": "go-karts",
+    "indoor_outdoor": "Outdoor",
+    "uncertainty": "Sunday in-season hours never confirmed; moot until reopening — ask by phone or Facebook.",
+    "verification_status": "updated",
+    "verification_note": "Official site now shows closed for the season (Dec 2026). Sunday-hours typo cannot be resolved: current page publishes no hours at all. Prices (kiddie $12, single $15, double $18, super doubles $20) are the Sept 2026 values, not restated on the current page. Phone 573-365-5551 and 100 Stanton Dr, Lake Ozark confirmed."
+  },
+  {
+    "id": "magic-dragon-trail-system",
+    "category": "play",
+    "record_type": "place",
+    "name": "Magic Dragon Trail System",
+    "source_url": "https://magicdragontrails.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Hatchery Rd (Hatchery Ridge Trail is inside Osage Beach City Park, 950 Hatchery Rd.)",
+      "town": "Osage Beach",
+      "detail": "Hatchery Ridge (completed) is in Osage Beach City Park, 950 Hatchery Rd., Osage Beach, MO 65065 (city page). Planned Duenke Family Trails: ~3 mi off Three Seasons Road and ~1 mi off Nichols Road (next to Osage Beach Elementary) — not built. No MM."
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://magicdragontrails.com/",
+    "email": null,
+    "hours": "No hours published; trails in Osage Beach City Park (park hours 7 a.m.–sunset daily per city page).",
+    "price_range": "Free public trails / skills park (initiative pages)",
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": "Family-friendly Hatchery Ridge trail + bike skills park in Osage Beach — land adventure without a ticket booth.",
+    "source_files": [
+      "ozarks-play/venues/magic-dragon-trails.md"
+    ],
+    "sources": [
+      "magicdragontrails.com — 2026-10-05",
+      "https://magicdragontrails.com/ - checked 2026-12-15",
+      "https://www.osagebeach-mo.gov/2148/City-Park - checked 2026-12-15"
+    ],
+    "subcategory": "hiking / biking trails / skills park",
+    "visitor_fact": "Family-friendly Hatchery Ridge trail + bike skills park in Osage Beach — land adventure without a ticket booth.",
+    "verification_status": "updated",
+    "verification_note": "Initiative page 2026-12-15: Hatchery Ridge (beginner/intermediate, volunteer-built, in Osage Beach City Park) is complete and ridable; Bicycle Skills Park completed 2022; Duenke Family Trails (~4 miles: 3.25 mi off Three Seasons Rd, 1 mi off Nichols Rd) are only planned (RFP issued, $200,000 matching fund) — not open. Trails are free public (nonprofit initiative, donations). Location road+town filled from the page + city park address. Outdoor; usable in December weather permitting."
+  },
+  {
+    "id": "miner-mike-s-buster-s-garage",
+    "category": "play",
+    "record_type": "place",
+    "name": "Miner Mike's / Buster's Garage",
+    "source_url": "https://minermikes.com/hours-events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "4515 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": "4515 Osage Beach Pkwy, Osage Beach, MO 65065"
+    },
+    "address": "4515 Osage Beach Pkwy, Osage Beach, MO 65065",
+    "phone": "573-348-2126",
+    "website": "https://minermikes.com/hours-events/",
+    "email": null,
+    "hours": "“Please call for hours”; rates not published on official site",
+    "price_range": "Not published on official site",
+    "status": "needs phone",
+    "bookability": null,
+    "tags": [],
+    "notes": "Major indoor rainy-day venue on the Parkway.",
+    "source_files": [
+      "ozarks-play/venues/miner-mikes.md",
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "minermikes.com — 2026-09-06",
+      "https://minermikes.com/hours-events/",
+      "https://minermikes.com/hours-events/ - checked 2026-12-15",
+      "https://minermikes.com/ - checked 2026-12-15"
+    ],
+    "subcategory": "indoor arcade / maze / electric go-karts",
+    "visitor_fact": "Major indoor rainy-day venue on the Parkway.",
+    "indoor_outdoor": "Indoor",
+    "uncertainty": "Major indoor venue; phone-only hours/rates.",
+    "verification_status": "confirmed",
+    "verification_note": "Official hours page (2026-12-15) still says 'Please call for hours' (573-348-2126 / 800-317-2126; fun@minermikes.com); homepage: check minermikes.com or call for expanded holiday hours; The Maze play area open (Day of Play/Season Pass check-in), snack bar closed, food at Buster's Saloon. Rates still not published online. Indoor 50,000 sq ft center, open in December but hours phone-only."
+  },
+  {
+    "id": "no-surrender-laser-tag",
+    "category": "play",
+    "record_type": "place",
+    "name": "No Surrender Laser Tag",
+    "source_url": "https://nosurrenderlasertag.com/pricing-reservations/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "5473 Osage Beach Parkway",
+      "town": "Osage Beach",
+      "detail": "5473 Osage Beach Parkway, Osage Beach, MO 65065"
+    },
+    "address": "5473 Osage Beach Parkway, Osage Beach, MO 65065",
+    "phone": "(573) 348-2222",
+    "website": "https://nosurrenderlasertag.com/pricing-reservations/",
+    "email": null,
+    "hours": "Fri 2–9pm; Sat 11am–9pm; Sun 12–6pm; weekday walk-ins not listed (hours NOT re-confirmed 2026-12-15 — not shown on current website pages; call (573) 348-2222)",
+    "price_range": "Laser tag per person: 1 game $13; 2 games $21; 3 games $27 (10% off groups of 12+; 10% veteran discount). Private rental (only when closed): $250/hr Mon–Thu, $300/hr Fri–Sun, $100/hr deposit. Party packages for 8: 1 game $120; 2 games $160; 3 games $200; each extra person $13/$21/$27 ($50 deposit). Prices exclude sales tax.",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://nosurrenderlasertag.com/pricing-reservations/",
+      "https://nosurrenderlasertag.com/pricing-reservations/ - checked 2026-12-15"
+    ],
+    "subcategory": "Laser tag + arcade",
+    "indoor_outdoor": "Indoor",
+    "verification_status": "updated",
+    "verification_note": "Pricing page (2026-12-15): per-game and rental prices unchanged, party packages, discounts and phone (573) 348-2222 added; ages 5+, 4,000 sq ft arena up to 24 players. Operating hours could not be re-read on the website (not published on pages fetched) so the hours string is the Sept value; verify by phone. Indoor; open in December presumably."
+  },
+  {
+    "id": "old-kinderhook-golf",
+    "category": "play",
+    "record_type": "place",
+    "name": "Old Kinderhook Golf",
+    "source_url": "https://oldkinderhook.com/golf/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Hwy 54 / Lake Road 54-80 (golf shop 58 Club Place; resort 678 Old Kinderhook Dr)",
+      "town": "Camdenton",
+      "detail": "Golf shop 58 Club Place, Camdenton, MO 65020; resort 678 Old Kinderhook Dr, Camdenton, MO 65020; 3 miles west of Camdenton on Hwy 54 (official site). No MM published."
+    },
+    "address": "Golf shop: 58 Club Place, Camdenton, MO 65020; resort/front gates: 678 Old Kinderhook Dr, Camdenton, MO 65020 (3 miles west of Camdenton on Hwy 54, north on Lake Road 54-80)",
+    "phone": "573-317-3573 (reservations); golf shop 573-317-3572; resort 573-317-3500",
+    "website": "https://oldkinderhook.com/golf/",
+    "email": null,
+    "hours": "Not published on the golf page. Open to the public; reserve online or call (573) 317-3573.",
+    "price_range": "Green fees not published on the golf page (not invented). 18 holes, 6,726 yards, par 71 (Tom Weiskopf design).",
+    "status": "verified presence; green fees confirm on site/call",
+    "bookability": null,
+    "tags": [],
+    "notes": "Public 18-hole par-71 at gated lakeside resort (12 MM Big Niangua).",
+    "source_files": [
+      "ozarks-play/venues/old-kinderhook-golf.md"
+    ],
+    "sources": [
+      "oldkinderhook.com/golf — 2026-10-05",
+      "https://oldkinderhook.com/golf/ - checked 2026-12-15"
+    ],
+    "subcategory": "golf (Weiskopf championship)",
+    "visitor_fact": "Public 18-hole par-71 at gated lakeside resort (12 MM Big Niangua).",
+    "verification_status": "updated",
+    "verification_note": "Official golf page (2026-12-15) gave addresses/phones (previously blank): two official addresses (golf shop 58 Club Place; footer 678 Old Kinderhook Dr). Green fees and tee-time hours still not published; December golf availability unconfirmed (weather-dependent outdoor). Resort's outdoor ice rink is listed as a separate new record."
+  },
+  {
+    "id": "osage-beach-city-park",
+    "category": "play",
+    "record_type": "place",
+    "name": "Osage Beach City Park",
+    "source_url": "https://www.osagebeach-mo.gov/2148/City-Park",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "950 Hatchery Rd.",
+      "town": "Osage Beach",
+      "detail": "950 Hatchery Rd., Osage Beach, MO 65065"
+    },
+    "address": "950 Hatchery Rd., Osage Beach, MO 65065",
+    "phone": "(573) 302-7460",
+    "website": "https://www.osagebeach-mo.gov/2148/City-Park",
+    "email": null,
+    "hours": "Park hours 7 a.m.–sunset daily; office Mon–Fri 8:00 a.m.–4:00 p.m.",
+    "price_range": "$ — free day use; pavilion $25 half / $40 full day",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.osagebeach-mo.gov/2148/City-Park",
+      "https://www.osagebeach-mo.gov/2148/City-Park - checked 2026-12-15"
+    ],
+    "subcategory": "Park",
+    "indoor_outdoor": "Outdoor",
+    "uncertainty": "City page says 92 acres (earlier another city page said 125); this page used.",
+    "verification_status": "updated",
+    "verification_note": "City page (2026-12-15): 92-acre park, 950 Hatchery Rd off Hwy 54; hours 7am–sunset daily; phone (573) 302-7460 added; amenities: dog park, 3 pavilions, Hatchery Ridge Trail, stocked 6-acre pond, Dragon Hatchery disc golf, borders LOTOSP. Pavilion fees ($25 half / $40 full) not restated on page fetched; free day use. Outdoor, open in December (seasonal holiday lights drive-through reported by third-party listings, see new events owner)."
+  },
+  {
+    "id": "osage-national-golf-resort",
+    "category": "play",
+    "record_type": "place",
+    "name": "Osage National Golf Resort",
+    "source_url": "https://osagenational.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "400 Osage Hills Rd",
+      "town": "Lake Ozark",
+      "detail": null
+    },
+    "address": "400 Osage Hills Rd, Lake Ozark, MO 65049",
+    "phone": "(573) 365-1950",
+    "website": "https://osagenational.com/",
+    "email": null,
+    "hours": "Year-round packages marketed; Links Nine renovations reopen targeted April 2027",
+    "price_range": "Packages quote-based — not a fixed public rack this pass",
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": "Destination golf resort with multi-nine layout under renovation phases.",
+    "source_files": [
+      "ozarks-play/venues/osage-national-golf.md"
+    ],
+    "sources": [
+      "osagenational.com — 2026-10-05",
+      "https://osagenational.com/ - checked 2026-12-15"
+    ],
+    "subcategory": "golf",
+    "visitor_fact": "Destination golf resort with multi-nine layout under renovation phases.",
+    "verification_status": "confirmed",
+    "verification_note": "Official site (2026-12-15): 400 Osage Hills Rd, (573) 365-1950 confirmed; Links Nine third-phase renovation, scheduled to reopen April 2027 (matches). Rates remain quote-based/unpublished. Outdoor golf — December play weather-dependent, call."
+  },
+  {
+    "id": "ozark-caverns-lotosp",
+    "category": "play",
+    "record_type": "place",
+    "name": "Ozark Caverns (LOTOSP)",
+    "source_url": "https://mostateparks.com/hours/301/park/ha-ha-tonka-state-park",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "823 Ozark Caverns Rd",
+      "town": "Linn Creek",
+      "detail": "823 Ozark Caverns Rd, Linn Creek, MO 65052"
+    },
+    "address": "823 Ozark Caverns Rd, Linn Creek, MO 65052",
+    "phone": "573-346-2500",
+    "website": "https://mostateparks.com/park/lake-ozarks/cave-tours",
+    "email": null,
+    "hours": "Traditional cave tours: May 15–31 11 a.m., 1 p.m., 3 p.m. Sat & Sun; Jun 1–Aug 15 11, 12:30, 2, 4 daily; Aug 16–31 12:30 and 2 Tue–Sat; Sep 1–15 11, 1, 3 Sat & Sun; Sep 16–May 14 CLOSED to traditional tours. Visitor center: same seasons, closed Sep 16–May 14. School groups by appointment Apr 15–Oct 15.",
+    "price_range": "Regular admission: Adult $13; Teen (13–17) $10; Child (6–12) $8; under 6 free. Group rates: adult/teen $8, child $6.",
+    "status": "CLOSED to traditional tours Sep 16–May 14 (closed in December 2026); reopens May 15, 2027",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://mostateparks.com/park/lake-ozarks/cave-tours",
+      "https://mostateparks.com/park/lake-ozarks/cave-tours - checked 2026-12-15",
+      "https://mostateparks.com/hours/301/park/ha-ha-tonka-state-park - checked 2026-12-15"
+    ],
+    "subcategory": "Cave",
+    "indoor_outdoor": "Indoor (~56°F)",
+    "uncertainty": null,
+    "verification_status": "updated",
+    "verification_note": "Official MSP hours and Cave Tours pages (2026-12-15): prices unchanged, group rates added, phone 573-346-2500 added. CLOSED in December (no tours or visitor center Sep 16–May 14). Address 823 Ozark Caverns Rd, Linn Creek confirmed by search (labor.mo.gov/visitmo listings), not on MSP page text."
+  },
+  {
+    "id": "peanick-park-osage-beach",
+    "category": "play",
+    "record_type": "place",
+    "name": "Peanick Park (Osage Beach)",
+    "source_url": "https://www.osagebeach-mo.gov/2102/Peanick-Park",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "800 Highway 42",
+      "town": "Osage Beach",
+      "detail": "800 Highway 42, Osage Beach, MO 65065"
+    },
+    "address": "800 Highway 42, Osage Beach, MO 65065",
+    "phone": "(573) 302-7460 (Parks & Recreation, 950 Hatchery Rd.)",
+    "website": "https://www.osagebeach-mo.gov/2102/Peanick-Park",
+    "email": null,
+    "hours": "Not separately published on Peanick page; City Park context is 7 a.m.–sunset",
+    "price_range": "$ — free; pavilion same city fees",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://www.osagebeach-mo.gov/2102/Peanick-Park",
+      "https://www.osagebeach-mo.gov/2102/Peanick-Park - checked 2026-12-15"
+    ],
+    "subcategory": "Park",
+    "indoor_outdoor": "Outdoor",
+    "uncertainty": "Standalone hours not explicit on its page.",
+    "verification_status": "confirmed",
+    "verification_note": "City page 2026-12-15: 13-acre park at 800 Highway 42, Osage Beach; hybrid basketball/2 pickleball courts (nets from Parks office 8am–3pm Mon–Fri, (573) 302-7460), lighted ball field, playground (ages up to 5) with 1/4-mile walking trail, pavilion seats ~12. Page's 'Hours Mon–Fri 8–5, (573) 302-2000' are City Hall's, not park hours; park hours still not separately published. Outdoor, usable in December. Free; pavilion fee not restated."
+  },
+  {
+    "id": "pirate-s-cove-adventure-golf",
+    "category": "play",
+    "record_type": "place",
+    "name": "Pirate's Cove Adventure Golf",
+    "source_url": "https://www.piratescove.net/locations/missouri/osage-beach/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "5850 Osage Beach Parkway",
+      "town": "Osage Beach",
+      "detail": "5850 Osage Beach Parkway, Osage Beach, MO 65065"
+    },
+    "address": "5850 Osage Beach Parkway, Osage Beach, MO 65065",
+    "phone": "573-348-4599",
+    "website": "https://www.piratescove.net/locations/missouri/osage-beach/",
+    "email": null,
+    "hours": "CLOSED for the season; reopens spring 2027. Season March–November (subject to change); hours weather permitting, last admission at closing. (Prior in-season clock hours Sep 2026: Mon–Thu 10am–10pm; Fri–Sun 9am–11pm — not restated on current page.)",
+    "price_range": "18 holes: Adult $13 / Child (5–12) $10.50; 36 holes: Adult $20 / Child $17.50; unlimited: Adult $23 / Child $20.50 (prices as published; tax included per prior check)",
+    "status": "Closed for the season (Dec 2026)",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/venues/pirates-cove-adventure-golf.md",
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "piratescove.net — 2026-09-06",
+      "https://www.piratescove.net/locations/missouri/osage-beach/",
+      "https://www.piratescove.net/locations/missouri/osage-beach/ - checked 2026-12-15"
+    ],
+    "subcategory": "mini golf",
+    "indoor_outdoor": "Outdoor",
+    "uncertainty": "lakeexpo.com hours differ — prefer official.",
+    "verification_status": "updated",
+    "verification_note": "Official location page 2026-12-15: 'Closed for the season, we will be back in the spring of 2027'; prices unchanged; phone 573-348-4599 added; address 5850 Osage Beach Parkway confirmed. Clock hours not on page now; Sept values kept as history."
+  },
+  {
+    "id": "public-beach-1-lake-of-the-ozarks-state-park",
+    "category": "play",
+    "record_type": "place",
+    "name": "Public Beach #1 (Lake of the Ozarks State Park)",
+    "source_url": "https://mostateparks.com/park/lake-ozarks/swimming",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Off Hwy 134 within Lake of the Ozarks State Park",
+      "town": "Brumley",
+      "detail": "Off Hwy 134 within LOTOSP (end of Hwy 134 per lotospmarina.com; PB1 marina 257 Public Beach Drive, Brumley, MO 65017). No mile marker published on MSP pages."
+    },
+    "address": "Off Hwy 134 within LOTOSP",
+    "phone": "573-348-2694",
+    "website": "https://mostateparks.com/park/lake-ozarks/swimming · https://mostateparks.com/hours/301/park/lake-ozarks-state-park",
+    "email": null,
+    "hours": "Swim season May 22–Sep 7; sunrise–sunset",
+    "price_range": "$ — no day-use beach admission published; PB1 shelter reservation $45/day",
+    "status": "Beach closed for the season (MSP facility hours page, 2026-12-15)",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://mostateparks.com/park/lake-ozarks/swimming · https://mostateparks.com/hours/301/park/lake-ozarks-state-park",
+      "https://mostateparks.com/park/lake-ozarks/swimming - checked 2026-12-15",
+      "https://lotospmarina.com/locations/ - checked 2026-12-15"
+    ],
+    "subcategory": "Beach",
+    "indoor_outdoor": "Outdoor",
+    "uncertainty": "City label Brumley vs Kaiser; no canonical mile marker on MSP swimming page.",
+    "verification_status": "updated",
+    "verification_note": "MSP swimming page: no lifeguards, no pets, restrooms/change house, shelters, playground. Facility-hours page says swim beach closed for the season (Dec 2026); swim-season dates (May 22–Sep 7) and $45 shelter fee are from the earlier check, not restated on the pages read. No day-use beach admission published. PB1 marina (rentals, kayak/paddleboard, 573-302-1044) closed Nov–Feb per lotospmarina.com."
+  },
+  {
+    "id": "putt-n-stuff-family-fun-center",
+    "category": "play",
+    "record_type": "place",
+    "name": "Putt N’ Stuff Family Fun Center",
+    "source_url": "https://puttnstuffgolf.com/mini-golf/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "5440 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": "5440 Osage Beach Pkwy, Osage Beach, MO 65065"
+    },
+    "address": "5440 Osage Beach Pkwy, Osage Beach, MO 65065",
+    "phone": "(573) 348-2127",
+    "website": "https://puttnstuffgolf.com/mini-golf/",
+    "email": null,
+    "hours": "Mini golf CLOSED for the season; reopens Spring 2027. (In-season per prior check: daily mid-March–Sep 15, weekends in October; Sun–Fri 10am–7pm, Sat 10am–10pm, weather permitting.)",
+    "price_range": "Mini golf: first game Adult $11 / Child (11 & under) $10; second game Adult $5 / Child $5. Bumper cars: single car $10; double car $12.",
+    "status": "Closed for the season (Dec 2026)",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://puttnstuffgolf.com/mini-golf/",
+      "https://puttnstuffgolf.com/mini-golf/ - checked 2026-12-15"
+    ],
+    "subcategory": "Combo (mini golf + bumper cars)",
+    "indoor_outdoor": "Outdoor",
+    "uncertainty": "Older directories list later weekday closes — conflict with mini-golf page. As of 2026-09-06 near Sep 15 seasonal cutoff.",
+    "verification_status": "updated",
+    "verification_note": "Official mini-golf page 2026-12-15: 'now closed for the season… reopen in Spring 2027'; prices unchanged; phone (573) 348-2127 added. The older-directory later-weekday-close conflict is moot while closed; clock hours not restated on page now. Gran Rally go-karts (same owner, different address 5730) is a separate record."
+  },
+  {
+    "id": "river-monkey-kayaks-ha-ha-tonka-kayak-rentals",
+    "category": "play",
+    "record_type": "place",
+    "name": "River Monkey Kayaks + Ha Ha Tonka kayak rentals",
+    "source_url": "https://rivermonkeykayaks.com/",
+    "last_checked": "2026-09-06",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "442 Riverbird Ln (River Monkey base); mobile drop-off at public access areas",
+      "town": "Camdenton",
+      "detail": "442 Riverbird Ln, Camdenton, MO 65020 per search index of rivermonkeykayaks.com and directory listings; Ha Ha Tonka kayaks at 1491 State Road D, Camdenton. No MM published."
+    },
+    "address": "River Monkey Kayaks: 442 Riverbird Ln, Camdenton, MO 65020 (mobile drop-off service to public-access areas; Big Niangua). Ha Ha Tonka: park visitor center kayaks (1491 State Road D, Camdenton, MO 65020)",
+    "phone": "573-836-3977",
+    "website": "https://rivermonkeykayaks.com/ · https://mostateparks.com/park/ha-ha-tonka/kayaking",
+    "email": null,
+    "hours": "River Monkey: open 7 days (no clock hours published; call/text 573-836-3977). Ha Ha Tonka kayaks: Apr–Oct during visitor center hours 10 a.m.–5 p.m.; visitor center not regularly staffed Nov–Mar, so no park kayak rental in December.",
+    "price_range": "River Monkey day drop-off (search-indexed copy of official rates page): Single kayak $45; Tandem $65; Paddle board $55; each additional day $35 / $55 / $45. Ha Ha Tonka (earlier check, not re-read): 1-person $20/2hr, $30/4hr, $40/day; 2-person $25/$35/$50.",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://rivermonkeykayaks.com/ · https://mostateparks.com/park/ha-ha-tonka/kayaking",
+      "https://rivermonkeykayaks.com/ - HTTP 500 on 2026-12-15 (2 tries); details from search index"
+    ],
+    "subcategory": "Non-boat paddle rentals (not marina fleets)",
+    "indoor_outdoor": "Outdoor",
+    "uncertainty": "Re-fetch River Monkey rates before quoting live. Ha Ha Tonka SUP rates on blogs only — omit until MSP lists them.",
+    "verification_status": "unconfirmed",
+    "verification_note": "rivermonkeykayaks.com (home and /kayaks-floats-mobile-rentals/) returned HTTP 500 again on 2026-12-15 after 2 tries, so not re-confirmed on the live page. Address 442 Riverbird Ln, Camdenton, phone 573-836-3977, 7-days-open and $45/$65/$55 rates come from the search-engine index of that official site and 2 directory listings; they agree with the Sept record. December operation/seasonality not verified. Location filled with road+town but record stays unconfirmed."
+  },
+  {
+    "id": "spa-kyoto-lodge-of-four-seasons",
+    "category": "play",
+    "record_type": "place",
+    "name": "Spa Kyoto (Lodge of Four Seasons)",
+    "source_url": "https://4seasonsresort.com/spa-kyoto/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "315 Four Seasons Drive",
+      "town": "Lake Ozark / Four Seasons",
+      "detail": "315 Four Seasons Drive, Lake Ozark, MO 65049"
+    },
+    "address": "315 Four Seasons Drive, Lake Ozark, MO 65049",
+    "phone": "573-365-8108",
+    "website": "https://4seasonsresort.com/spa-kyoto/",
+    "email": null,
+    "hours": "Sunday 8:30am–2:00pm; Monday–Friday 8:30am–5:00pm; Saturday 8:30am–6:00pm. Holiday hours: Thanksgiving closed; Christmas Eve 8:30am–2:00pm; Christmas Day closed; New Year's Eve 8:30am–5:00pm; New Year's Day 8:30am–5:00pm.",
+    "price_range": "Signature Koi massage (Swedish-based): 50 min weekday $145 / Fri–Sun $160; 75 min $200 / $215. Facials e.g. Customized 50 min $115 weekday / $130 Fri–Sun; Signature Shiitake 50 min $145/$160. Amenity pass $45 Mon–Thu (sauna, steam room, mineral whirlpool, fitness center, meditation lounges, indoor/outdoor pool, locker rooms). Full menu on site.",
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/venues/spa-kyoto.md",
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "4seasonsresort.com/spa-kyoto — 2026-09-06",
+      "https://4seasonsresort.com/spa-kyoto/",
+      "https://4seasonsresort.com/spa-kyoto/ - checked 2026-12-15"
+    ],
+    "subcategory": "spa",
+    "indoor_outdoor": "Indoor",
+    "verification_status": "updated",
+    "verification_note": "Official spa page 2026-12-15: hours unchanged and holiday hours added; phone 573-365-8108 added. Price correction: the prior 'Swedish 50 min $130/$145' is not on the current menu — the nearest is Signature Koi Massage (Swedish strokes) 50 min $145/$160; amenity pass $45 Mon–Thu unchanged. Indoor, open in December."
+  },
+  {
+    "id": "sugar-creek-mini-golf",
+    "category": "play",
+    "record_type": "place",
+    "name": "Sugar Creek Mini Golf",
+    "source_url": "https://www.sugarcreekminigolf.com/pricing",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "3001 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "3001 Bagnell Dam Blvd, Lake Ozark, MO 65049"
+    },
+    "address": "3001 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(573) 365-2226",
+    "website": "https://www.sugarcreekminigolf.com/",
+    "email": null,
+    "hours": "Seasonal; opens March 15. Mar 15–April: 9am–10pm daily per Pricing page, but 9am–9pm daily per Homepage (site pages disagree; call to confirm). Summer: Sun–Thu 9am–10:30pm; Fri & Sat 9am–11pm; Memorial & Labor Day weekends 9am–11:30pm. October weekends only: Sat 9am–10pm, Sun 9am–4pm. No published hours Nov–Mar 14 (closed for the season by published schedule).",
+    "price_range": "Adults (10 & up) $14; Kids 9 & under $13; Kids 5 & under $7; all 2nd games $7 (each)",
+    "status": "Closed for the season by published schedule (Dec 2026); reopens March 15",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/venues/sugar-creek-mini-golf.md",
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "sugarcreekminigolf.com — 2026-09-06",
+      "https://www.sugarcreekminigolf.com/pricing",
+      "https://www.sugarcreekminigolf.com/pricing - checked 2026-12-15",
+      "https://www.sugarcreekminigolf.com/ - checked 2026-12-15"
+    ],
+    "subcategory": "mini golf",
+    "indoor_outdoor": "Outdoor",
+    "verification_status": "updated",
+    "verification_note": "CONFLICT NOT FULLY RESOLVABLE (kept labeled): Mar 15–Apr closing time is 10pm daily on the Pricing page vs 9pm daily on the Homepage (both fetched 2026-12-15); both retained, prefer phone confirmation (573-365-2226). Summer and October hours consistent on both pages. Prices unchanged. Seasonal outdoor courses; no Dec hours."
+  },
+  {
+    "id": "supersplash-usa-formerly-big-surf-waterpark",
+    "category": "play",
+    "record_type": "place",
+    "name": "SuperSplash USA (formerly Big Surf Waterpark)",
+    "source_url": "https://supersplash.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "954 State Road Y",
+      "town": "Linn Creek",
+      "detail": "954 State Road Y, Linn Creek, MO 65052"
+    },
+    "address": "954 State Road Y, Linn Creek, MO 65052",
+    "phone": "573-346-6111",
+    "website": "https://supersplash.com/",
+    "email": "info@supersplash.com",
+    "hours": "Memorial Weekend through Labor Day, 7 days a week 10am–6pm (official site, 2027 season). Closed in December.",
+    "price_range": "2027 day tickets (good any open day): Any Day (48 in. and taller) $50; Jr Any Day (ages 4+, under 48 in.) $45; Sr (ages 60+) $40. Parking $10 per car. Season pass available (price not read).",
+    "status": "Closed for the season; 2027 tickets on sale",
+    "bookability": null,
+    "tags": [],
+    "notes": "Primary commercial outdoor water park for lake vacationers (not Branson Fun Mountain).",
+    "source_files": [
+      "ozarks-play/venues/supersplash-usa.md",
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "supersplash.com/hours — 2026-09-06",
+      "https://supersplash.com/ · https://supersplash.com/hours",
+      "https://supersplash.com/ - checked 2026-12-15",
+      "https://supersplash.com/tickets - checked 2026-12-15"
+    ],
+    "subcategory": "outdoor water park",
+    "visitor_fact": "Primary commercial outdoor water park for lake vacationers (not Branson Fun Mountain).",
+    "indoor_outdoor": "Outdoor",
+    "uncertainty": "Older listings still say “Big Surf.”",
+    "verification_status": "updated",
+    "verification_note": "Official site now shows the 2027 season: Memorial Weekend–Labor Day 10–6 daily; 2027 day tickets $50/$45/$40 (2026 were $49.95/$44.95/$39.95); parking $10; phone 573-346-6111. Address 954 State Road Y, Linn Creek confirmed. Outdoor waterpark, closed in December. Exact 2027 opening dates not published on pages read."
+  },
+  {
+    "id": "the-golf-club-at-deer-chase",
+    "category": "play",
+    "record_type": "place",
+    "name": "The Golf Club at Deer Chase",
+    "source_url": "https://www.deerchasegolf.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "770 Deer Chase Road",
+      "town": "Linn Creek",
+      "detail": "770 Deer Chase Road, Linn Creek, MO 65052; 'right outside Lake of the Ozarks State Park' (official site). No MM published."
+    },
+    "address": "770 Deer Chase Road, Linn Creek, MO 65052",
+    "phone": "(573) 346-6117",
+    "website": "https://www.deerchasegolf.com/",
+    "email": "spencerwilson@pga.com",
+    "hours": "Monday closed; Tuesday–Sunday 9am–4pm (current site listing, 2026-12-15). Opens only if the forecast is above 40 degrees for the majority of daylight hours.",
+    "price_range": "Not published as full rack this pass — group bookings spencerwilson@pga.com",
+    "status": "verified hours",
+    "bookability": null,
+    "tags": [],
+    "notes": "Executive course outside Lake of the Ozarks State Park — common charity-tournament host.",
+    "source_files": [
+      "ozarks-play/venues/deer-chase-golf.md"
+    ],
+    "sources": [
+      "deerchasegolf.com — 2026-10-05",
+      "https://www.deerchasegolf.com/ - checked 2026-12-15",
+      "https://www.deerchasegolf.com/contact - checked 2026-12-15"
+    ],
+    "subcategory": "golf (18-hole executive)",
+    "visitor_fact": "Executive course outside Lake of the Ozarks State Park — common charity-tournament host.",
+    "verification_status": "updated",
+    "verification_note": "Official site: hours changed to Mon closed, Tue–Sun 9am–4pm (was Mon 9–4, Tue–Sun 7:30–6 — likely seasonal switch); >40°F rule unchanged; address 770 Deer Chase Road and phone (573) 346-6117 added from Contact page (previously blank). Green fees not published (group bookings by email). December play is weather-dependent."
+  },
+  {
+    "id": "tropic-island-cruises",
+    "category": "play",
+    "record_type": "place",
+    "name": "Tropic Island Cruises",
+    "source_url": "https://tropicislandcruises.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Route KK / 494 Tan Tar A Drive (Margaritaville Lake Resort)",
+      "town": "Osage Beach",
+      "detail": "Departs Margaritaville Lake Resort (Osage Beach), not the marina; Bagnell Dam is the sister Celebration Cruises location (FAQ mentions ample parking at 'our Bagnell Dam location'). No mile marker published."
+    },
+    "address": "Boards at Margaritaville Lake Resort, 494 Tan Tar A Drive, Osage Beach, MO 65065 (off Route KK; NOT at the marina; park near the riding stable and walk to the boat). Sister company Celebration Cruises is at Bagnell Dam.",
+    "phone": "+1 (573) 480-3212",
+    "website": "https://tropicislandcruises.com/",
+    "email": "celebrationcruisesjsh@gmail.com",
+    "hours": "Noon Narrated Cruise and Sundowner Narrated Cruise, each 1.5 hours. Booked by demand — minimum passenger count required to sail; no fixed daily schedule or season dates published as text. Prior-check times (not re-read): noon board 12 / depart 12:30 / return 2; sundowner board 5:30 / depart 6 / return 7:30.",
+    "price_range": "Cruise only: $40.00 per adult / $20.00 per child. Noon + lunch: $55 adult / $35 child (order by 11 AM). Sundowner + dinner: $65 adult / $45 child (order by 2 PM). Non-refundable; refunds if cancelled for weather/low numbers.",
+    "status": "verified",
+    "bookability": null,
+    "tags": [],
+    "notes": "Sightseeing cruise (not bareboat rental) — good non-driver lake experience.",
+    "source_files": [
+      "ozarks-play/venues/tropic-island-cruises.md",
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "tropicislandcruises.com — 2026-09-06",
+      "https://tropicislandcruises.com/",
+      "https://tropicislandcruises.com/ - checked 2026-12-15"
+    ],
+    "subcategory": "narrated scenic cruise",
+    "visitor_fact": "Sightseeing cruise (not bareboat rental) — good non-driver lake experience.",
+    "indoor_outdoor": "Mixed (open deck + climate salon)",
+    "uncertainty": "Confirm boarding point per booking.",
+    "verification_status": "updated",
+    "verification_note": "BOATS CONFLICT RESOLVED: official page 2026-12-15 says both narrated cruises are 1.5 h and booked by demand (minimum passengers) — boats record's 'demand-based' wording is consistent with play's board/depart times (kept as prior-check, not shown as text now). Boarding = Margaritaville Resort, Osage Beach; the Bagnell Dam mention refers to the sister Celebration Cruises location. Prices unchanged; phone/email added. December sailings not confirmed (demand/seasonal) — call."
+  },
+  {
+    "id": "willmore-lodge-museum-visitor-center",
+    "category": "play",
+    "record_type": "place",
+    "name": "Willmore Lodge Museum / Visitor Center",
+    "source_url": "https://willmorelodge.com/museum.html",
+    "last_checked": "2026-09-06",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "#1 Willmore Lane",
+      "town": "Lake Ozark",
+      "detail": "#1 Willmore Lane, Lake Ozark, MO 65049"
+    },
+    "address": "#1 Willmore Lane, Lake Ozark, MO 65049",
+    "phone": null,
+    "website": "https://willmorelodge.com/museum.html",
+    "email": null,
+    "hours": "Mon–Fri 9:00am–4:30pm; Sat–Sun 9:00am–3:00pm; closed Sundays Nov 1–Mar 31; closed major holidays",
+    "price_range": "Free",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://willmorelodge.com/museum.html",
+      "https://willmorelodge.com/museum.html - HTTP 500 on 2026-12-15 (2 tries)"
+    ],
+    "subcategory": "Self-guided museum / visitor center (not a dam plant tour)",
+    "indoor_outdoor": "Indoor + grounds",
+    "verification_status": "unconfirmed",
+    "verification_note": "Official willmorelodge.com (museum.html, /, general_info) returned HTTP 500 on 2026-12-15 after 2 tries per rule; not re-confirmed. Third-party (bestlakeattractions.com, not adopted) agrees on address 1 Willmore Lane, free admission, closed Sundays/holidays, phone (573) 964-1008 (unverified). Prior hours kept as of Sep 2026 check. Indoor museum likely open in December Mon–Sat but unconfirmed."
+  },
+  {
+    "id": "winner-s-circle-go-karts",
+    "category": "play",
+    "record_type": "place",
+    "name": "Winner’s Circle Go-Karts",
+    "source_url": "https://winnerscirclegokarts.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "5440 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": "5440 Osage Beach Pkwy, Osage Beach, MO 65065"
+    },
+    "address": "5440 Osage Beach Pkwy, Osage Beach, MO 65065",
+    "phone": "(573) 348-4445",
+    "website": "https://winnerscirclegokarts.com/",
+    "email": null,
+    "hours": "Daily 10:30 am–10:30 pm; check Facebook for weather",
+    "price_range": "Not published on official site",
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-play/catalog/starter.md"
+    ],
+    "sources": [
+      "https://winnerscirclegokarts.com/",
+      "https://winnerscirclegokarts.com/ - checked 2026-12-15"
+    ],
+    "subcategory": "Go-karts",
+    "indoor_outdoor": "Outdoor",
+    "uncertainty": "Separate from Putt N’ Stuff despite shared address.",
+    "verification_status": "updated",
+    "verification_note": "Official homepage 2026-12-15: 'Open Daily 10:30 am–10:30 pm', check Facebook for weather closures; phone (573) 348-4445 added. Rates still not published on the site. No seasonal-closure notice on the page, but it's outdoor karting — December operation weather-dependent/unconfirmed (Gran Rally, a different business, posts a >50°F rule; Putt N' Stuff shares the address and is closed for the season)."
+  },
+  {
+    "category": "play",
+    "record_type": "place",
+    "bookability": null,
+    "email": null,
+    "tags": [],
+    "source_files": [],
+    "rules": null,
+    "visitor_fact": null,
+    "uncertainty": null,
+    "status": null,
+    "id": "fort-54-paintball-and-event-park",
+    "name": "Fort 54 Paintball & Event Park",
+    "subcategory": "paintball / axe throwing (outdoor field)",
+    "source_url": "https://fort54paintball.com/index.html",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "651 Hiland Cir",
+      "town": "Osage Beach",
+      "detail": "651 Hiland Cir, Osage Beach, MO 65065; one mile behind Osage Beach Hy-Vee (official site). No MM."
+    },
+    "address": "651 Hiland Cir, Osage Beach, MO 65065",
+    "phone": "(573) 692-2255",
+    "website": "https://fort54paintball.com/",
+    "hours": "Not published; site says 'call for availability' (reservations: 6-person minimum for paintball, 4-person minimum for axe throwing).",
+    "price_range": "Paintball 2-hour session $25 per person (field + unlimited air); equipment rental $15 per person (marker, mask, jacket); paintballs sold separately $60 per 2,000-case / $30 per 1,000; same price weekdays/weekends. Axe throwing: $20 per person for 30 min; $40 for 1 hr; ages 12+ recommended. Rental guns by age: 68-cal 13+, 50-cal low-impact 11+, 50-cal spring pump 5+.",
+    "indoor_outdoor": "Outdoor (paintball field); axe-throwing venue not specified",
+    "notes": "Group-oriented; reservations.",
+    "sources": [
+      "https://fort54paintball.com/index.html - checked 2026-12-15"
+    ],
+    "verification_status": "confirmed",
+    "verification_note": "NEW venue. Official page 2026-12-15; no operating hours or winter-closure statement published (call (573) 692-2255); December operation unconfirmed. Outdoor paintball is weather dependent. No separate kids' pricing; age limits by marker type.",
+    "new": true,
+    "new_record": true
+  },
+  {
+    "category": "play",
+    "record_type": "place",
+    "bookability": null,
+    "email": "info@lakeescapeloz.com",
+    "tags": [],
+    "source_files": [],
+    "rules": null,
+    "visitor_fact": null,
+    "uncertainty": null,
+    "status": null,
+    "id": "lake-escape-escape-rooms-axe-throwing",
+    "name": "Lake Escape (escape rooms, axe throwing, The Escape Bay simulator)",
+    "subcategory": "indoor escape rooms / axe throwing / golf & multi-sport simulator",
+    "source_url": "https://www.lakeescapeloz.com/pricing",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "4821 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": "4821 Osage Beach Pkwy, Osage Beach, MO 65065; no MM published"
+    },
+    "address": "4821 Osage Beach Pkwy, Osage Beach, MO 65065",
+    "phone": "573-693-9998",
+    "website": "https://www.lakeescapeloz.com/",
+    "hours": "Monday–Thursday 4:00pm–8:00pm; Friday 2:00pm–10:00pm; Saturday 11:00am–11:00pm; Sunday 12:00pm–8:00pm. Reservations required Sun–Thu (staffing); walk-ins pending availability Fri–Sat (per site FAQ).",
+    "price_range": "Escape rooms (4 rooms, 2–10 players, 60 min): ages 8–88 $29.99–$39.99 per person (varies by group size); ages 7 & under FREE; 89+ free. Axe throwing (2 digital lanes, 1 hr): ages 10–88 $19.99; 9 & under not permitted. The Escape Bay simulator (2–8 players, 1 hr): ages 5–88 $19.99; 4 & under free. Closed-toe shoes for axes.",
+    "indoor_outdoor": "Indoor (plus outdoor patio with lawn games)",
+    "notes": "Family-owned since 2017; food not allowed in rooms/lanes/simulator; outside DoorDash food welcome on patio; free 1Up arcade games.",
+    "sources": [
+      "https://www.lakeescapeloz.com/pricing - checked 2026-12-15",
+      "https://www.lakeescapeloz.com/ - checked 2026-12-15",
+      "https://www.lakeescapeloz.com/faqs - checked 2026-12-15"
+    ],
+    "verification_status": "confirmed",
+    "verification_note": "NEW venue (not in prior 34). Official site 2026-12-15; indoor so open in December on the listed hours. Kids/free ages kept separate per activity.",
+    "new": true,
+    "new_record": true
+  },
+  {
+    "category": "play",
+    "record_type": "place",
+    "bookability": null,
+    "email": null,
+    "tags": [],
+    "source_files": [],
+    "rules": null,
+    "visitor_fact": null,
+    "uncertainty": null,
+    "status": null,
+    "id": "lake-of-the-ozarks-aquarium",
+    "name": "Lake of the Ozarks Aquarium",
+    "subcategory": "small aquarium (indoor)",
+    "source_url": "https://lozguide.com/places/lake-of-the-ozarks-aquarium/",
+    "last_checked": "2026-04-12",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "3806 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": "3806 Osage Beach Pkwy, Osage Beach, MO 65065 (near Osage Beach Premium Outlets per travelgilt/search); no MM"
+    },
+    "address": "3806 Osage Beach Pkwy, Osage Beach, MO 65065",
+    "phone": "573-348-2225",
+    "website": null,
+    "hours": null,
+    "price_range": null,
+    "indoor_outdoor": "Indoor",
+    "sources": [
+      "https://lozguide.com/places/lake-of-the-ozarks-aquarium/ - directory listing dated 2026-04-12, fetched 2026-12-15"
+    ],
+    "verification_status": "unconfirmed",
+    "verification_note": "NEW venue found only in a third-party directory (lozguide.com); no official website found, so address/phone not confirmed against an official source and hours/admission are not published (call 573-348-2225). last_checked is the directory's own date.",
+    "new": true,
+    "new_record": true
+  },
+  {
+    "category": "play",
+    "record_type": "place",
+    "bookability": null,
+    "email": null,
+    "tags": [],
+    "source_files": [],
+    "rules": null,
+    "visitor_fact": null,
+    "uncertainty": null,
+    "status": null,
+    "id": "old-kinderhook-the-ice-rink",
+    "name": "Old Kinderhook — The Ice (outdoor ice rink)",
+    "subcategory": "outdoor ice skating (seasonal)",
+    "source_url": "https://oldkinderhook.com/the-ice/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "678 Old Kinderhook Dr (resort; 3 miles west of Camdenton on Hwy 54, Lake Road 54-80)",
+      "town": "Camdenton",
+      "detail": "Official site gives resort address 678 Old Kinderhook Dr, Camdenton, MO 65020; no MM published"
+    },
+    "address": "Old Kinderhook resort, 678 Old Kinderhook Dr, Camdenton, MO 65020",
+    "phone": "(573) 317-4314",
+    "website": "https://oldkinderhook.com/the-ice/",
+    "hours": "Wed–Fri 4–9 pm; Sat & Sun 1–9 pm (site FAQ: Dec 2 through Feb 28; another line says open Dec 3 through Mar 1); hours vary with weather/events; ice conditions on Facebook. Closed Mon–Tue. See Winter 2026-2027 calendar on page for exact dates.",
+    "price_range": "Skate session $12 per person; skate rental $10; no season passes; no lodge-guest discounts.",
+    "indoor_outdoor": "Outdoor",
+    "notes": "Only outdoor ice rink at the lake; fire pits; Christmas Village events. Private events: (573) 317-4314.",
+    "sources": [
+      "https://oldkinderhook.com/the-ice/ - checked 2026-12-15"
+    ],
+    "verification_status": "confirmed",
+    "verification_note": "NEW venue (not in prior 34). Official page 2026-12-15: 'The Ice is now open for Winter 2026-2027'. Season dates on page conflict by a day (Dec 2/3 start; Feb 28/Mar 1 end); weather-dependent.",
+    "new": true,
+    "new_record": true
+  },
+  {
+    "category": "play",
+    "record_type": "place",
+    "bookability": null,
+    "email": null,
+    "tags": [],
+    "source_files": [],
+    "rules": null,
+    "visitor_fact": null,
+    "uncertainty": null,
+    "status": null,
+    "id": "thouvenel-stables-horseback-riding",
+    "name": "Thouvenel Stables (horseback trail rides at Margaritaville)",
+    "subcategory": "horseback riding (seasonal)",
+    "source_url": "https://thouvenelstables.com/trailrides.htm",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "494 Tan Tar A Drive (Margaritaville Lake Resort, off Route KK)",
+      "town": "Osage Beach",
+      "detail": "Stables near the resort front desk at Margaritaville Lake Resort, 494 Tan Tar A Drive, Osage Beach, MO 65065 (resort address per resort site); no MM."
+    },
+    "address": "Margaritaville Lake Resort, 494 Tan Tar A Drive, Osage Beach, MO 65065",
+    "phone": "(573) 746-1122 (call or text Karna Thouvenel)",
+    "website": "https://www.thouvenelstables.com/",
+    "hours": "Season ended: stables site says 'Open Saturdays & Sundays (until end of October — weather permitting)'; resort page says weekends only in Sept–Oct 2026. Closed in December; reopening date not published.",
+    "price_range": "Trail ride 45–50 minutes $68 per person (ages 7+, single riders only); pony rides ages 3–6 $20 per child (resort activities page). New policy: no phone reservations; card payment in person, paid in advance on the day; no refunds/rescheduling.",
+    "indoor_outdoor": "Outdoor",
+    "notes": "Rides on wooded trails by The Oaks and Hidden Lakes golf courses.",
+    "sources": [
+      "https://thouvenelstables.com/trailrides.htm - checked 2026-12-15",
+      "https://www.thouvenelstables.com/ - checked 2026-12-15",
+      "https://www.margaritavilleresortlakeoftheozarks.com/play/resort-activities - checked 2026-12-15"
+    ],
+    "verification_status": "unconfirmed",
+    "verification_note": "NEW venue, listed as unconfirmed for December: season ended end of October 2026 per official sites, no 2027 dates published. Rates verified on official pages 2026-12-15 but record is not currently bookable.",
+    "new": true,
+    "new_record": true
+  }
+]

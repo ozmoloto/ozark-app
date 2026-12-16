@@ -1,0 +1,3279 @@
+[
+  {
+    "id": "canine-cannonball-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "19th Annual Canine Cannonball (DockDogs)",
+    "source_url": "https://dockdogs.com/event/dog-days-canine-cannonball-6/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1232 Jeffries Road",
+      "town": "Osage Beach",
+      "detail": "Dog Days Bar & Grill"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://dockdogs.com/event/dog-days-canine-cannonball-6/; https://www.lakeexpo.com/calendar/upcoming_events/dog-days-presents-the-19th-annual-canine-cannonball/event_a2d83db9-0d54-4fd9-aa4e-e124a904deaf.html",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Spectator free (lakeexpo); competitor reg via dockdogs.com",
+    "tags": [],
+    "notes": "National Sportsmen's Series. Annual — 2027 date TBD.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://dockdogs.com/event/dog-days-canine-cannonball-6/",
+      "https://www.lakeexpo.com/calendar/upcoming_events/dog-days-presents-the-19th-annual-canine-cannonball/event_a2d83db9-0d54-4fd9-aa4e-e124a904deaf.html",
+      "https://dogdays.ws/dog-days-events/",
+      "https://dockdogs.com/events/"
+    ],
+    "dates": [
+      "2026-06-05",
+      "2026-06-06",
+      "2026-06-07"
+    ],
+    "start_date": "2026-06-05",
+    "end_date": "2026-06-07",
+    "venue": "Dog Days Bar & Grill",
+    "tickets": "Spectator free (lakeexpo); competitor reg via dockdogs.com",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Jun 5-7, 2026). DockDogs' official events calendar (checked 2026-12-15) does not list a 2027 Dog Days Canine Cannonball, and dogdays.ws events page gives no 2027 date.",
+    "new_record": false
+  },
+  {
+    "id": "cigarette-rendezvous-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "2027 Cigarette Rendezvous",
+    "source_url": "https://www.performanceboatcenter.com/events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1650 Yacht Club Dr",
+      "town": "Osage Beach",
+      "detail": "Performance Boat Center"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.lakeexpo.com/calendar/upcoming_events/2026-cigarette-rendezvous/event_d4f73259-745a-4bf2-94bc-ea118da2be7f.html; https://speedonthewater.com/cigarette-owners-rendezvous-rekindles-the-fire/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": "Was via cigaretterendezvous.com (past)",
+    "tags": [],
+    "notes": "Owners rendezvous; annual pattern. 2027 date not invented (SOTW notes next year will have its own weekend).",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.lakeexpo.com/calendar/upcoming_events/2026-cigarette-rendezvous/event_d4f73259-745a-4bf2-94bc-ea118da2be7f.html",
+      "https://speedonthewater.com/cigarette-owners-rendezvous-rekindles-the-fire/",
+      "https://www.performanceboatcenter.com/events/",
+      "https://www.performanceboatcenter.com/contact/"
+    ],
+    "dates": [
+      "2027-06-17",
+      "2027-06-18",
+      "2027-06-19",
+      "2027-06-20"
+    ],
+    "start_date": "2027-06-17",
+    "end_date": "2027-06-20",
+    "venue": "Performance Boat Center",
+    "tickets": null,
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "other",
+    "verification_status": "updated",
+    "verification_note": "Re-dated to 2027 per Performance Boat Center events page: Cigarette Rendezvous June 17-20, 2027 (Fun Run Fri and Sat, dinner and awards). 2026 edition was Jun 18-20.",
+    "new_record": false
+  },
+  {
+    "id": "fall-big-bass-bash-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "2027 Fall Big Bass Bash (Lake of the Ozarks)",
+    "source_url": "https://midwestfishtournaments.com/big-bass-bash-event-info-loz-fall/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "711 Public Beach Rd",
+      "town": "Osage Beach",
+      "detail": "Registration/vendor village at Grand Glaize State Park (PB2); weigh-in stations at several lake sites"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://midwestfishtournaments.com/big-bass-bash-event-info-loz-fall/",
+    "email": null,
+    "hours": "7 am-3 pm each day (in-person registration Fri Oct 1, 12-7 pm)",
+    "price_range": "$175 one day / $225 two days per angler; 17 and younger half price",
+    "status": "upcoming",
+    "bookability": "Register online at midwestfishtournaments.com",
+    "tags": [],
+    "notes": "NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://midwestfishtournaments.com/big-bass-bash-event-info-loz-fall/",
+      "https://midwestfishtournaments.com/big-bass-bash/"
+    ],
+    "dates": [
+      "2027-10-02",
+      "2027-10-03"
+    ],
+    "start_date": "2027-10-02",
+    "end_date": "2027-10-03",
+    "venue": "Grand Glaize State Park (registration); lake-wide weigh-in stations",
+    "tickets": "$175 one day / $225 two days per angler; anglers 17 and younger half off",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "fishing tournament",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): dates, hours and fees on organizer's official event-info page; road is the registration site address."
+  },
+  {
+    "id": "spring-big-bass-bash-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "2027 Spring Big Bass Bash (Lake of the Ozarks)",
+    "source_url": "https://midwestfishtournaments.com/big-bass-bash-event-info-loz-spring/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "711 Public Beach Rd",
+      "town": "Osage Beach",
+      "detail": "Registration/vendor village at Grand Glaize State Park (PB2); weigh-in stations at several lake sites"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://midwestfishtournaments.com/big-bass-bash-event-info-loz-spring/",
+    "email": null,
+    "hours": "6:30 am-3 pm each day (in-person registration Fri Apr 16, 12-7 pm)",
+    "price_range": "$175 one day / $225 two days per angler; 17 and younger half price",
+    "status": "upcoming",
+    "bookability": "Register online at midwestfishtournaments.com",
+    "tags": [],
+    "notes": "Weigh-in station list not read from the page; see event page. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://midwestfishtournaments.com/big-bass-bash-event-info-loz-spring/",
+      "https://midwestfishtournaments.com/big-bass-bash/"
+    ],
+    "dates": [
+      "2027-04-17",
+      "2027-04-18"
+    ],
+    "start_date": "2027-04-17",
+    "end_date": "2027-04-18",
+    "venue": "Grand Glaize State Park (registration); lake-wide weigh-in stations",
+    "tickets": "$175 one day / $225 two days per angler; anglers 17 and younger half off",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "fishing tournament",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): dates, hours and fees on organizer's official event-info page; road is the registration site address."
+  },
+  {
+    "id": "adult-halloween-party-captain-rons-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "20th Annual Adult Halloween Party",
+    "source_url": "https://captainronsatthelake.com/events/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Sunrise Beach",
+      "detail": "Captain Ron's"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://captainronsatthelake.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "unknown",
+    "tags": [],
+    "notes": "The Nobodies 7–11 p.m. same night per venue calendar.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://captainronsatthelake.com/events/"
+    ],
+    "dates": [
+      "2026-10-31"
+    ],
+    "start_date": "2026-10-31",
+    "end_date": "2026-10-31",
+    "venue": "Captain Ron's",
+    "tickets": "unknown",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "holiday",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 31, 2026). Captain Ron's official events page (checked 2026-12-15) lists no 2027 date.",
+    "new_record": false
+  },
+  {
+    "id": "kids-spooktacular-captain-rons-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "20th Annual Kids Spooktacular",
+    "source_url": "https://captainronsatthelake.com/events/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Sunrise Beach",
+      "detail": "Captain Ron's"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://captainronsatthelake.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "unknown",
+    "tags": [],
+    "notes": "5:00–6:30 p.m.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://captainronsatthelake.com/events/"
+    ],
+    "dates": [
+      "2026-10-25"
+    ],
+    "start_date": "2026-10-25",
+    "end_date": "2026-10-25",
+    "venue": "Captain Ron's",
+    "tickets": "unknown",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "holiday",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 25, 2026). Captain Ron's official events page (checked 2026-12-15) lists no 2027 date.",
+    "new_record": false
+  },
+  {
+    "id": "20th-annual-lake-of-the-ozarks-bikefest",
+    "category": "events",
+    "record_type": "event",
+    "name": "20th Annual Lake of the Ozarks BikeFest",
+    "source_url": "https://lakebikefest.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Bagnell Dam Blvd (Historic Bagnell Dam Strip)",
+      "town": "Lake Ozark",
+      "detail": "Multi-venue rally; Bagnell Dam Strip hub, events lake-wide"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://lakebikefest.com/ | https://lakebikefest.com/bagnell-dam-strip/ | https://lakebikefest.com/event/poker-run-2/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": "https://lakebikefest.com/ (Passport Run & event schedule on site)",
+    "tags": [],
+    "notes": "Strip vehicle closures published Tue Sep 15 10am through Sun Sep 20 5pm with nightly reopen windows. Shady Leprechaun Poker Run Tue Sep 15 10:30am–6pm at Leprechaun's Corner.",
+    "source_files": [
+      "ozarks-events/events/bikefest-lake-of-the-ozarks-2026.md"
+    ],
+    "sources": [
+      "https://lakebikefest.com/ | https://lakebikefest.com/bagnell-dam-strip/ | https://lakebikefest.com/event/poker-run-2/",
+      "https://lakebikefest.com/",
+      "https://lakebikefest.com/bagnell-dam-strip/"
+    ],
+    "dates": [
+      "2027-09-14",
+      "2027-09-15",
+      "2027-09-16",
+      "2027-09-17",
+      "2027-09-18",
+      "2027-09-19"
+    ],
+    "start_date": "2027-09-14",
+    "end_date": "2027-09-19",
+    "venue": "Lake-wide (Bagnell Dam Strip focus; Passport HQ Lake of the Ozarks H-D)",
+    "tickets": "https://lakebikefest.com/ (Passport Run & event schedule on site)",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "verification_status": "updated",
+    "verification_note": "Re-dated: official Bikefest site now shows 'Bikefest Lake of the Ozarks 2027, September 14-19, 2027' (20th Annual). Was Sep 15-20, 2026. last_checked was missing, now set. Multi-venue; Bagnell Dam Strip is the central hub per lakebikefest.com/bagnell-dam-strip.",
+    "new_record": false
+  },
+  {
+    "id": "laurie-lighted-christmas-parade-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "25th Annual Lighted Christmas Parade (Laurie)",
+    "source_url": "https://www.lakewestchamber.com/event/25th-annual-lighted-christmas-parade/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "401 N Main St (Laurie Terrace Mall, parade end point)",
+      "town": "Gravois Mills",
+      "detail": "Parade starts at Central Bank in Laurie, runs Main Street"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.lakewestchamber.com/event/25th-annual-lighted-christmas-parade/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Spectator free; float entries via Lake of the Ozarks West Chamber",
+    "tags": [],
+    "notes": "6:00–8:00 pm. Chamber event page.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.lakewestchamber.com/event/25th-annual-lighted-christmas-parade/"
+    ],
+    "dates": [
+      "2026-11-28"
+    ],
+    "start_date": "2026-11-28",
+    "end_date": "2026-11-28",
+    "venue": "Laurie route (Central Bank → Laurie Terrace Mall)",
+    "tickets": "Spectator free; float entries via Lake of the Ozarks West Chamber",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "holiday",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Nov 28, 2026, 6-8 pm). Lake West Chamber page says 'This event has passed'; no 2027 date posted yet. Venue/end point Laurie Terrace Mall, 401 N Main St, Gravois Mills.",
+    "new_record": false
+  },
+  {
+    "id": "bogeys-and-beer-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "27th Annual Bogeys and Beer Charity Golf Tournament",
+    "source_url": "https://dogdays.ws/event/bogeys-and-beer/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1232 Jeffries Road",
+      "town": "Osage Beach",
+      "detail": "Dog Days Bar & Grill (event page venue)"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://dogdays.ws/event/bogeys-and-beer/; https://www.lakeexpo.com/calendar/charity/27th-annual-bogeys-and-beer-charity-golf-tournament/event_2abe09e6-b0b2-4afd-948c-fd0e10aace27.html",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Call 573-348-9797 or email dogdaysozarks@gmail.com (lakeexpo); Dog Days event page lists Sep 29 10am–5pm",
+    "tags": [],
+    "notes": "10 a.m. check-in; 11 a.m. shotgun (lakeexpo). Benefits Kids Harbor, CADV, Wonderland Camp, Magic Dragon Trails. GDG said 26th — lakeexpo says 27th.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://dogdays.ws/event/bogeys-and-beer/",
+      "https://www.lakeexpo.com/calendar/charity/27th-annual-bogeys-and-beer-charity-golf-tournament/event_2abe09e6-b0b2-4afd-948c-fd0e10aace27.html"
+    ],
+    "dates": [
+      "2026-09-29"
+    ],
+    "start_date": "2026-09-29",
+    "end_date": "2026-09-29",
+    "venue": "The Oaks Margaritaville Golf Course (play); Dog Days contact",
+    "tickets": "Call 573-348-9797 or email dogdaysozarks@gmail.com (lakeexpo); Dog Days event page lists Sep 29 10am–5pm",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "charity",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 29, 2026). dogdays.ws event page says 'This event has passed'; no 2027 date posted. Venue listed on page: Dog Days, 1232 Jeffries Road, Osage Beach.",
+    "new_record": false
+  },
+  {
+    "id": "lake-of-the-ozarks-eagle-days-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "27th Annual Lake of the Ozarks Eagle Days",
+    "source_url": "https://funlake.com/eagle-days",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1700 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "Multiple venues: Christ the King Lutheran Church (1700 Bagnell Dam Blvd), Mt Carmel Baptist Church (755 Bagnell Dam Blvd), Willmore Lodge (1 Willmore Lane), Bagnell Dam River Access (Lake Ozark); also Bridal Cave and Community Christian Church (Camdenton)"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://funlake.com/eagle-days",
+    "email": null,
+    "hours": "9 am - 4:30 pm (Community Christian Church and Bridal Cave 10 am - 3 pm)",
+    "price_range": "Free",
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "Live eagle/raptor presentations, eagle viewing scopes. Source is the Lake of the Ozarks CVB (funlake.com). NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://funlake.com/eagle-days"
+    ],
+    "dates": [
+      "2027-01-09"
+    ],
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-09",
+    "venue": "Multiple venues, Lake Ozark and Camdenton",
+    "tickets": "Free to attend",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date, hours and venues on the official CVB Eagle Days page."
+  },
+  {
+    "id": "fall-harbor-hop-captain-rons-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "41st Annual Fall Harbor Hop",
+    "source_url": "https://captainronsatthelake.com/events/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Sunrise Beach",
+      "detail": "Captain Ron's (listed stop/host on venue calendar)"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://captainronsatthelake.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "unknown — listed on Captain Ron's events calendar",
+    "tags": [],
+    "notes": "Captain Ron's Oct calendar: Sat Oct 10 — 41st Annual Fall Harbor Hop.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://captainronsatthelake.com/events/",
+      "https://funlake.com/events/harbor-hop"
+    ],
+    "dates": [
+      "2026-10-10"
+    ],
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-10",
+    "venue": "Captain Ron's (listed stop/host on venue calendar)",
+    "tickets": "unknown — listed on Captain Ron's events calendar",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 10, 2026). funlake.com Harbor Hop page says Fall Harbor Hop is held the second Saturday in October but publishes no specific 2027 fall date (spring 2027 date is May 1, added as new record). Captain Ron's events page lists no 2027 date.",
+    "new_record": false
+  },
+  {
+    "id": "41st-annual-fall-harbor-hop-2026-enriched",
+    "category": "events",
+    "record_type": "event",
+    "name": "41st Annual Fall Harbor Hop 2026 (enriched)",
+    "source_url": "https://funlake.com/harborhop",
+    "last_checked": "2026-10-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Lake-wide / Sunrise Beach stop at Captain Ron's historically",
+      "detail": "Lake-wide (multiple marina/restaurant stops); FunLake lists entire lake"
+    },
+    "address": null,
+    "phone": "573-348-1599 (FunLake CVB line on flier)",
+    "website": "https://funlake.com/harborhop",
+    "email": null,
+    "hours": "9:00 am – 7:00 pm (FunLake Oct 2026 flier)",
+    "price_range": null,
+    "status": "past",
+    "bookability": null,
+    "tags": [],
+    "notes": "Supplements prior Captain Ron's calendar entry with lake-wide FunLake listing.",
+    "source_files": [
+      "ozarks-events/events/fall-harbor-hop-2026-enriched.md"
+    ],
+    "sources": [
+      "FunLake Oct 2026 flier; funlake.com/harborhop — 2026-10-05",
+      "https://funlake.com/events/harbor-hop"
+    ],
+    "dates": [
+      "2026-10-10"
+    ],
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-10",
+    "venue": "Lake-wide (multiple marina/restaurant stops); FunLake lists entire lake",
+    "verification": "verified",
+    "event_kind": "festival / boating hop",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 10, 2026). funlake.com Harbor Hop page publishes the rule (second Saturday in October) but no specific fall 2027 date; not guessed. Spring Harbor Hop May 1, 2027 added as new record.",
+    "new_record": false
+  },
+  {
+    "id": "dam-putt-putt-tournament-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "4th Annual Dam Putt Putt Tournament",
+    "source_url": "https://www.lakeoftheozarksshootout.com/event-details/4th-annual-dam-putt-putt-tournament",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1395 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "Bagnell Dam Strip; registration at Malted Monkey"
+    },
+    "address": null,
+    "phone": "573-302-8399",
+    "website": "https://www.lakeoftheozarksshootout.com/event-details/4th-annual-dam-putt-putt-tournament",
+    "email": "info@lotoshootout.com",
+    "hours": "11 AM - 6 PM (on-site registration 11 AM, awards 6:00-6:10 PM)",
+    "price_range": "$25 in advance, $30 on site",
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "Benefits LOTO Shootout Charities. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://www.lakeoftheozarksshootout.com/event-details/4th-annual-dam-putt-putt-tournament"
+    ],
+    "dates": [
+      "2027-02-27"
+    ],
+    "start_date": "2027-02-27",
+    "end_date": "2027-02-27",
+    "venue": "Bagnell Dam Strip",
+    "tickets": "Putt putt registration $25 in advance, $30 on site; sponsor a hole $300 (prices before ticket service fee)",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "charity",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date, hours, price on the official Shootout event page."
+  },
+  {
+    "id": "laurie-hillbilly-fair-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "57th Annual City of Laurie Hillbilly Fair & Car Show",
+    "source_url": "https://lauriemo.gov/laurie-city-fair-september-14-15/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Laurie",
+      "detail": "Laurie Fairgrounds"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://funlake.com/fun-lake-blog?rec_id=2; https://www.lakeexpo.com/calendar/upcoming_events/57th-annual-city-of-laurie-hillbilly-fair/event_46a96a5e-7595-4660-8abe-1233b268d351.html",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Free admission; $2 parking (FunLake). City of Laurie event.",
+    "tags": [],
+    "notes": "Fair Fri–Sat; Car Show Sunday per FunLake. Confirm hours on lauriemo.gov / city Facebook.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://funlake.com/fun-lake-blog?rec_id=2",
+      "https://www.lakeexpo.com/calendar/upcoming_events/57th-annual-city-of-laurie-hillbilly-fair/event_46a96a5e-7595-4660-8abe-1233b268d351.html",
+      "https://lauriemo.gov/laurie-city-fair-september-14-15/"
+    ],
+    "dates": [
+      "2026-09-18",
+      "2026-09-19",
+      "2026-09-20"
+    ],
+    "start_date": "2026-09-18",
+    "end_date": "2026-09-20",
+    "venue": "Laurie Fairgrounds",
+    "tickets": "Free admission; $2 parking (FunLake). City of Laurie event.",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 18-20, 2026). City of Laurie page still shows the 2026 dates; no 2027 date posted.",
+    "new_record": false
+  },
+  {
+    "id": "antique-boat-show-captain-rons-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Antique Boat Show & Boat Parts Flea Market",
+    "source_url": "https://captainronsatthelake.com/events/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Sunrise Beach",
+      "detail": "Captain Ron's Lakefront Restaurant & Resort"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://captainronsatthelake.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Published on venue events page; ticket price unknown",
+    "tags": [],
+    "notes": "Noon–4 p.m. Antique Boat Show and Boat Parts Flea Market.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://captainronsatthelake.com/events/"
+    ],
+    "dates": [
+      "2026-09-26"
+    ],
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-26",
+    "venue": "Captain Ron's Lakefront Restaurant & Resort",
+    "tickets": "Published on venue events page; ticket price unknown",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "boat-show",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 26, 2026). Captain Ron's official events page lists no 2027 date.",
+    "new_record": false
+  },
+  {
+    "id": "apple-butter-days-and-fall-festival-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Apple Butter Days & Fall Festival 2026",
+    "source_url": "https://www.camdencountymuseum.com/mc-events/fall-festival-apple-butter-days/?mc_id=15",
+    "last_checked": "2026-10-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "206 S. Locust St",
+      "town": "Linn Creek",
+      "detail": "Camden County Museum"
+    },
+    "address": null,
+    "phone": "573-873-2990",
+    "website": "camdencountymuseum.com (FunLake)",
+    "email": null,
+    "hours": "9:00 am – 4:00 pm both days",
+    "price_range": null,
+    "status": "past",
+    "bookability": "Admission free",
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-events/events/apple-butter-days-linn-creek-2026.md"
+    ],
+    "sources": [
+      "FunLake Oct 2026 flier; funlake.com fall festivals — 2026-10-05",
+      "https://funlake.com/events?event=2878",
+      "https://www.camdencountymuseum.com/mc-events/fall-festival-apple-butter-days/?mc_id=15"
+    ],
+    "dates": [
+      "2026-10-16",
+      "2026-10-17"
+    ],
+    "start_date": "2026-10-16",
+    "end_date": "2026-10-17",
+    "venue": "Camden County Museum",
+    "tickets": "Admission free",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 16-17, 2026, 9am-4pm, free). source_url was missing, now Camden County Museum (host). Museum page says 'See you next year!' with no 2027 date.",
+    "new_record": false
+  },
+  {
+    "id": "aquapalooza-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Aquapalooza 2026",
+    "source_url": "https://lakeaquapalooza.com/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "82 Aloha Ln",
+      "town": "Sunrise Beach",
+      "detail": "Captain Ron's Bar & Grill"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://lakeaquapalooza.com/; https://captainronsatthelake.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Free (official site)",
+    "tags": [],
+    "notes": "Noon–5 p.m. Benne Media. Lineup: Well Hungarians, Tom Bryant Band, Super Jam. Annual — 2027 date not invented.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://lakeaquapalooza.com/",
+      "https://captainronsatthelake.com/events/"
+    ],
+    "dates": [
+      "2026-07-18"
+    ],
+    "start_date": "2026-07-18",
+    "end_date": "2026-07-18",
+    "venue": "Captain Ron's Bar & Grill",
+    "tickets": "Free (official site)",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Jul 18, 2026). lakeaquapalooza.com still shows the July 18, 2026 edition; no 2027 date posted.",
+    "new_record": false
+  },
+  {
+    "id": "bridge-and-dam-races-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "Bridge and Dam Races 2027 (5K, 10K, Half Marathon)",
+    "source_url": "https://bridgeanddam.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Bagnell Dam Strip",
+      "town": "Lake Ozark",
+      "detail": "Historical Bagnell Dam Strip"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://bridgeanddam.com/",
+    "email": null,
+    "hours": "7:30 AM start",
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": "Register through RunSignUp (link on bridgeanddam.com)",
+    "tags": [],
+    "notes": "Run by FundRuns and the Lake of the Ozarks Runners; benefits Lake-area charities. Fees not on the home page. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://bridgeanddam.com/"
+    ],
+    "dates": [
+      "2027-04-10"
+    ],
+    "start_date": "2027-04-10",
+    "end_date": "2027-04-10",
+    "venue": "Bagnell Dam Strip",
+    "tickets": null,
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "race",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date and start time on official race page."
+  },
+  {
+    "id": "clint-black-and-midland-live-in-concert-8-nights-only",
+    "category": "events",
+    "record_type": "event",
+    "name": "Clint Black & Midland – Live in Concert: 8 Nights Only",
+    "source_url": "https://ozarksamphitheater.com/all-events/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "2629 North Business Route 5",
+      "town": "Camdenton",
+      "detail": "Ozarks Amphitheater"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://ozarksamphitheater.com/all-events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "https://ozarksamphitheater.com/all-events/",
+    "tags": [],
+    "notes": "Show time 7:00 pm. Last published amphitheater show on all-events list as of 2026-09-05.",
+    "source_files": [
+      "ozarks-events/events/clint-black-midland-ozarks-amphitheater-2026-10-10.md",
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://ozarksamphitheater.com/all-events/"
+    ],
+    "dates": [
+      "2026-10-10"
+    ],
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-10",
+    "venue": "Ozarks Amphitheater",
+    "tickets": "https://ozarksamphitheater.com/all-events/",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "concert",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 10, 2026). Ozarks Amphitheater site (checked 2026-12-15) lists no events for this show; address from the site: 2629 North Business Route 5, Camdenton.",
+    "new_record": false
+  },
+  {
+    "id": "eldon-turkey-festival-funlake-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Eldon Turkey Festival",
+    "source_url": "https://funlake.com/fun-lake-blog?rec_id=2",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Eldon",
+      "detail": "Downtown Eldon"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://funlake.com/fun-lake-blog?rec_id=2",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "unknown",
+    "tags": [],
+    "notes": "FunLake fall festivals page. Body text also says Sep 27 9–4 — date inconsistency on same FunLake page; treat Sep 26 headline as primary but reconfirm with Eldon Chamber.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://funlake.com/fun-lake-blog?rec_id=2"
+    ],
+    "dates": [
+      "2026-09-26"
+    ],
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-26",
+    "venue": "Downtown Eldon",
+    "tickets": "unknown",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 26, 2026). Official 2027 date not found on an official page (funlake.com blog lists only 2026). An unofficial listing (lake.com) shows Sep 25, 2027; not confirmed, not used.",
+    "new_record": false
+  },
+  {
+    "id": "fall-food-truck-festival-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Fall Food Truck Festival",
+    "source_url": "https://funlake.com/fun-lake-blog?rec_id=2",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Camdenton",
+      "detail": "Ozarks Amphitheater"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://funlake.com/fun-lake-blog?rec_id=2",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "unknown (FunLake listing)",
+    "tags": [],
+    "notes": "Sat 10 AM–8 PM; Sun 10 AM–5 PM per FunLake fall festivals page.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://funlake.com/fun-lake-blog?rec_id=2"
+    ],
+    "dates": [
+      "2026-09-26",
+      "2026-09-27"
+    ],
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-27",
+    "venue": "Ozarks Amphitheater",
+    "tickets": "unknown (FunLake listing)",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 26-27, 2026). lotofoodtruckfestival.com returned 404 on two tries; no official 2027 date found.",
+    "new_record": false
+  },
+  {
+    "id": "st-patricks-festival-of-lights-shrine-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Festival of Lights at the National Shrine of Mary, Mother of the Church (Laurie)",
+    "source_url": "https://thenationalshrineofmarymotherofthechurch.com/events/festival-of-lights-2/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "176 Marian Dr",
+      "town": "Laurie",
+      "detail": "National Shrine of Mary, Mother of the Church"
+    },
+    "address": "176 Marian Dr., Laurie, MO",
+    "phone": "573-374-6279",
+    "website": "https://thenationalshrineofmarymotherofthechurch.com/events/festival-of-lights-2/",
+    "email": null,
+    "hours": "Nightly 5-10 pm; Cocoa Saturdays in December 6-8 pm",
+    "price_range": "Free",
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "Runs Nov 26, 2026 through Jan 10, 2027. Page also mentions O Holy Night on Dec 13 (past). dates list is every night of the run. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://thenationalshrineofmarymotherofthechurch.com/events/festival-of-lights-2/"
+    ],
+    "dates": [
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06",
+      "2027-01-07",
+      "2027-01-08",
+      "2027-01-09",
+      "2027-01-10"
+    ],
+    "start_date": "2026-11-26",
+    "end_date": "2027-01-10",
+    "venue": "National Shrine of Mary, Mother of the Church",
+    "tickets": "Free; drive-thru or walk the grounds",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "holiday lights",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): run dates and hours confirmed on the Shrine's official page."
+  },
+  {
+    "id": "fourth-annual-powri-stockmod-nationals",
+    "category": "events",
+    "record_type": "event",
+    "name": "Fourth Annual POWRi StockMod Nationals",
+    "source_url": "http://www.lakeozarkspeedway.net/schedules/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "50 Twiggy Lane",
+      "town": "Eldon",
+      "detail": "Lake Ozark Speedway"
+    },
+    "address": null,
+    "phone": null,
+    "website": "http://www.lakeozarkspeedway.net/schedules/ | http://www.lakeozarkspeedway.net/press/article/194410",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "https://www.myracepass.com/tracks/1863/tickets/1503597; competitor pre-reg https://www.myracepass.com/sanctions/1011/registrations/14514",
+    "tags": [],
+    "notes": "Thu practice; Fri preliminary; Sat championship. Includes 4 State Dirt Late Model Series.",
+    "source_files": [
+      "ozarks-events/events/powri-stockmod-nationals-2026.md",
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "http://www.lakeozarkspeedway.net/schedules/ | http://www.lakeozarkspeedway.net/press/article/194410",
+      "http://www.lakeozarkspeedway.net/schedules/",
+      "http://www.lakeozarkspeedway.net/press/article/194410"
+    ],
+    "dates": [
+      "2026-09-24",
+      "2026-09-25",
+      "2026-09-26"
+    ],
+    "start_date": "2026-09-24",
+    "end_date": "2026-09-26",
+    "venue": "Lake Ozark Speedway",
+    "tickets": "https://www.myracepass.com/tracks/1863/tickets/1503597; competitor pre-reg https://www.myracepass.com/sanctions/1011/registrations/14514",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "speedway",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past; Lake Ozark Speedway schedule shows the Sep 25-26, 2026 StockMod Nationals as 'Rain Out' (practice Sep 24 also rain out). Speedway site lists only the 2026 schedule; no 2027 date for this event.",
+    "new_record": false
+  },
+  {
+    "id": "frank-s-swap-fall-meadowlands-trading-days-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Frank's Swap Fall Meadowlands Trading Days 2027",
+    "source_url": "https://jacobscave.com/franks-swap",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "23114 Hwy TT",
+      "town": "Versailles",
+      "detail": "Jacob's Cave"
+    },
+    "address": null,
+    "phone": "573-378-4374",
+    "website": "https://jacobscave.com/franks-swap",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "Midwest swap meet at Jacob's Cave grounds; schedule on site.",
+    "source_files": [
+      "ozarks-events/events/franks-swap-fall-2026.md"
+    ],
+    "sources": [
+      "FunLake Oct 2026 events flier; FunLake fall festivals — 2026-10-05",
+      "https://jacobscave.com/franks-swap"
+    ],
+    "dates": [
+      "2027-09-30",
+      "2027-10-01",
+      "2027-10-02",
+      "2027-10-03"
+    ],
+    "start_date": "2027-09-30",
+    "end_date": "2027-10-03",
+    "venue": "Jacob's Cave Meadowlands",
+    "verification": "verified",
+    "event_kind": "festival / swap meet",
+    "verification_status": "updated",
+    "verification_note": "Re-dated: Jacob's Cave Frank's Swap page lists Fall Sept 30, Oct 1, 2, 3, 2027. Spring (Apr 1-4) and Summer (Jun 3-6) 2027 added as new records. 2026 edition was Oct 1-4.",
+    "new_record": false
+  },
+  {
+    "id": "frank-s-swap-spring-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "Frank's Swap Spring Meadowlands Trading Days 2027",
+    "source_url": "https://jacobscave.com/franks-swap",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "23114 Hwy TT",
+      "town": "Versailles",
+      "detail": "Jacob's Cave"
+    },
+    "address": null,
+    "phone": "573-789-3494",
+    "website": "https://jacobscave.com/franks-swap",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://jacobscave.com/franks-swap"
+    ],
+    "dates": [
+      "2027-04-01",
+      "2027-04-02",
+      "2027-04-03",
+      "2027-04-04"
+    ],
+    "start_date": "2027-04-01",
+    "end_date": "2027-04-04",
+    "venue": "Jacob's Cave",
+    "tickets": null,
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "swap meet",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): dates on Jacob's Cave Frank's Swap page."
+  },
+  {
+    "id": "frank-s-swap-summer-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "Frank's Swap Summer Meadowlands Trading Days 2027",
+    "source_url": "https://jacobscave.com/franks-swap",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "23114 Hwy TT",
+      "town": "Versailles",
+      "detail": "Jacob's Cave"
+    },
+    "address": null,
+    "phone": "573-789-3494",
+    "website": "https://jacobscave.com/franks-swap",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://jacobscave.com/franks-swap"
+    ],
+    "dates": [
+      "2027-06-03",
+      "2027-06-04",
+      "2027-06-05",
+      "2027-06-06"
+    ],
+    "start_date": "2027-06-03",
+    "end_date": "2027-06-06",
+    "venue": "Jacob's Cave",
+    "tickets": null,
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "swap meet",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): dates on Jacob's Cave Frank's Swap page."
+  },
+  {
+    "id": "masada-on-water-golf-gdg-2026-09-13",
+    "category": "events",
+    "record_type": "event",
+    "name": "Frankie & Louie's 17th Annual On The Water Golf / Masada (GDG lead)",
+    "source_url": null,
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Sunrise Beach",
+      "detail": "Franky & Louie's (GDG)"
+    },
+    "address": null,
+    "phone": null,
+    "website": null,
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "unknown",
+    "tags": [],
+    "notes": "Could not verify Masada on-water golf under this name. Verified same weekend: Franky & Louie's 11th Annual Charity Golf at Deer Chase (separate entry).",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "GDG 2026 calendar — discovery only"
+    ],
+    "dates": [
+      "2026-09-13"
+    ],
+    "start_date": "2026-09-13",
+    "end_date": "2026-09-13",
+    "venue": "Franky & Louie's (GDG)",
+    "tickets": "unknown",
+    "rain_plan": "unknown",
+    "verification": "gdg-lead-unverified",
+    "event_kind": "charity",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past/unverified GDG lead. No official page found for a '17th Annual On The Water Golf / Masada' on Sep 13 (official listings show only the 11th Annual Franky & Louie's Charity Golf at Deer Chase on Sep 13, 2026). source_url remains missing: no official source exists to cite.",
+    "new_record": false
+  },
+  {
+    "id": "franky-louies-charity-golf-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Franky & Louie's 11th Annual Charity Golf Tournament",
+    "source_url": "https://www.lakeexpo.com/calendar/upcoming_events/franky-louies-11th-annual-charity-golf-tournament/event_2b01950a-a3f7-41b2-a4f7-81706338baec.html",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "770 Deer Chase Road",
+      "town": "Linn Creek",
+      "detail": "The Golf Club at Deer Chase"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.lakeexpo.com/calendar/upcoming_events/franky-louies-11th-annual-charity-golf-tournament/event_2b01950a-a3f7-41b2-a4f7-81706338baec.html",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Call Share the Harvest 573-873-5855 or email director@sharetheharvestfoodpantry.org; $550/team (lakeexpo)",
+    "tags": [],
+    "notes": "10 a.m. shotgun; benefits Share The Harvest Food Pantry. GDG listed a different Masada '17th Annual On The Water Golf' for same date — see gaps (unverified).",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.lakeexpo.com/calendar/upcoming_events/franky-louies-11th-annual-charity-golf-tournament/event_2b01950a-a3f7-41b2-a4f7-81706338baec.html",
+      "https://funlake.com/EVENTS?event=2311"
+    ],
+    "dates": [
+      "2026-09-13"
+    ],
+    "start_date": "2026-09-13",
+    "end_date": "2026-09-13",
+    "venue": "Deer Chase Golf Course",
+    "tickets": "Call Share the Harvest 573-873-5855 or email director@sharetheharvestfoodpantry.org; $550/team (lakeexpo)",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "charity",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 13, 2026, Golf Club at Deer Chase, 770 Deer Chase Road, Linn Creek; benefits Share the Harvest Food Pantry, 573-873-5855). No 2027 date found on funlake.com (CVB) or Franky & Louie's site.",
+    "new_record": false
+  },
+  {
+    "id": "gravois-halloween-pub-crawl-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Gravois Halloween Pub Crawl 2026",
+    "source_url": "https://funlake.com/events?event=2910",
+    "last_checked": "2026-10-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "423 Valley Rd",
+      "town": "Gravois Mills",
+      "detail": "Multiple locations"
+    },
+    "address": null,
+    "phone": null,
+    "website": "Facebook event linked from FunLake flier",
+    "email": null,
+    "hours": "6:00 pm – 1:00 am",
+    "price_range": null,
+    "status": "past",
+    "bookability": null,
+    "tags": [],
+    "notes": "Confirm current Facebook event details day-of.",
+    "source_files": [
+      "ozarks-events/events/gravois-halloween-pub-crawl-2026.md"
+    ],
+    "sources": [
+      "FunLake Oct 2026 events flier — 2026-10-05",
+      "https://funlake.com/events?event=2910"
+    ],
+    "dates": [
+      "2026-10-31"
+    ],
+    "start_date": "2026-10-31",
+    "end_date": "2026-10-31",
+    "venue": "Multiple locations",
+    "verification": "verified (FunLake flier listing)",
+    "event_kind": "holiday / nightlife",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 31, 2026, 6pm). source_url was missing, now the Lake of the Ozarks CVB (funlake.com) listing; address on listing 423 Valley Rd, Gravois Mills. No 2027 date.",
+    "new_record": false
+  },
+  {
+    "id": "halloween-on-the-bagnell-dam-strip-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Halloween on the Bagnell Dam Strip 2026",
+    "source_url": "https://visitbagnelldam.com",
+    "last_checked": "2026-10-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Bagnell Dam Blvd (Bagnell Dam Strip)",
+      "town": "Lake Ozark",
+      "detail": "Bagnell Dam Strip"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://visitbagnelldam.com",
+    "email": null,
+    "hours": "2:00 pm – 4:00 pm",
+    "price_range": null,
+    "status": "past",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-events/events/halloween-bagnell-dam-strip-2026.md"
+    ],
+    "sources": [
+      "FunLake Oct 2026 events flier — 2026-10-05",
+      "https://lakebdsa.org/event/halloween-on-the-strip-2026/"
+    ],
+    "dates": [
+      "2026-10-31"
+    ],
+    "start_date": "2026-10-31",
+    "end_date": "2026-10-31",
+    "venue": "Bagnell Dam Strip",
+    "verification": "verified",
+    "event_kind": "holiday",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 31, 2026, 2-4 pm). BDSA 2026 event page exists; no 2027 date posted (visitbagnelldam.com and lakebdsa.org checked).",
+    "new_record": false
+  },
+  {
+    "id": "osage-beach-holiday-lights-city-park-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Holiday Lights at Osage Beach City Park",
+    "source_url": "https://www.osagebeach-mo.gov/2347/Holiday-Lights-at-Osage-Beach-City-Park",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "950 Hatchery Rd",
+      "town": "Osage Beach",
+      "detail": "Osage Beach City Park (address from City's Fall Festival page; the lights page names only 'Osage Beach City Park')"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.osagebeach-mo.gov/2347/Holiday-Lights-at-Osage-Beach-City-Park",
+    "email": null,
+    "hours": "Nightly 5:00-9:00 PM, weather dependent",
+    "price_range": "Free, donations accepted",
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "Nov 27-Dec 31, 2026. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://www.osagebeach-mo.gov/2347/Holiday-Lights-at-Osage-Beach-City-Park",
+      "https://osagebeach-mo.gov/2325/Fall-Festival"
+    ],
+    "dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-31",
+    "venue": "Osage Beach City Park",
+    "tickets": "Free drive-through; donations accepted",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "holiday lights",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): dates/hours on City of Osage Beach official page. Park address 950 Hatchery Rd taken from the City's Fall Festival page."
+  },
+  {
+    "id": "home-business-lake-living-expo-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "Home, Business and Lake Living EXPO 2027",
+    "source_url": "https://camdentonchamber.com/home-business-lake-living-expo/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "315 Four Seasons Drive",
+      "town": "Lake Ozark",
+      "detail": "Lodge of Four Seasons Exhibition Center (address from the Lodge's official contact page)"
+    },
+    "address": null,
+    "phone": "573-346-2227",
+    "website": "https://camdentonchamber.com/home-business-lake-living-expo/",
+    "email": "info@camdentonchamber.com",
+    "hours": "Fri Feb 26 3-7 pm; Sat Feb 27 9 am-3 pm",
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "Organized by Camdenton Area Chamber of Commerce. Admission price not stated on the Chamber page. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://camdentonchamber.com/home-business-lake-living-expo/",
+      "https://4seasonsresort.com/contact-us/"
+    ],
+    "dates": [
+      "2027-02-26",
+      "2027-02-27"
+    ],
+    "start_date": "2027-02-26",
+    "end_date": "2027-02-27",
+    "venue": "Lodge of Four Seasons Exhibition Center",
+    "tickets": null,
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "expo",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): dates/times/venue on official Camdenton Chamber page; venue address from the Lodge of Four Seasons official contact page (4seasonsresort.com)."
+  },
+  {
+    "id": "honky-tonk-fest-the-fish-gdg-2026-09-26",
+    "category": "events",
+    "record_type": "event",
+    "name": "Honky Tonk Fest (GDG lead)",
+    "source_url": "https://thefishandcompany.com/camdenton-mm-31-the-fish-and-co-events",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "unknown / Linn Creek area (The Fish & Co.)",
+      "detail": "The Fish (GDG)"
+    },
+    "address": null,
+    "phone": null,
+    "website": null,
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "unknown",
+    "tags": [],
+    "notes": "No official The Fish / Humanitix LOZ page found confirming Sep 26 2026. Do not treat date as confirmed.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "GDG 2026 calendar page Sep listing — discovery only; /workspace/ozarks-events/_raw/gdg-leads/calendar-pages-4-11.md",
+      "https://thefishandcompany.com/",
+      "https://thefishandcompany.com/camdenton-mm-31-the-fish-and-co-events"
+    ],
+    "dates": [
+      "2026-09-26"
+    ],
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-26",
+    "venue": "The Fish (GDG)",
+    "tickets": "unknown",
+    "rain_plan": "unknown",
+    "verification": "gdg-lead-unverified",
+    "event_kind": "festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Unverified GDG lead, past. The Fish and Co (Camdenton, MM 31) official events page says 'We are updating our events' and its site says closed, reopening March 12, 2027. No Honky Tonk Fest date found anywhere official. source_url was missing, now the venue's events page.",
+    "new_record": false
+  },
+  {
+    "id": "hot-summer-nights-finale-2026-09-11",
+    "category": "events",
+    "record_type": "event",
+    "name": "Hot Summer Nights — Salute to Our Heroes (series finale)",
+    "source_url": "https://funlake.com/hot-summer-nights",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Lake Ozark",
+      "detail": "Bagnell Dam Strip"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://funlake.com/hot-summer-nights; https://www.lakeexpo.com/calendar/upcoming_events/hot-summer-nights-summer-dreams/event_75183295-1e3b-4b8d-b72b-786ba7ce3673.html",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Free admission & participation; no registration required (FunLake)",
+    "tags": [],
+    "notes": "5:00–9:30 pm. 2026 series dates published: May 8, Jun 5, Jul 10, Aug 14, Sep 11. Theme Summer Dreams.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://funlake.com/hot-summer-nights",
+      "https://www.lakeexpo.com/calendar/upcoming_events/hot-summer-nights-summer-dreams/event_75183295-1e3b-4b8d-b72b-786ba7ce3673.html"
+    ],
+    "dates": [
+      "2026-09-11"
+    ],
+    "start_date": "2026-09-11",
+    "end_date": "2026-09-11",
+    "venue": "Bagnell Dam Strip",
+    "tickets": "Free admission & participation; no registration required (FunLake)",
+    "rain_plan": "Rain or shine (FunLake / lakeexpo)",
+    "verification": "verified",
+    "event_kind": "car-show",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (series finale Sep 11, 2026). funlake.com Hot Summer Nights page carries no 2027 dates yet.",
+    "new_record": false
+  },
+  {
+    "id": "high-limit-racing-lake-ozark-speedway-2027-05-08",
+    "category": "events",
+    "record_type": "event",
+    "name": "Interstate Batteries High Limit Racing at Lake Ozark Speedway (May 2027)",
+    "source_url": "https://highlimitracing.ticketspice.com/2027-lake-ozark-may",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "50 Twiggy Lane",
+      "town": "Eldon",
+      "detail": "Lake Ozark Speedway"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://highlimitracing.ticketspice.com/2027-lake-ozark-may",
+    "email": null,
+    "hours": null,
+    "price_range": "Adults $40, children 6-12 $20, 5 and under free (+$1.75/ticket fee; +$5 day-of)",
+    "status": "upcoming",
+    "bookability": "Tickets at highlimitracing.ticketspice.com",
+    "tags": [],
+    "notes": "First of two 2027 High Limit stops at Lake Ozark. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://highlimitracing.ticketspice.com/2027-lake-ozark-may",
+      "https://www.highlimitracing.com/schedules"
+    ],
+    "dates": [
+      "2027-05-08"
+    ],
+    "start_date": "2027-05-08",
+    "end_date": "2027-05-08",
+    "venue": "Lake Ozark Speedway",
+    "tickets": "GA adults $40, children 6-12 $20, 5 and under free; ticket fee $1.75 per ticket; GA rises $5 day-of",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "race",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date and prices on official ticket page; address from Lake Ozark Speedway site."
+  },
+  {
+    "id": "high-limit-racing-lake-ozark-speedway-2027-10-01",
+    "category": "events",
+    "record_type": "event",
+    "name": "Interstate Batteries High Limit Racing at Lake Ozark Speedway (October 2027)",
+    "source_url": "https://www.highlimitracing.com/schedules",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "50 Twiggy Lane",
+      "town": "Eldon",
+      "detail": "Lake Ozark Speedway"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.highlimitracing.com/schedules",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "Second 2027 High Limit stop at Lake Ozark (Fri Oct 1, 2027, per High Limit schedule). Ticket page not found yet. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://www.highlimitracing.com/schedules",
+      "http://www.lakeozarkspeedway.net/schedules/"
+    ],
+    "dates": [
+      "2027-10-01"
+    ],
+    "start_date": "2027-10-01",
+    "end_date": "2027-10-01",
+    "venue": "Lake Ozark Speedway",
+    "tickets": null,
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "race",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date on High Limit Racing official schedule; address from Lake Ozark Speedway site."
+  },
+  {
+    "id": "kolby-cooper-lazy-gators-2026-09-17",
+    "category": "events",
+    "record_type": "event",
+    "name": "Kolby Cooper",
+    "source_url": "https://www.lazygators.com/events",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "Sweet William Rd",
+      "town": "Lake Ozark",
+      "detail": "Lazy Gators (adjacent to Shady Gators); site says '7MM - Lake of the Ozarks', no arm named"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.lazygators.com/events",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "https://www.lazygators.com/events",
+    "tags": [],
+    "notes": "Doors 7:30 PM.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.lazygators.com/events"
+    ],
+    "dates": [
+      "2026-09-17"
+    ],
+    "start_date": "2026-09-17",
+    "end_date": "2026-09-17",
+    "venue": "Lazy Gators",
+    "tickets": "https://www.lazygators.com/events",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "concert",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 17, 2026). lazygators.com events page shows no events listed. Site gives address Sweet William Rd, Lake Ozark, 7MM.",
+    "new_record": false
+  },
+  {
+    "id": "peoples-race-lo-speedway-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Labor Day at the Lake: The People's Race (Jason Russell Memorial)",
+    "source_url": "http://www.lakeozarkspeedway.net/schedules/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "50 Twiggy Lane",
+      "town": "Eldon",
+      "detail": "Lake Ozark Speedway"
+    },
+    "address": null,
+    "phone": null,
+    "website": "http://www.lakeozarkspeedway.net/schedules/; http://www.lakeozarkspeedway.net/press/2026/article/187890",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "https://www.myracepass.com/tracks/1863/tickets/1503561 (Sat); https://www.myracepass.com/tracks/1863/tickets/1503573 (Sun); also via lakeozarkspeedway.net Get Tickets",
+    "tags": [],
+    "notes": "POWRi 410 Outlaw Sprint League & USRA Heartland Modified Tour. Adult GA $30 published on speedway press.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "http://www.lakeozarkspeedway.net/schedules/",
+      "http://www.lakeozarkspeedway.net/press/2026/article/187890"
+    ],
+    "dates": [
+      "2026-09-05",
+      "2026-09-06"
+    ],
+    "start_date": "2026-09-05",
+    "end_date": "2026-09-06",
+    "venue": "Lake Ozark Speedway",
+    "tickets": "https://www.myracepass.com/tracks/1863/tickets/1503561 (Sat); https://www.myracepass.com/tracks/1863/tickets/1503573 (Sun); also via lakeozarkspeedway.net Get Tickets",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "speedway",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 5-6, 2026). Lake Ozark Speedway site shows only the 2026 schedule plus a Nov 23, 2026 release that High Limit Racing returns twice in 2027 (see new records); no 2027 People's Race date.",
+    "new_record": false
+  },
+  {
+    "id": "lake-of-the-ozarks-polar-plunge-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "Lake of the Ozarks Polar Plunge (Special Olympics Missouri)",
+    "source_url": "https://www.plungemo.org/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "711 Public Beach Rd",
+      "town": "Osage Beach",
+      "detail": "Grand Glaize Beach (Public Beach No. 2); road address as published on the Big Bass Bash organizer page for Grand Glaize State Park, Osage Beach"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.plungemo.org/",
+    "email": null,
+    "hours": "Strut 10 AM; Plunge 2 PM",
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": "Register for plunge or strut at plungemo.org",
+    "tags": [],
+    "notes": "Benefits Special Olympics Missouri. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://www.plungemo.org/",
+      "https://midwestfishtournaments.com/big-bass-bash-event-info-loz-spring/"
+    ],
+    "dates": [
+      "2027-02-27"
+    ],
+    "start_date": "2027-02-27",
+    "end_date": "2027-02-27",
+    "venue": "Grand Glaize Beach",
+    "tickets": "Register at plungemo.org (fundraising minimums not on the main page)",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "charity",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date, beach and times on official Special Olympics Missouri page. Road 711 Public Beach Rd is the Grand Glaize park address on midwestfishtournaments.com; plungemo.org itself publishes no street."
+  },
+  {
+    "id": "38th-annual-lake-of-the-ozarks-shootout-race-days",
+    "category": "events",
+    "record_type": "event",
+    "name": "Lake of the Ozarks Shootout 39 (Race Days)",
+    "source_url": "https://www.lakeoftheozarksshootout.com/lotoshootout2026",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Jeffries Rd",
+      "town": "Osage Beach",
+      "detail": "Race HQ Dog Days & The Oasis; course near the 2-mile mark of the Grand Glaize Arm (per official page)"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.lakeoftheozarksshootout.com/event-details/shootout-38-saturday-race-day-1 | https://www.lakeoftheozarksshootout.com/lotoshootoutevents",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": "https://www.lakeoftheozarksshootout.com/ (past)",
+    "tags": [],
+    "notes": "Sat 9 AM–5 PM; Sun 8:30 AM–5 PM. Related Shootout Week events Aug 25–30 published on official site. Top Gun 2026: American Ethanol 215 mph (lakeexpo race report).",
+    "source_files": [
+      "ozarks-events/events/shootout-38-2026.md",
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.lakeoftheozarksshootout.com/event-details/shootout-38-saturday-race-day-1 | https://www.lakeoftheozarksshootout.com/lotoshootoutevents",
+      "https://www.lakeoftheozarksshootout.com/event-details/shootout-38-saturday-race-day-1",
+      "https://www.lakeoftheozarksshootout.com/lotoshootoutevents",
+      "https://www.lakeoftheozarksshootout.com/lotoshootout2026"
+    ],
+    "dates": [
+      "2027-08-28",
+      "2027-08-29"
+    ],
+    "start_date": "2027-08-28",
+    "end_date": "2027-08-29",
+    "venue": "Race Headquarters: Dog Days & The Oasis",
+    "tickets": "https://www.lakeoftheozarksshootout.com/ (past)",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "boat-race",
+    "verification_status": "updated",
+    "verification_note": "Re-dated: official Shootout race-weekend page now reads 'Shootout 39 | Race Days, Aug 28-29, 2027, Osage Beach' (Sat racing 9:00 AM-5:00 PM, Sun 8:30 AM-5:00 PM; race HQ Dog Days & The Oasis, Jeffries Rd; course near the 2-mile mark of the Grand Glaize Arm, new for 2027). 2026 edition (Shootout 38) was Aug 29-30.",
+    "new_record": false
+  },
+  {
+    "id": "lake-ozark-christmas-parade-bagnell-dam-annual",
+    "category": "events",
+    "record_type": "event",
+    "name": "Lake Ozark / Bagnell Dam Strip Christmas Parade (annual)",
+    "source_url": "http://lakechristmasparade.com/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Bagnell Dam Blvd (Bagnell Dam Strip)",
+      "town": "Lake Ozark",
+      "detail": "Line-up at junction of HH and Bagnell Dam Blvd"
+    },
+    "address": null,
+    "phone": null,
+    "website": "http://lakechristmasparade.com/; https://www.lake.com/events/lake-ozark-christmas-parade/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Entry forms historically via lakechristmasparade.com / Bagnell Dam Strip Association",
+    "tags": [],
+    "notes": "Official BDSA site still shows 41st Annual Dec 13 2025. lake.com lists Dec 12 2026 but is not official — do not confirm 2026 date until BDSA publishes.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "http://lakechristmasparade.com/",
+      "https://www.lake.com/events/lake-ozark-christmas-parade/"
+    ],
+    "dates": [
+      "2026-12-12"
+    ],
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "venue": "Bagnell Dam Strip",
+    "tickets": "Entry forms historically via lakechristmasparade.com / Bagnell Dam Strip Association",
+    "rain_plan": "unknown",
+    "verification": "gdg-lead-unverified",
+    "event_kind": "holiday",
+    "verification_status": "unconfirmed",
+    "verification_note": "Record had no date. Official site (lakechristmasparade.com) shows the 42nd Annual parade was Saturday Dec 12, 2026, 1:00 pm on Bagnell Dam Strip (line-up 11:30 am at HH and Bagnell Dam Blvd), theme 'Americana Christmas'. Now past; no 2027 date posted.",
+    "new_record": false
+  },
+  {
+    "id": "lomda-fall-in-water-boat-show",
+    "category": "events",
+    "record_type": "event",
+    "name": "LOMDA Fall In-Water Boat Show",
+    "source_url": "https://lakeozarkboatdealers.com/boat-shows/fall-in-water-boat-show/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "19",
+      "arm": null,
+      "road": "1232 Jeffries Road",
+      "town": "Osage Beach",
+      "detail": "Dog Days Bar & Grill; '19 MM by Water' per LOMDA (no arm named)"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://lakeozarkboatdealers.com/boat-shows/fall-in-water-boat-show/ | https://funlake.com/lomda-boat-shows",
+    "email": null,
+    "hours": "Fri 1-7 pm, Sat 10 am-7 pm, Sun 10 am-4 pm",
+    "price_range": "$10 adults; kids 12 and under free",
+    "status": "upcoming",
+    "bookability": "$7 adults; kids 12 & under free (LOMDA official)",
+    "tags": [],
+    "notes": "Hours: Fri 1–7 pm; Sat 10 am–7 pm (LOMDA; FunLake Sat lists 10–6 — prefer LOMDA); Sun 10 am–4 pm. 19 MM by water.",
+    "source_files": [
+      "ozarks-events/events/fall-in-water-boat-show-2026.md",
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://lakeozarkboatdealers.com/boat-shows/fall-in-water-boat-show/ | https://funlake.com/lomda-boat-shows",
+      "https://lakeozarkboatdealers.com/boat-shows/fall-in-water-boat-show/",
+      "https://funlake.com/lomda-boat-shows"
+    ],
+    "dates": [
+      "2027-09-24",
+      "2027-09-25",
+      "2027-09-26"
+    ],
+    "start_date": "2027-09-24",
+    "end_date": "2027-09-26",
+    "venue": "Dog Days Bar & Grill",
+    "tickets": "$10 adults; kids 12 and under free",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "boat-show",
+    "verification_status": "updated",
+    "verification_note": "Re-dated: official LOMDA page lists Fall In-Water Boat Show September 24-26, 2027 at Dog Days (19 MM by water). Admission $10 adults, kids 12 and under free. Hours Fri 1-7 pm, Sat 10 am-7 pm, Sun 10 am-4 pm. 2026 edition was Sep 25-27.",
+    "new_record": false
+  },
+  {
+    "id": "lomda-spring-in-water-boat-show-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "LOMDA Spring In-Water Boat Show 2027",
+    "source_url": "https://lakeozarkboatdealers.com/boat-shows/spring-in-water-boat-show/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "19",
+      "arm": null,
+      "road": "1232 Jeffries Road",
+      "town": "Osage Beach",
+      "detail": "Dog Days Bar & Grill; '19 MM by Water' per LOMDA (no arm named)"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://lakeozarkboatdealers.com/boat-shows/spring-in-water-boat-show/",
+    "email": "director@lakeozarkboatdealers.com",
+    "hours": "Fri 1-7 pm, Sat 10 am-7 pm, Sun 10 am-4 pm",
+    "price_range": "$10 adults; kids 12 and under free",
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://lakeozarkboatdealers.com/boat-shows/spring-in-water-boat-show/"
+    ],
+    "dates": [
+      "2027-04-16",
+      "2027-04-17",
+      "2027-04-18"
+    ],
+    "start_date": "2027-04-16",
+    "end_date": "2027-04-18",
+    "venue": "Dog Days Bar & Grill",
+    "tickets": "$10 adults; kids 12 and under free",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "boat show",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date, hours and admission on official LOMDA page."
+  },
+  {
+    "id": "loto-blues-festival-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "LOTO Blues Festival 2026",
+    "source_url": "https://captainronsatthelake.com/events",
+    "last_checked": "2026-10-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "82 Aloha Ln",
+      "town": "Sunrise Beach",
+      "detail": "Captain Ron's Bar & Grill"
+    },
+    "address": null,
+    "phone": "573-374-5852",
+    "website": "https://captainronsatthelake.com/events",
+    "email": null,
+    "hours": "12:00 pm – 6:00 pm",
+    "price_range": null,
+    "status": "past",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-events/events/loto-blues-festival-2026.md"
+    ],
+    "sources": [
+      "FunLake Oct 2026 events flier — 2026-10-05",
+      "https://funlake.com/events?event=2907"
+    ],
+    "dates": [
+      "2026-10-11"
+    ],
+    "start_date": "2026-10-11",
+    "end_date": "2026-10-11",
+    "venue": "Captain Ron's",
+    "verification": "verified",
+    "event_kind": "festival / music",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 11, 2026, 12-6 pm, free, Captain Ron's). Official listings show no 2027 date.",
+    "new_record": false
+  },
+  {
+    "id": "monster-trucks-lo-speedway-2026-10-03",
+    "category": "events",
+    "record_type": "event",
+    "name": "Monster Trucks at Lake Ozark Speedway",
+    "source_url": "http://www.lakeozarkspeedway.net/schedules/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "50 Twiggy Lane",
+      "town": "Eldon",
+      "detail": "Lake Ozark Speedway"
+    },
+    "address": null,
+    "phone": null,
+    "website": "http://www.lakeozarkspeedway.net/schedules/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Via lakeozarkspeedway.net schedule",
+    "tags": [],
+    "notes": "Listed on official 2026 schedule as Oct 3 Monster Trucks.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "http://www.lakeozarkspeedway.net/schedules/"
+    ],
+    "dates": [
+      "2026-10-03"
+    ],
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-03",
+    "venue": "Lake Ozark Speedway",
+    "tickets": "Via lakeozarkspeedway.net schedule",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "speedway",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 3, 2026). Lake Ozark Speedway site shows no 2027 date for this event.",
+    "new_record": false
+  },
+  {
+    "id": "margaritaville-new-years-eve-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "New Year's Eve 2026 at Margaritaville Lake Resort",
+    "source_url": "https://www.margaritavilleresortlakeoftheozarks.com/events/osage-beach/new-years-eve-2026",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "494 Tan Tar A Drive",
+      "town": "Osage Beach",
+      "detail": "Paradise Ballroom, Margaritaville Lake Resort"
+    },
+    "address": "494 Tan Tar A Drive, Osage Beach, MO 65065",
+    "phone": "573-348-3131",
+    "website": "https://www.margaritavilleresortlakeoftheozarks.com/events/osage-beach/new-years-eve-2026",
+    "email": null,
+    "hours": "7:00 PM - 11:55 PM",
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": "Reservations 1-800-826-8272 / 573-348-3131",
+    "tags": [],
+    "notes": "Music by the AKA Band and The Cherry Pistols; midnight bubbly toast. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://www.margaritavilleresortlakeoftheozarks.com/events/osage-beach/new-years-eve-2026"
+    ],
+    "dates": [
+      "2026-12-31"
+    ],
+    "start_date": "2026-12-31",
+    "end_date": "2026-12-31",
+    "venue": "Margaritaville Lake Resort, Paradise Ballroom",
+    "tickets": "Pricing not published on event page (page says N/A); package includes accommodations; reservations 1-800-826-8272",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "holiday party",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date and venue confirmed on official Margaritaville event page."
+  },
+  {
+    "id": "celebration-cruises-nye-fireworks-cruise-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "New Year's Eve Celebration Cruise (Celebration Cruises)",
+    "source_url": "https://cruiselakeoftheozarks.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1006 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "Celebration Cruises dock; cruise departs 10:00 PM, boards 9:30 PM, returns 12:00 AM"
+    },
+    "address": "1006 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "+1 (573) 480-3212",
+    "website": "https://cruiselakeoftheozarks.com/",
+    "email": null,
+    "hours": "Board 9:30 PM, depart 10:00 PM, return 12:00 AM",
+    "price_range": "$110.00 per adult (21+)",
+    "status": "upcoming",
+    "bookability": "Book via cruiselakeoftheozarks.com or call +1 (573) 480-3212",
+    "tags": [],
+    "notes": "Cruise is non-refundable unless the operator cancels for low turnout. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://cruiselakeoftheozarks.com/"
+    ],
+    "dates": [
+      "2026-12-31"
+    ],
+    "start_date": "2026-12-31",
+    "end_date": "2026-12-31",
+    "venue": "Celebration Cruises",
+    "tickets": "$110.00 per adult, 21+; non-refundable; gourmet buffet, live DJ, champagne toast at midnight, fireworks",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "holiday party",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date, times and price on operator's official page."
+  },
+  {
+    "id": "oktoberfest-1-2k-and-5k-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Oktoberfest 1/2k & 5k 2026",
+    "source_url": "https://runsignup.com/Race/MO/OsageBeach/Oktoberfest5kHalfk",
+    "last_checked": "2026-10-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "5716 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": "The Sanctuary Brewery"
+    },
+    "address": null,
+    "phone": "573-693-0038",
+    "website": null,
+    "email": null,
+    "hours": "10:00 am start",
+    "price_range": null,
+    "status": "past",
+    "bookability": "https://runsignup.com/Race/MO/OsageBeach/Oktoberfest5kHalfk",
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-events/events/oktoberfest-sanctuary-2026.md"
+    ],
+    "sources": [
+      "FunLake Oct 2026 events flier — 2026-10-05"
+    ],
+    "dates": [
+      "2026-10-17"
+    ],
+    "start_date": "2026-10-17",
+    "end_date": "2026-10-17",
+    "venue": "The Sanctuary Brewery",
+    "tickets": "https://runsignup.com/Race/MO/OsageBeach/Oktoberfest5kHalfk",
+    "verification": "verified",
+    "event_kind": "race / festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 17, 2026, The Sanctuary, 5716 Osage Beach Pkwy). RunSignUp page has no 2027 date yet (an unofficial listing suggests Oct 16, 2027; not confirmed).",
+    "new_record": false
+  },
+  {
+    "id": "osage-beach-fall-festival-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Osage Beach Fall Festival",
+    "source_url": "https://osagebeach-mo.gov/2325/Fall-Festival",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "950 Hatchery Rd",
+      "town": "Osage Beach",
+      "detail": "Osage Beach City Park"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://osagebeach-mo.gov/2325/Fall-Festival",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Free kids activities published; contact Parks (573) 302-2000 ext. 3000",
+    "tags": [],
+    "notes": "11:00am–5:00pm. 950 Hatchery Rd.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://osagebeach-mo.gov/2325/Fall-Festival"
+    ],
+    "dates": [
+      "2026-10-10"
+    ],
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-10",
+    "venue": "Osage Beach City Park",
+    "tickets": "Free kids activities published; contact Parks (573) 302-2000 ext. 3000",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 10, 2026, 11am-5pm, Osage Beach City Park, 950 Hatchery Rd). City page still shows 2026; no 2027 date.",
+    "new_record": false
+  },
+  {
+    "id": "ozark-howler-ghost-walk-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Ozark Howler Ghost Walk 2026",
+    "source_url": "https://starkcaverns.com",
+    "last_checked": "2026-10-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "125 Cave Drive",
+      "town": "Eldon",
+      "detail": "Stark Caverns"
+    },
+    "address": null,
+    "phone": "573-867-2283",
+    "website": "https://starkcaverns.com",
+    "email": null,
+    "hours": "5:30 pm – 7:30 pm",
+    "price_range": null,
+    "status": "past",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-events/events/ozark-howler-ghost-walk-2026.md"
+    ],
+    "sources": [
+      "FunLake Oct 2026 events flier — 2026-10-05"
+    ],
+    "dates": [
+      "2026-10-09",
+      "2026-10-31"
+    ],
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-31",
+    "venue": "Stark Caverns",
+    "verification": "verified",
+    "event_kind": "seasonal / haunted tour",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 9-31, 2026). starkcaverns.com shows no 2027 dates. Address on site: 125 Cave Drive, Eldon.",
+    "new_record": false
+  },
+  {
+    "id": "pbc-fall-fun-run-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Performance Boat Center Fall Fun Run",
+    "source_url": "https://www.performanceboatcenter.com/events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1650 Yacht Club Dr",
+      "town": "Osage Beach",
+      "detail": "Performance Boat Center"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.performanceboatcenter.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": "Register via https://www.performanceboatcenter.com/events/",
+    "tags": [],
+    "notes": "End-of-season fun run; all welcome.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.performanceboatcenter.com/events/"
+    ],
+    "dates": [
+      "2027-10-02"
+    ],
+    "start_date": "2027-10-02",
+    "end_date": "2027-10-02",
+    "venue": "Performance Boat Center (start)",
+    "tickets": "Register via https://www.performanceboatcenter.com/events/",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "other",
+    "verification_status": "updated",
+    "verification_note": "Re-dated: PBC 2027 lineup lists Fall Fun Run October 2, 2027 (end-of-season, all welcome). 2026 edition was Oct 3.",
+    "new_record": false
+  },
+  {
+    "id": "pbc-fall-open-house-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Performance Boat Center Fall Open House",
+    "source_url": "https://www.performanceboatcenter.com/events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1650 Yacht Club Dr",
+      "town": "Osage Beach",
+      "detail": "Performance Boat Center"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.performanceboatcenter.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": "Register via https://www.performanceboatcenter.com/events/",
+    "tags": [],
+    "notes": "In-house boat show/demos at PBC facility.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.performanceboatcenter.com/events/"
+    ],
+    "dates": [
+      "2027-09-24",
+      "2027-09-25"
+    ],
+    "start_date": "2027-09-24",
+    "end_date": "2027-09-25",
+    "venue": "Performance Boat Center",
+    "tickets": "Register via https://www.performanceboatcenter.com/events/",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "boat-show",
+    "verification_status": "updated",
+    "verification_note": "Re-dated: PBC 2027 lineup lists Fall Open House September 24-25, 2027. 2026 edition was Sep 25-26.",
+    "new_record": false
+  },
+  {
+    "id": "pbc-outboard-fun-run-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "Performance Boat Center Outboard Fun Run 2027",
+    "source_url": "https://www.performanceboatcenter.com/events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1650 Yacht Club Dr",
+      "town": "Osage Beach",
+      "detail": "Performance Boat Center"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.performanceboatcenter.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "Mercury Outboard partnered fun run. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://www.performanceboatcenter.com/events/"
+    ],
+    "dates": [
+      "2027-07-23"
+    ],
+    "start_date": "2027-07-23",
+    "end_date": "2027-07-23",
+    "venue": "Performance Boat Center",
+    "tickets": null,
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "fun run",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date on PBC 2027 events lineup."
+  },
+  {
+    "id": "pbc-shootout-party-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "Performance Boat Center Shootout Party 2027",
+    "source_url": "https://www.performanceboatcenter.com/events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1650 Yacht Club Dr",
+      "town": "Osage Beach",
+      "detail": "Performance Boat Center showroom"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.performanceboatcenter.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "Thursday night before Shootout races: food, drinks, DJ. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://www.performanceboatcenter.com/events/"
+    ],
+    "dates": [
+      "2027-08-26"
+    ],
+    "start_date": "2027-08-26",
+    "end_date": "2027-08-26",
+    "venue": "Performance Boat Center",
+    "tickets": null,
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "party",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date on PBC 2027 events lineup."
+  },
+  {
+    "id": "pbc-spring-fun-run-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "Performance Boat Center Spring Fun Run 2027",
+    "source_url": "https://www.performanceboatcenter.com/events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1650 Yacht Club Dr",
+      "town": "Osage Beach",
+      "detail": "Performance Boat Center"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.performanceboatcenter.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://www.performanceboatcenter.com/events/"
+    ],
+    "dates": [
+      "2027-05-08"
+    ],
+    "start_date": "2027-05-08",
+    "end_date": "2027-05-08",
+    "venue": "Performance Boat Center",
+    "tickets": "Registration open to all powerboats (fee not published)",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "fun run",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date on PBC 2027 events lineup."
+  },
+  {
+    "id": "pbc-spring-open-house-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "Performance Boat Center Spring Open House 2027",
+    "source_url": "https://www.performanceboatcenter.com/events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1650 Yacht Club Dr",
+      "town": "Osage Beach",
+      "detail": "Performance Boat Center"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.performanceboatcenter.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://www.performanceboatcenter.com/events/"
+    ],
+    "dates": [
+      "2027-04-16",
+      "2027-04-17"
+    ],
+    "start_date": "2027-04-16",
+    "end_date": "2027-04-17",
+    "venue": "Performance Boat Center",
+    "tickets": null,
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "boat show",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): date on PBC 2027 events lineup."
+  },
+  {
+    "id": "poly-lift-loto-shootout-poker-run-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "Poly Lift LOTO Shootout Poker Run 2027",
+    "source_url": "https://www.lakeoftheozarksshootout.com/lotoshootoutevents",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1232 Jeffries Road",
+      "town": "Osage Beach",
+      "detail": "Dog Days Bar & Grill"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.lakeoftheozarksshootout.com/lotoshootoutevents",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "Fri before Shootout 39 race days. Date read from the official events page's text via search excerpt (page itself is script-rendered). NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://www.lakeoftheozarksshootout.com/lotoshootoutevents"
+    ],
+    "dates": [
+      "2027-08-27"
+    ],
+    "start_date": "2027-08-27",
+    "end_date": "2027-08-27",
+    "venue": "Dog Days Bar & Grill",
+    "tickets": null,
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "poker run",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): Aug 27, 2027 per official Shootout events page; price not published there."
+  },
+  {
+    "id": "run-what-ya-brung-poker-run-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Run What Ya Brung Poker Run",
+    "source_url": "https://www.lakeoftheozarksshootout.com/event-details/run-what-ya-brung-poker-run",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1232 Jeffries Road",
+      "town": "Osage Beach",
+      "detail": "Dog Days Bar & Grill"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.lakeoftheozarksshootout.com/event-details/run-what-ya-brung-poker-run",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "https://www.lakeoftheozarksshootout.com/event-details/run-what-ya-brung-poker-run (GA tiers from $30–$250 published)",
+    "tags": [],
+    "notes": "12:00 PM–6:00 PM. All boat types welcome. Proceeds benefit Jessica & Malaica Brazil Foundation per secondary listings.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.lakeoftheozarksshootout.com/event-details/run-what-ya-brung-poker-run"
+    ],
+    "dates": [
+      "2026-09-12"
+    ],
+    "start_date": "2026-09-12",
+    "end_date": "2026-09-12",
+    "venue": "Dog Days Bar & Grill (start/end)",
+    "tickets": "https://www.lakeoftheozarksshootout.com/event-details/run-what-ya-brung-poker-run (GA tiers from $30–$250 published)",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "poker-run",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 12, 2026, Dog Days). No 2027 Run What Ya Brung date seen on the Shootout events page (2027 poker run listed there is the Poly Lift LOTO Shootout Poker Run, Aug 27, added as new).",
+    "new_record": false
+  },
+  {
+    "id": "shootout-street-party-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "Shootout on the Strip | Street Party 2027",
+    "source_url": "https://www.performanceboatcenter.com/events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "Bagnell Dam Blvd (Bagnell Dam Strip)",
+      "town": "Lake Ozark",
+      "detail": "Bagnell Dam Strip"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.performanceboatcenter.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "Wednesday before Shootout 39 race days. Date also on Shootout events page (page is script-rendered; date read from its search excerpt). NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://www.performanceboatcenter.com/events/",
+      "https://www.lakeoftheozarksshootout.com/lotoshootoutevents"
+    ],
+    "dates": [
+      "2027-08-25"
+    ],
+    "start_date": "2027-08-25",
+    "end_date": "2027-08-25",
+    "venue": "Bagnell Dam Strip",
+    "tickets": null,
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "confirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15): Aug 25, 2027 on PBC events page (describes the Shootout street party on the Strip) and the Shootout events page."
+  },
+  {
+    "id": "spring-harbor-hop-2027",
+    "category": "events",
+    "record_type": "event",
+    "name": "Spring Harbor Hop 2027",
+    "source_url": "https://funlake.com/events/harbor-hop",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Lake of the Ozarks (lake-wide, 40+ checkpoints)",
+      "detail": "Poker-hand run; checkpoints listed on the page; hands due by 7:00 pm"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://funlake.com/events/harbor-hop",
+    "email": null,
+    "hours": null,
+    "price_range": "$25 donation per seven-card hand; optional 8th bonus card $5",
+    "status": "upcoming",
+    "bookability": null,
+    "tags": [],
+    "notes": "Held first Saturday in May; run by the Lake of the Ozarks CVB. Location incomplete: lake-wide event. NEW in 2026-12-15 refresh.",
+    "source_files": [
+      "ozarks-events/refresh-2026-12-15/events.json"
+    ],
+    "sources": [
+      "https://funlake.com/events/harbor-hop"
+    ],
+    "dates": [
+      "2027-05-01"
+    ],
+    "start_date": "2027-05-01",
+    "end_date": "2027-05-01",
+    "venue": "40+ lakeside checkpoints",
+    "tickets": "$25 donation per seven-card hand; optional 8th bonus card $5",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "poker run",
+    "verification_status": "unconfirmed",
+    "new_record": true,
+    "verification_note": "NEW (added 2026-12-15) but kept unconfirmed under the full-location rule: date (Sat May 1, 2027), $25 per hand and 40+ checkpoints are on the official CVB Harbor Hop page, but it is a lake-wide event with no single published road or mile marker."
+  },
+  {
+    "id": "steve-brink-memorial-shootout-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Steve Brink Memorial Shootout for the Shootout",
+    "source_url": "https://www.lakeoftheozarksshootout.com/event-details/steve-brink-memorial-shootout-for-the-shootout",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Linn Creek",
+      "detail": "Missouri Trapshooters Association"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.lakeoftheozarksshootout.com/event-details/steve-brink-memorial-shootout-for-the-shootout",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "https://www.lakeoftheozarksshootout.com/event-details/steve-brink-memorial-shootout-for-the-shootout (tickets not on sale as of fetch; additional info TBA)",
+    "tags": [],
+    "notes": "Sporting clays & trapshooting 9:00 AM–3:00 PM. 51 Trapshooters Rd.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.lakeoftheozarksshootout.com/event-details/steve-brink-memorial-shootout-for-the-shootout"
+    ],
+    "dates": [
+      "2026-09-20"
+    ],
+    "start_date": "2026-09-20",
+    "end_date": "2026-09-20",
+    "venue": "Missouri Trapshooters Association",
+    "tickets": "https://www.lakeoftheozarksshootout.com/event-details/steve-brink-memorial-shootout-for-the-shootout (tickets not on sale as of fetch; additional info TBA)",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "charity",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 20, 2026). Shootout site 2027 events list has no Steve Brink Memorial date.",
+    "new_record": false
+  },
+  {
+    "id": "stover-rock-island-festival-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Stover Rock Island Festival 2026",
+    "source_url": "https://stoverchamber.com/rock-island-festival",
+    "last_checked": "2026-10-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Stover (edge of lake area)",
+      "detail": "Downtown Stover / Stover City Park"
+    },
+    "address": null,
+    "phone": "573-284-4426",
+    "website": "https://stoverchamber.com/rock-island-festival",
+    "email": null,
+    "hours": "9:00 am – 4:00 pm (FunLake flier)",
+    "price_range": null,
+    "status": "past",
+    "bookability": null,
+    "tags": [],
+    "notes": "FunLake body also mentions Oct 11 in one sentence — prefer flier/headline Oct 10; reconfirm with Stover Chamber.",
+    "source_files": [
+      "ozarks-events/events/stover-rock-island-festival-2026.md"
+    ],
+    "sources": [
+      "FunLake Oct 2026 flier; funlake.com fall festivals — 2026-10-05"
+    ],
+    "dates": [
+      "2026-10-10"
+    ],
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-10",
+    "venue": "Downtown Stover / Stover City Park",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 10, 2026). Stover Area Chamber page still shows 2026 vendor and sponsor info; no 2027 date published.",
+    "new_record": false
+  },
+  {
+    "id": "sunny-showdown-pbc-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Sunny Showdown (second annual)",
+    "source_url": "https://www.performanceboatcenter.com/events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1650 Yacht Club Dr",
+      "town": "Osage Beach",
+      "detail": "Performance Boat Center"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.performanceboatcenter.com/events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "upcoming",
+    "bookability": "Register via https://www.performanceboatcenter.com/events/",
+    "tags": [],
+    "notes": "Sunsation owners event: Fri pre-party Redhead lower level; Sat–Sun fun runs.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.performanceboatcenter.com/events/"
+    ],
+    "dates": [
+      "2027-09-17",
+      "2027-09-18",
+      "2027-09-19"
+    ],
+    "start_date": "2027-09-17",
+    "end_date": "2027-09-19",
+    "venue": "Performance Boat Center / Redhead (pre-party)",
+    "tickets": "Register via https://www.performanceboatcenter.com/events/",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "other",
+    "verification_status": "updated",
+    "verification_note": "Re-dated: PBC 2027 lineup lists 'second annual' Sunny Showdown September 17-19, 2027 for Sunsation owners. 2026 edition was Sep 11-13.",
+    "new_record": false
+  },
+  {
+    "id": "shady-leprechaun-poker-run-bikefest-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "The Shady Leprechaun Poker Run (Bikefest)",
+    "source_url": "https://lakebikefest.com/event/poker-run-2/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "397 Old South 5",
+      "town": "Camdenton",
+      "detail": "Leprechaun's Corner"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://lakebikefest.com/event/poker-run-2/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Hands $5 each; details https://lakebikefest.com/event/poker-run-2/",
+    "tags": [],
+    "notes": "100% proceeds Lake of the Ozarks Idiots Club. Stops: Leprechaun's Corner, 1776, Oh Tommy's, Off the Cliff, Shady Gators.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://lakebikefest.com/event/poker-run-2/"
+    ],
+    "dates": [
+      "2026-09-15"
+    ],
+    "start_date": "2026-09-15",
+    "end_date": "2026-09-15",
+    "venue": "Leprechaun's Corner (start) → Shady Gators (finish)",
+    "tickets": "Hands $5 each; details https://lakebikefest.com/event/poker-run-2/",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "poker-run",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 15, 2026, 10:30-6, Leprechaun's Corner, 397 Old South 5, Camdenton). Bikefest 2027 is Sep 14-19 but no 2027 poker run date posted.",
+    "new_record": false
+  },
+  {
+    "id": "them-dirty-roses-lazy-gators-2026-09-06",
+    "category": "events",
+    "record_type": "event",
+    "name": "Them Dirty Roses",
+    "source_url": "https://www.lazygators.com/events",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "Sweet William Rd",
+      "town": "Lake Ozark",
+      "detail": "Lazy Gators; site says '7MM - Lake of the Ozarks', no arm named"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.lazygators.com/events",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "https://www.lazygators.com/events (Eventbrite / will-call per Lazy Gators FAQ)",
+    "tags": [],
+    "notes": "Doors 7:30 PM per Lazy Gators events page. Address Sweet William Rd / 7 MM.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.lazygators.com/events"
+    ],
+    "dates": [
+      "2026-09-06"
+    ],
+    "start_date": "2026-09-06",
+    "end_date": "2026-09-06",
+    "venue": "Lazy Gators",
+    "tickets": "https://www.lazygators.com/events (Eventbrite / will-call per Lazy Gators FAQ)",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "concert",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 6, 2026). lazygators.com shows no events listed.",
+    "new_record": false
+  },
+  {
+    "id": "toons-and-tunes-dog-days-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Toons & Tunes",
+    "source_url": "https://www.lakeoftheozarksshootout.com/event-details/toons-and-tunes",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1232 Jeffries Road",
+      "town": "Osage Beach",
+      "detail": "Dog Days Bar & Grill"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://www.lakeoftheozarksshootout.com/event-details/toons-and-tunes",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Free public event per Shootout site (tickets not on sale)",
+    "tags": [],
+    "notes": "Dealer/pontoon showcase with live music; pairs with Run What Ya Brung on Sat.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.lakeoftheozarksshootout.com/event-details/toons-and-tunes"
+    ],
+    "dates": [
+      "2026-09-11",
+      "2026-09-12"
+    ],
+    "start_date": "2026-09-11",
+    "end_date": "2026-09-12",
+    "venue": "Dog Days Bar & Grill",
+    "tickets": "Free public event per Shootout site (tickets not on sale)",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 11-12, 2026). No 2027 date on Shootout site (event page is script-rendered and returned no date).",
+    "new_record": false
+  },
+  {
+    "id": "tracy-lawrence",
+    "category": "events",
+    "record_type": "event",
+    "name": "Tracy Lawrence",
+    "source_url": "https://ozarksamphitheater.com/all-events/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "2629 North Business Route 5",
+      "town": "Camdenton",
+      "detail": "Ozarks Amphitheater"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://ozarksamphitheater.com/all-events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "https://ozarksamphitheater.com/all-events/",
+    "tags": [],
+    "notes": "Show time 7:00 pm. lakeexpo lists special guests Ingrid Andress and Jacob Smalley — confirm on venue/Ticketmaster.",
+    "source_files": [
+      "ozarks-events/events/tracy-lawrence-ozarks-amphitheater-2026-09-19.md",
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://ozarksamphitheater.com/all-events/"
+    ],
+    "dates": [
+      "2026-09-19"
+    ],
+    "start_date": "2026-09-19",
+    "end_date": "2026-09-19",
+    "venue": "Ozarks Amphitheater",
+    "tickets": "https://ozarksamphitheater.com/all-events/",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "concert",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 19, 2026). Ozarks Amphitheater site lists no further date for this show.",
+    "new_record": false
+  },
+  {
+    "id": "ty-myers-the-legal-tour-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Ty Myers: The Legal Tour 2026",
+    "source_url": "https://ozarksamphitheater.com/all-events/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "2629 North Business Route 5",
+      "town": "Camdenton",
+      "detail": "Ozarks Amphitheater"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://ozarksamphitheater.com/all-events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "https://ozarksamphitheater.com/all-events/",
+    "tags": [],
+    "notes": "Show time 7:30 pm. Support listed on third-party calendars as Brent Cobb & Benny G (confirm on Ticketmaster/venue).",
+    "source_files": [
+      "ozarks-events/events/ty-myers-ozarks-amphitheater-2026-09-06.md",
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://ozarksamphitheater.com/all-events/"
+    ],
+    "dates": [
+      "2026-09-06"
+    ],
+    "start_date": "2026-09-06",
+    "end_date": "2026-09-06",
+    "venue": "Ozarks Amphitheater",
+    "tickets": "https://ozarksamphitheater.com/all-events/",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "concert",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 6, 2026).",
+    "new_record": false
+  },
+  {
+    "id": "versailles-olde-tyme-apple-festival-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Versailles Olde Tyme Apple Festival 2026",
+    "source_url": "https://versaillesapplefestival.com/",
+    "last_checked": "2026-10-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Versailles",
+      "detail": "Downtown / City Square, Versailles"
+    },
+    "address": null,
+    "phone": "573-378-4401",
+    "website": "https://versaillesapplefestival.com/",
+    "email": null,
+    "hours": "Sat 9am–5pm (parade 10am); Sun 9am–4pm (FunLake fall festivals)",
+    "price_range": null,
+    "status": "past",
+    "bookability": "Free admission (FunLake / Chamber framing)",
+    "tags": [],
+    "notes": "47th Annual per FunLake. Car show at Versailles City Park.",
+    "source_files": [
+      "ozarks-events/events/versailles-apple-festival-2026.md"
+    ],
+    "sources": [
+      "funlake.com fall festivals; FunLake Oct 2026 events flier — 2026-10-05"
+    ],
+    "dates": [
+      "2026-10-03",
+      "2026-10-04"
+    ],
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-04",
+    "venue": "Downtown / City Square, Versailles",
+    "tickets": "Free admission (FunLake / Chamber framing)",
+    "verification": "verified",
+    "event_kind": "festival",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Oct 3-4, 2026). Versailles Area Chamber page still shows Oct 3-4, 2026; versaillesapplefestival.com failed twice (504, then 402). No official 2027 date.",
+    "new_record": false
+  },
+  {
+    "id": "whiskey-myers",
+    "category": "events",
+    "record_type": "event",
+    "name": "Whiskey Myers",
+    "source_url": "https://ozarksamphitheater.com/events/whiskey-myers-2/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "2629 North Business Route 5",
+      "town": "Camdenton",
+      "detail": "Ozarks Amphitheater"
+    },
+    "address": null,
+    "phone": null,
+    "website": "https://ozarksamphitheater.com/events/whiskey-myers-2/ | https://ozarksamphitheater.com/all-events/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "https://ozarksamphitheater.com/events/whiskey-myers-2/",
+    "tags": [],
+    "notes": "Show time 7:00 pm on venue event page (all-events list also shows 7:00 pm; some aggregators showed 6:30). Support: The Record Company listed on venue page.",
+    "source_files": [
+      "ozarks-events/events/whiskey-myers-ozarks-amphitheater-2026-09-11.md",
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "https://ozarksamphitheater.com/events/whiskey-myers-2/ | https://ozarksamphitheater.com/all-events/",
+      "https://ozarksamphitheater.com/events/whiskey-myers-2/",
+      "https://ozarksamphitheater.com/all-events/"
+    ],
+    "dates": [
+      "2026-09-11"
+    ],
+    "start_date": "2026-09-11",
+    "end_date": "2026-09-11",
+    "venue": "Ozarks Amphitheater",
+    "tickets": "https://ozarksamphitheater.com/events/whiskey-myers-2/",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "concert",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 11, 2026).",
+    "new_record": false
+  },
+  {
+    "id": "throttle-fest-lo-speedway-2026",
+    "category": "events",
+    "record_type": "event",
+    "name": "Yeager's Cycle ThrottleFest",
+    "source_url": "http://www.lakeozarkspeedway.net/schedules/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "50 Twiggy Lane",
+      "town": "Eldon",
+      "detail": "Lake Ozark Speedway"
+    },
+    "address": null,
+    "phone": null,
+    "website": "http://www.lakeozarkspeedway.net/schedules/; http://www.lakeozarkspeedway.net/press/2026/article/190529",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "past",
+    "bookability": "Via lakeozarkspeedway.net schedule / Get Tickets",
+    "tags": [],
+    "notes": "Flat track motorcycle racing + Big Air Display 8–9 PM. Spectator gates 5:00 PM.",
+    "source_files": [
+      "ozarks-events/starter-catalog.json"
+    ],
+    "sources": [
+      "http://www.lakeozarkspeedway.net/schedules/",
+      "http://www.lakeozarkspeedway.net/press/2026/article/190529"
+    ],
+    "dates": [
+      "2026-09-19"
+    ],
+    "start_date": "2026-09-19",
+    "end_date": "2026-09-19",
+    "venue": "Lake Ozark Speedway",
+    "tickets": "Via lakeozarkspeedway.net schedule / Get Tickets",
+    "rain_plan": "unknown",
+    "verification": "verified",
+    "event_kind": "speedway",
+    "verification_status": "unconfirmed",
+    "verification_note": "Past (Sep 19, 2026). Lake Ozark Speedway shows only the 2026 schedule; no 2027 date.",
+    "new_record": false
+  }
+]

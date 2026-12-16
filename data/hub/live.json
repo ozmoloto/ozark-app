@@ -1,0 +1,3298 @@
+[
+  {
+    "id": "backwater-jacks",
+    "category": "live",
+    "record_type": "place",
+    "name": "Backwater Jack's",
+    "source_url": "https://backwaterjacks.com/music/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "17.7",
+      "arm": null,
+      "road": "4341 Beach Drive",
+      "town": "Osage Beach",
+      "detail": "17.7 MM main channel"
+    },
+    "address": "4341 Beach Drive, Osage Beach, MO 65065",
+    "phone": "(573) 348-6639",
+    "website": "https://backwaterjacks.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "No upcoming events listed on official site as of 2026-12-15",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/backwater-jacks.md"
+    ],
+    "sources": [
+      "https://backwaterjacks.com/music/",
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-026.jpg",
+      "Ozarks Eats starter catalog (contact/boat-up)",
+      "Official re-check 2026-12-15: https://backwaterjacks.com/music/"
+    ],
+    "venue_type": "restaurant patio / waterfront bar with live music",
+    "indoor_outdoor": "outdoor patio / poolside (published lakeside live music)",
+    "boat_up": "yes",
+    "cover": "unknown",
+    "socials": "Facebook; Instagram",
+    "schedule_notes": "Official music page and events calendar list no upcoming events as of 2026-12-15; most recent official listings are Oct 10, 17 and 24, 2026. Earlier note of live music nearly nightly May-Oct comes from prior research, not re-confirmed this pass.",
+    "schedule_publish_channels": "Official: https://backwaterjacks.com/music/; Official events calendar: https://backwaterjacks.com/events/; Also mirrored on lakeexpo.com entertainment calendar; GDG 2026 ad page-026 (discovery)",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-02",
+        "act": "Marcus Words",
+        "notes": "Official music page; GDG p026 also lists. Time not on first music-page snippet for Sep 2; lakeexpo/GDG consistent on act.",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-02); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-03",
+        "act": "The Nobodies",
+        "notes": "5:00–9:00 pm (lakeexpo + GDG); official music page lists act",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-03); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-04",
+        "act": "Trixie Delight",
+        "notes": "6:00–10:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "Trixie Delight",
+        "notes": "6:00–10:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "Sweet Addiction",
+        "notes": "5:00–9:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-07",
+        "act": "Whiskey Trio",
+        "notes": "5:00–9:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-07); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-10",
+        "act": "Kirk Brown Blues Band",
+        "notes": "5:00–9:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-10); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "act": "Whiskey Trio",
+        "notes": "6:00–10:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "act": "The Nobodies",
+        "notes": "6:00–10:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-13",
+        "act": "Zach Simpson",
+        "notes": "5:00–9:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-13); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-17",
+        "act": "Marcus Words",
+        "notes": "5:00–9:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-17); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "act": "Astro Katz",
+        "notes": "12:30–4:30 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "act": "Phat Mike and the Bartenders",
+        "notes": "6:00–10:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "act": "Kirk Brown Blues Band",
+        "notes": "12:30–4:30 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "act": "The Surge",
+        "notes": "6:00–10:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-20",
+        "act": "Marcus Words",
+        "notes": "5:00–9:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-20); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-25",
+        "act": "Marcus Words",
+        "notes": "6:00–10:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-25); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-26",
+        "act": "Astro Katz",
+        "notes": "6:00–10:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-26); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-27",
+        "act": "Phillip Twitchell",
+        "notes": "5:00–9:00 pm",
+        "source": "https://backwaterjacks.com/music/",
+        "source_url_or_path": "https://backwaterjacks.com/music/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-27); not re-verifiable as upcoming."
+      }
+    ],
+    "schedule": [
+      {
+        "date": "2026-09-02",
+        "text": "Marcus Words — Official music page; GDG p026 also lists. Time not on first music-page snippet for Sep 2; lakeexpo/GDG consistent on act.",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-02); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-03",
+        "text": "The Nobodies — 5:00–9:00 pm (lakeexpo + GDG); official music page lists act",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-03); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-04",
+        "text": "Trixie Delight — 6:00–10:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "Trixie Delight — 6:00–10:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "Sweet Addiction — 5:00–9:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-07",
+        "text": "Whiskey Trio — 5:00–9:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-07); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-10",
+        "text": "Kirk Brown Blues Band — 5:00–9:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-10); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "text": "Whiskey Trio — 6:00–10:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "text": "The Nobodies — 6:00–10:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-13",
+        "text": "Zach Simpson — 5:00–9:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-13); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-17",
+        "text": "Marcus Words — 5:00–9:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-17); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "text": "Astro Katz — 12:30–4:30 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "text": "Phat Mike and the Bartenders — 6:00–10:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "text": "Kirk Brown Blues Band — 12:30–4:30 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "text": "The Surge — 6:00–10:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-20",
+        "text": "Marcus Words — 5:00–9:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-20); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-25",
+        "text": "Marcus Words — 6:00–10:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-25); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-26",
+        "text": "Astro Katz — 6:00–10:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-26); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-27",
+        "text": "Phillip Twitchell — 5:00–9:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-27); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-10-10",
+        "text": "Zach Simpson - 6:00-10:00 PM (official page; past)",
+        "source_url": "https://backwaterjacks.com/events/",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-10-10); listed on official page 2026-12-15."
+      },
+      {
+        "date": "2026-10-17",
+        "text": "Bryan Copeland - 5:00-9:00 PM (official page; past)",
+        "source_url": "https://backwaterjacks.com/events/",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-10-17); listed on official page 2026-12-15."
+      },
+      {
+        "date": "2026-10-24",
+        "text": "Zach Simpson - 5:00-9:00 PM (official page; past)",
+        "source_url": "https://backwaterjacks.com/events/",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-10-24); listed on official page 2026-12-15."
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official music and events pages (checked 2026-12-15) say 'There are no upcoming events at this time'; last officially listed shows are Oct 10, 17, 24, 2026. 17.7 MM, address and phone match backwaterjacks.com. No winter closure statement found, so none recorded."
+  },
+  {
+    "id": "bear-bottom",
+    "category": "live",
+    "record_type": "place",
+    "name": "Bear Bottom Resort Lakeside Bar & Grill",
+    "source_url": "https://www.bearbottomresort.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "123 Bear Bottom Drive",
+      "town": "Sunrise Beach",
+      "detail": "unknown"
+    },
+    "address": "123 Bear Bottom Drive, Sunrise Beach, MO 65079",
+    "phone": "(573) 374-6905",
+    "website": "https://www.bearbottomresort.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "Closed for the season (official site banner, checked 2026-12-15)",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/bear-bottom.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-033.jpg",
+      "https://www.bearbottomresort.com/",
+      "Official re-check 2026-12-15: https://www.bearbottomresort.com/"
+    ],
+    "venue_type": "resort lakeside bar & grill with live music",
+    "indoor_outdoor": "outdoor decks",
+    "boat_up": "yes",
+    "cover": "unknown",
+    "schedule_notes": "Official site advertises live music every weekend (season); no dated schedule published. Site says closed for the season as of 2026-12-15.",
+    "schedule_publish_channels": "Website / email bearbottomresortloz@gmail.com; GDG 2026 ad page-033 (LIVE MUSIC ALL SEASON LONG; also karaoke / Booze N Bingo)",
+    "sep_2026_verified": [],
+    "socials": "—",
+    "verification_status": "updated",
+    "verification_note": "Official homepage banner (checked 2026-12-15): 'CLOSED FOR THE SEASON! THANK YOU FOR A GREAT 2026 SEASON!' Same page still advertises 'live music every weekend, from karaoke to classic rock and country hits' and boat docks. Address and phone match. No dated band schedule is published.",
+    "cross_category_note": "Live + Stays. Phone is the same number, (573) 374-6905, in both; only formatting differs. Official site advertises live music every weekend; closed for the season.",
+    "schedule": []
+  },
+  {
+    "id": "bulldogs-beachhouse",
+    "category": "live",
+    "record_type": "place",
+    "name": "Bulldog's Beachhouse Bar & Grill",
+    "source_url": "https://www.bulldogsbeachhouse.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "33",
+      "arm": null,
+      "road": "121 Teton Lane",
+      "town": "Camdenton",
+      "detail": "33 MM — come by boat or car"
+    },
+    "address": "121 Teton Lane, Camdenton, MO 65020",
+    "phone": "(573) 873-3311",
+    "website": "https://www.bulldogsbeachhouse.com/",
+    "email": null,
+    "hours": "Official site (undated): closed Mon-Wed; Thu 4-9 pm; Fri-Sat 12-10 pm; Sun 12-9 pm. Site does not say whether these are seasonal.",
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/bulldogs-beachhouse.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-042.jpg",
+      "https://www.bulldogsbeachhouse.com/",
+      "Official re-check 2026-12-15: https://www.bulldogsbeachhouse.com/"
+    ],
+    "venue_type": "restaurant patio / waterfront bar with live music",
+    "indoor_outdoor": "outdoor deck / lakefront (published)",
+    "boat_up": "yes",
+    "cover": "unknown",
+    "socials": "Facebook @BulldogsBeachHouse",
+    "schedule_notes": "No band schedule published on bulldogsbeachhouse.com. Facebook (@BulldogsBeachHouse) is the venue's listed update channel; its most recent post visible to this pass was 2026-10-31.",
+    "schedule_publish_channels": "Website: https://www.bulldogsbeachhouse.com/; Facebook @BulldogsBeachHouse (primary ongoing updates historically); Legacy blog: bulldogsbeachhouse.blogspot.com (older seasons); GDG 2026 full schedule ad page-042",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-04",
+        "act": "Bare Soles",
+        "notes": "Fri 5:30–9:30p",
+        "source": "GDG 2026 render page-042",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-042.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "Bare Soles",
+        "notes": "Sat 12–4p",
+        "source": "GDG 2026 render page-042",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-042.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "DJ TronRock",
+        "notes": "Sat 5–9p",
+        "source": "GDG 2026 render page-042",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-042.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "Barb Soetebier",
+        "notes": "Sun noon–4p",
+        "source": "GDG 2026 render page-042",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-042.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "Baub Eis Band",
+        "notes": "Sun 5–9p",
+        "source": "GDG 2026 render page-042",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-042.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-07",
+        "act": "Roy Elliott",
+        "notes": "Labor Day Mon noon–4p",
+        "source": "GDG 2026 render page-042",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-042.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-07); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "act": "Don Akers",
+        "notes": "Fri 6–9p",
+        "source": "GDG 2026 render page-042",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-042.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "act": "Dave Dunklee",
+        "notes": "Sat 5–9p (parent-verified GDG transcription)",
+        "source": "GDG 2026 render page-042",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-042.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "act": "Take Two",
+        "notes": "Sat 12–4p",
+        "source": "GDG 2026 render page-042",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-042.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-26",
+        "act": "Mitch Shields",
+        "notes": "Sat 12–4p",
+        "source": "GDG 2026 render page-042",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-042.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-26); not re-verifiable as upcoming."
+      }
+    ],
+    "schedule": [
+      {
+        "date": "2026-09-04",
+        "text": "Bare Soles — Fri 5:30–9:30p",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "Bare Soles — Sat 12–4p",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "DJ TronRock — Sat 5–9p",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "Barb Soetebier — Sun noon–4p",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "Baub Eis Band — Sun 5–9p",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-07",
+        "text": "Roy Elliott — Labor Day Mon noon–4p",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-07); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "text": "Don Akers — Fri 6–9p",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "text": "Dave Dunklee — Sat 5–9p (parent-verified GDG transcription)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "text": "Take Two — Sat 12–4p",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-26",
+        "text": "Mitch Shields — Sat 12–4p",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-26); not re-verifiable as upcoming."
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official site (checked 2026-12-15) lists address 121 Teton Lane, Camdenton and hours; official Facebook intro says '33 mile marker by water' (MM now source-backed). The site publishes no band schedule, so the Sep 2026 acts (from the GDG ad) remain unconfirmed past shows."
+  },
+  {
+    "id": "captain-rons",
+    "category": "live",
+    "record_type": "place",
+    "name": "Captain Ron's Lakefront Restaurant & Resort",
+    "source_url": "https://captainronsatthelake.com/events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "34.5",
+      "arm": null,
+      "road": "82 Aloha Lane",
+      "town": "Sunrise Beach",
+      "detail": "34.5 MM — 1/2 mile north of Hurricane Deck Bridge; Lake Road 5-50"
+    },
+    "address": "82 Aloha Ln., Sunrise Beach, MO 65079",
+    "phone": "(573) 374-5852",
+    "website": "https://captainronsatthelake.com/",
+    "email": null,
+    "hours": "Official events page: Fri-Sun at 11 AM beginning Oct 5, 2026; Nov 1 final day of regular season. Homepage (undated): Open Thu-Sun at 11 AM.",
+    "price_range": null,
+    "status": "Regular season ended Nov 1, 2026 per official events page; only Dec 5 and Dec 12 pop-up Christmas parties listed after Nov 25",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/captain-rons.md"
+    ],
+    "sources": [
+      "https://captainronsatthelake.com/events/",
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-044.jpg",
+      "Official re-check 2026-12-15: https://captainronsatthelake.com/events/"
+    ],
+    "venue_type": "resort / restaurant patio with live music",
+    "indoor_outdoor": "outdoor tiki / beach stage (published)",
+    "boat_up": "yes",
+    "cover": "unknown",
+    "schedule_notes": "Official events page lists no live music after Oct 31, 2026. Band bookings: crbandbookings@gmail.com (official).",
+    "schedule_publish_channels": "Official events: https://captainronsatthelake.com/events/; Also referenced live-music-schedule path on lakeexpo links; GDG 2026 ad page-044",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-04",
+        "act": "Kricket Alley",
+        "notes": "7–11 p.m.",
+        "source": "https://captainronsatthelake.com/events/",
+        "source_url_or_path": "https://captainronsatthelake.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "Keegan Bryan",
+        "notes": "1–4 p.m.",
+        "source": "https://captainronsatthelake.com/events/",
+        "source_url_or_path": "https://captainronsatthelake.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "Kricket Alley",
+        "notes": "7–11 p.m.",
+        "source": "https://captainronsatthelake.com/events/",
+        "source_url_or_path": "https://captainronsatthelake.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "Marcus Words",
+        "notes": "1–5 p.m.",
+        "source": "https://captainronsatthelake.com/events/",
+        "source_url_or_path": "https://captainronsatthelake.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-07",
+        "act": "Cody West",
+        "notes": "Noon–4 p.m. Labor Day",
+        "source": "https://captainronsatthelake.com/events/",
+        "source_url_or_path": "https://captainronsatthelake.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-07); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-12",
+        "act": "The Butch Carson Band",
+        "notes": "6–10 p.m.",
+        "source": "https://captainronsatthelake.com/events/",
+        "source_url_or_path": "https://captainronsatthelake.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-15",
+        "act": "(Bike Fest period)",
+        "notes": "Tue–Sun Sep 15–20 Bike Fest (event block; not a single act)",
+        "source": "https://captainronsatthelake.com/events/",
+        "source_url_or_path": "https://captainronsatthelake.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-15); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-17",
+        "act": "Jake Jams",
+        "notes": "2–6 p.m.",
+        "source": "https://captainronsatthelake.com/events/",
+        "source_url_or_path": "https://captainronsatthelake.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-17); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-18",
+        "act": "Mudbone",
+        "notes": "3–7 p.m.; also International Talk Like a Pirate Day",
+        "source": "https://captainronsatthelake.com/events/",
+        "source_url_or_path": "https://captainronsatthelake.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-19",
+        "act": "The Rusty Ford Band",
+        "notes": "1–5 p.m.",
+        "source": "https://captainronsatthelake.com/events/",
+        "source_url_or_path": "https://captainronsatthelake.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-26",
+        "act": "Blue Eyed Soul",
+        "notes": "6–10 p.m.; Antique Boat Show / Boat Parts Flea Market noon–4",
+        "source": "https://captainronsatthelake.com/events/",
+        "source_url_or_path": "https://captainronsatthelake.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-26); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      }
+    ],
+    "socials": "—",
+    "schedule": [
+      {
+        "date": "2026-09-04",
+        "text": "Kricket Alley — 7–11 p.m.",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "Keegan Bryan — 1–4 p.m.",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "Kricket Alley — 7–11 p.m.",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "Marcus Words — 1–5 p.m.",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-07",
+        "text": "Cody West — Noon–4 p.m. Labor Day",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-07); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-12",
+        "text": "The Butch Carson Band — 6–10 p.m.",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-15",
+        "text": "(Bike Fest period) — Tue–Sun Sep 15–20 Bike Fest (event block; not a single act)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-15); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-17",
+        "text": "Jake Jams — 2–6 p.m.",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-17); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-18",
+        "text": "Mudbone — 3–7 p.m.; also International Talk Like a Pirate Day",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-19",
+        "text": "The Rusty Ford Band — 1–5 p.m.",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-09-26",
+        "text": "Blue Eyed Soul — 6–10 p.m.; Antique Boat Show / Boat Parts Flea Market noon–4",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-26); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      },
+      {
+        "date": "2026-10-10",
+        "text": "Cody West - 1-5 PM; Jay Tunes Entertainment - 6-10 PM (41st Annual Fall Harbor Hop) (official page; past)",
+        "source_url": "https://captainronsatthelake.com/events/",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-10-10); listed on official page 2026-12-15."
+      },
+      {
+        "date": "2026-10-31",
+        "text": "The Nobodies - 7-11 PM (Adult Halloween Party) (official page; past)",
+        "source_url": "https://captainronsatthelake.com/events/",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-10-31); listed on official page 2026-12-15."
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official events page (checked 2026-12-15): fall/winter calendar shows Fri-Sun opening from Oct 5, 'Nov 1 final day of the regular season', Nov 25 Blackout Wednesday, and Dec 5 and Dec 12 Pop-Up Christmas Parties (5-9 pm); no live music listed after Oct 31 (The Nobodies, 7-11 pm). Homepage hours still read 'Open Thu - Sun at 11AM'. MM 34.5 is not published on the official site (kept from earlier catalog, unconfirmed). Address matches official '82 Aloha Ln. Sunrise Beach, MO'; ZIP 65079 not on the official page.",
+    "cross_category_note": "Also in Eats. Address agrees with official '82 Aloha Ln. Sunrise Beach, MO' (only the ZIP differs by formatting); live-music calendar kept here, food/hours in Eats."
+  },
+  {
+    "id": "casablanca-pub-grill",
+    "category": "live",
+    "record_type": "place",
+    "name": "Casablanca Pub & Grill",
+    "source_url": "https://casablancalakeozark.com/live-music",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1312 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "Bagnell Dam Strip"
+    },
+    "address": "1312 Bagnell Dam Blvd, Lake Ozark, MO",
+    "phone": "(573) 964-5224",
+    "website": "https://www.casablancalakeozark.com/",
+    "email": null,
+    "hours": "Official: restaurant opens daily 11 AM; closes 9 PM Mon-Wed and 11 PM Thu-Sun; kitchen closes 9 PM Sun-Thu, 10 PM Fri-Sat. Closed Thanksgiving, Christmas Eve and Christmas Day.",
+    "price_range": null,
+    "status": "Open year-round per official site; live music schedule published through Jan 15, 2027",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/casablanca-pub-grill.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+      "https://www.casablancalakeozark.com/",
+      "Official re-check 2026-12-15: https://casablancalakeozark.com/live-music"
+    ],
+    "venue_type": "bar / pub with live music",
+    "indoor_outdoor": "unknown",
+    "boat_up": "unknown",
+    "cover": "unknown",
+    "schedule_notes": "Official live-music page lists the next few weeks (Dec 16 - Jan 15) and links a fuller calendar. GDG-based Sep entries are past.",
+    "schedule_publish_channels": "Website: https://www.casablancalakeozark.com/; GDG 2026 full band schedule page-048",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-04",
+        "act": "Cheryl Lynn",
+        "notes": null,
+        "source": "GDG 2026 render page-048",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "John Jarrett",
+        "notes": null,
+        "source": "GDG 2026 render page-048",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "act": "John Jarrett",
+        "notes": null,
+        "source": "GDG 2026 render page-048",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "act": "Steven Scott",
+        "notes": null,
+        "source": "GDG 2026 render page-048",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-15",
+        "act": "Bikefest",
+        "notes": "event block",
+        "source": "GDG 2026 render page-048",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-15); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-16",
+        "act": "Bikefest",
+        "notes": "event block",
+        "source": "GDG 2026 render page-048",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-16); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-17",
+        "act": "Bikefest",
+        "notes": "event block",
+        "source": "GDG 2026 render page-048",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-17); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "act": "Adam Powell",
+        "notes": "Bikefest / Adam Powell",
+        "source": "GDG 2026 render page-048",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "act": "Drew Steve",
+        "notes": "Bikefest / Drew Steve",
+        "source": "GDG 2026 render page-048",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-20",
+        "act": "Bikefest",
+        "notes": "event block",
+        "source": "GDG 2026 render page-048",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-20); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-25",
+        "act": "Jordan Isakson",
+        "notes": null,
+        "source": "GDG 2026 render page-048",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-25); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-26",
+        "act": "Johnny Chase",
+        "notes": null,
+        "source": "GDG 2026 render page-048",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-048.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-26); not re-verifiable as upcoming."
+      }
+    ],
+    "socials": "—",
+    "schedule": [
+      {
+        "date": "2026-09-04",
+        "text": "Cheryl Lynn",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "John Jarrett",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "text": "John Jarrett",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "text": "Steven Scott",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-15",
+        "text": "Bikefest — event block",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-15); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-16",
+        "text": "Bikefest — event block",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-16); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-17",
+        "text": "Bikefest — event block",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-17); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "text": "Adam Powell — Bikefest / Adam Powell",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "text": "Drew Steve — Bikefest / Drew Steve",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-20",
+        "text": "Bikefest — event block",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-20); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-25",
+        "text": "Jordan Isakson",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-25); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-26",
+        "text": "Johnny Chase",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-26); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-12-16",
+        "text": "Christmas Carols with Cheryl Lynn - 6:00-9:00 PM",
+        "source_url": "https://casablancalakeozark.com/live-music",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-18",
+        "text": "Steven Scott - 7:00-11:00 PM",
+        "source_url": "https://casablancalakeozark.com/live-music",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-19",
+        "text": "Zach Simpson - 7:00-11:00 PM",
+        "source_url": "https://casablancalakeozark.com/live-music",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-26",
+        "text": "Joey Holt - 7:00-11:00 PM",
+        "source_url": "https://casablancalakeozark.com/live-music",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Cheryl Lynn, Zach Simpson & Guest - 12:00-6:00 PM",
+        "source_url": "https://casablancalakeozark.com/live-music",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Zach Simpson - 6:00-10:00 PM",
+        "source_url": "https://casablancalakeozark.com/live-music",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Jordan Isakson - 6:00-10:00 PM",
+        "source_url": "https://casablancalakeozark.com/live-music",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-01-08",
+        "text": "John Jarrett - 6:00-10:00 PM",
+        "source_url": "https://casablancalakeozark.com/live-music",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-01-09",
+        "text": "Steven Scott - 7:00-11:00 PM",
+        "source_url": "https://casablancalakeozark.com/live-music",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-01-15",
+        "text": "Jordan Isakson - 6:00-10:00 PM",
+        "source_url": "https://casablancalakeozark.com/live-music",
+        "verification_status": "confirmed"
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official site and official live-music page (checked 2026-12-15) list upcoming live shows with times, Dec 16 through Jan 15. Open daily except Thanksgiving, Christmas Eve and Christmas Day. Address and phone match. MM not published (Strip, off-water)."
+  },
+  {
+    "id": "coconuts-caribbean",
+    "category": "live",
+    "record_type": "place",
+    "name": "Coconuts Caribbean Beach Bar & Grill",
+    "source_url": "https://www.coconutsatthelake.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "15208 Red Hollow Rd",
+      "town": "Gravois Mills",
+      "detail": "unknown"
+    },
+    "address": "15208 Red Hollow Rd, Gravois Mills, MO 65037",
+    "phone": "(573) 372-6500",
+    "website": "https://www.coconutsatthelake.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "Homepage banner: 'Stay tuned for 2027 updates!' (checked 2026-12-15)",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/coconuts-caribbean.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-005.jpg",
+      "https://www.coconutsatthelake.com/",
+      "Official re-check 2026-12-15: https://www.coconutsatthelake.com/"
+    ],
+    "venue_type": "Caribbean beach bar & resort dining with parties / live entertainment",
+    "indoor_outdoor": "outdoor beach / pool",
+    "boat_up": "yes",
+    "cover": "unknown",
+    "schedule_notes": "Official site advertises live music and events every week (season); no dated schedule published. GDG showed themed parties, not bands.",
+    "schedule_publish_channels": "Website: https://www.coconutsatthelake.com/; GDG 2026 calendar page-005 (party themes May–Jun; not a band schedule)",
+    "sep_2026_verified": [],
+    "socials": "—",
+    "verification_status": "updated",
+    "verification_note": "Official homepage (checked 2026-12-15) shows a 'Stay tuned for 2027 updates!' banner and still advertises live music and events every week; no dated schedule, address or phone text on the page fetched, so earlier address/phone are carried over unconfirmed. Banner does not say closed; none recorded.",
+    "schedule": []
+  },
+  {
+    "id": "dog-days",
+    "category": "live",
+    "record_type": "place",
+    "name": "Dog Days Bar & Grill",
+    "source_url": "https://dogdays.ws/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "19",
+      "arm": null,
+      "road": "1232 Jeffries Road",
+      "town": "Osage Beach",
+      "detail": "19-mile marker per dogdays.ws; near the Grand Glaize Bridge (arm not stated)"
+    },
+    "address": "1232 Jeffries Road, Osage Beach, MO 65065",
+    "phone": "(573) 348-9797",
+    "website": "https://dogdays.ws/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/dog-days.md"
+    ],
+    "sources": [
+      "https://dogdays.ws/dog-days-events/",
+      "Official re-check 2026-12-15: https://dogdays.ws/"
+    ],
+    "venue_type": "waterfront bar & grill with live music / DJ",
+    "indoor_outdoor": "outdoor waterfront (published)",
+    "boat_up": "yes (official: dock your boat at one of our spacious slips)",
+    "cover": "unknown",
+    "schedule_notes": "dogdays.ws/dog-days-events/ shows no dated live-music list as of 2026-12-15; Sep entries are past.",
+    "schedule_publish_channels": "Official: https://dogdays.ws/dog-days-events/; lakeexpo entertainment calendar",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-05",
+        "act": "DJ Mitchell Hayes",
+        "notes": "1:00 pm",
+        "source": "https://dogdays.ws/dog-days-events/",
+        "source_url_or_path": "https://dogdays.ws/dog-days-events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "Red & The Revelers",
+        "notes": "8:00 pm Labor Day Weekend",
+        "source": "https://dogdays.ws/dog-days-events/",
+        "source_url_or_path": "https://dogdays.ws/dog-days-events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "DJ Nick Niemeier",
+        "notes": "1:00 pm",
+        "source": "https://dogdays.ws/dog-days-events/",
+        "source_url_or_path": "https://dogdays.ws/dog-days-events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "Red & The Revelers",
+        "notes": "8:00 pm Labor Day Weekend",
+        "source": "https://dogdays.ws/dog-days-events/",
+        "source_url_or_path": "https://dogdays.ws/dog-days-events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-07",
+        "act": "Stevie Newman Trio",
+        "notes": "1:00 pm Labor Day Weekend",
+        "source": "https://dogdays.ws/dog-days-events/",
+        "source_url_or_path": "https://dogdays.ws/dog-days-events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-07); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "act": "The Nobody's",
+        "notes": "1:00 pm (spelling as on site)",
+        "source": "https://dogdays.ws/dog-days-events/",
+        "source_url_or_path": "https://dogdays.ws/dog-days-events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "act": "Phat Mike & The Bartenders",
+        "notes": "1:00 pm Bikefest",
+        "source": "https://dogdays.ws/dog-days-events/",
+        "source_url_or_path": "https://dogdays.ws/dog-days-events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "act": "Whiskey Trio",
+        "notes": "1:00 pm Bikefest at Dog Days",
+        "source": "https://dogdays.ws/dog-days-events/",
+        "source_url_or_path": "https://dogdays.ws/dog-days-events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-26",
+        "act": "Whiskey Trio",
+        "notes": "12:00 pm (Fall In-Water Boat Show weekend)",
+        "source": "https://dogdays.ws/dog-days-events/",
+        "source_url_or_path": "https://dogdays.ws/dog-days-events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-26); not re-verifiable as upcoming."
+      }
+    ],
+    "socials": "—",
+    "schedule": [
+      {
+        "date": "2026-09-05",
+        "text": "DJ Mitchell Hayes — 1:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "Red & The Revelers — 8:00 pm Labor Day Weekend",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "DJ Nick Niemeier — 1:00 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "Red & The Revelers — 8:00 pm Labor Day Weekend",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-07",
+        "text": "Stevie Newman Trio — 1:00 pm Labor Day Weekend",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-07); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "text": "The Nobody's — 1:00 pm (spelling as on site)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "text": "Phat Mike & The Bartenders — 1:00 pm Bikefest",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "text": "Whiskey Trio — 1:00 pm Bikefest at Dog Days",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-26",
+        "text": "Whiskey Trio — 12:00 pm (Fall In-Water Boat Show weekend)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-26); not re-verifiable as upcoming."
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official homepage (checked 2026-12-15) states 'located at the 19-mile marker' and 'Dock your boat at one of our spacious slips' (MM and boat-up now source-backed); arm not stated. Official events page lists no dated shows (describes Shootout, boat shows, Canine Cannonball, White Party only). No closure/season statement found. Sep entries are past."
+  },
+  {
+    "id": "franky-and-louies",
+    "category": "live",
+    "record_type": "place",
+    "name": "Franky & Louie's Beachfront Bar & Grill",
+    "source_url": "https://frankyandlouies.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "10",
+      "arm": null,
+      "road": "1028 Deer Valley Road",
+      "town": "Sunrise Beach",
+      "detail": "10 MM"
+    },
+    "address": "1028 Deer Valley Rd, Sunrise Beach, MO 65079",
+    "phone": "(573) 374-5750",
+    "website": "https://www.frankyandlouies.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "Closed until next summer (official homepage, checked 2026-12-15)",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/franky-and-louies.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-075.jpg",
+      "https://frankyandlouies.com/",
+      "Official re-check 2026-12-15: https://frankyandlouies.com/"
+    ],
+    "venue_type": "beachfront bar & grill / resort with live music",
+    "indoor_outdoor": "outdoor beach / tiki",
+    "boat_up": "yes",
+    "cover": "unknown",
+    "socials": "Facebook; Instagram; TikTok",
+    "schedule_notes": "No dated schedule published; site closed until next summer.",
+    "schedule_publish_channels": "Website: https://frankyandlouies.com/; Facebook / Instagram / TikTok; GDG 2026 ad page-075 (live entertainment claim; White Indigo Beach text garbled in OCR); lakeexpo listings (e.g. DJ Missy Midwest Beach Party)",
+    "sep_2026_verified": [],
+    "verification_status": "updated",
+    "verification_note": "Official homepage (checked 2026-12-15): 'CLOSED UNTIL NEXT SUMMER'; end-of-season thank-you post. Address 1028 Deer Valley Rd, Sunrise Beach, MO 65079 and phone (573) 374-5750 match. MM 10 is not on the official site (kept, unconfirmed). Both https://frankyandlouies.com/ and https://www.frankyandlouies.com/ load the same site.",
+    "cross_category_note": "Eats + Live + Nights. Official site prints 1028 Deer Valley Rd, Sunrise Beach, MO 65079; both www and non-www load the same site; standardized to https://www.frankyandlouies.com/ (matches Eats/Nights). Closed until next summer per official site.",
+    "schedule": []
+  },
+  {
+    "id": "h-toads",
+    "category": "live",
+    "record_type": "place",
+    "name": "H. Toad's / Horny Toad Entertainment Complex",
+    "source_url": "https://www.camdenonthelake.com/live-music-concerts",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "Bittersweet Rd.",
+      "town": "Lake Ozark",
+      "detail": "7 Mile Marker on the Main Channel (htoads.com); address numbers differ between official sites: 2325 (htoads.com) vs 2359 (camdenonthelake.com)"
+    },
+    "address": "2359 Bittersweet Rd., Lake Ozark, MO 65049",
+    "phone": "(573) 365-5620",
+    "website": "https://htoads.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "Upcoming: New Year's Eve 2026 (Dec 31) listed; details coming soon",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/h-toads.md"
+    ],
+    "sources": [
+      "https://htoads.com/events/",
+      "https://www.camdenonthelake.com/the-event-calendar",
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-080.jpg",
+      "Official re-check 2026-12-15: https://www.camdenonthelake.com/live-music-concerts"
+    ],
+    "venue_type": "entertainment complex / bar with live music (indoor club + Toad Island outdoor)",
+    "indoor_outdoor": "indoor Horny Toad stage; outdoor Toad Island (seasonal, open ~May 13 to mid-September)",
+    "boat_up": "yes",
+    "cover": "no cover (published for listed Sep shows)",
+    "schedule_notes": "Official resort page: weekend headliner shows every Fri and Sat 'all season long'; only Dec 31 is listed for the winter as of 2026-12-15.",
+    "schedule_publish_channels": "Official: https://htoads.com/events/; Resort calendar: https://www.camdenonthelake.com/the-event-calendar; Live music page: https://www.camdenonthelake.com/live-music-concerts; GDG 2026 ad page-080",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-04",
+        "act": "Zero to Ninety",
+        "notes": "Sep 4–6 Labor Day weekend; 9 PM–1 AM; no cover (official)",
+        "source": "https://htoads.com/events/",
+        "source_url_or_path": "https://htoads.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "Zero to Ninety",
+        "notes": "9 PM–1 AM; no cover",
+        "source": "https://htoads.com/events/",
+        "source_url_or_path": "https://htoads.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "Zero to Ninety",
+        "notes": "9 PM–1 AM; no cover",
+        "source": "https://htoads.com/events/",
+        "source_url_or_path": "https://htoads.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "act": "Hollywood 5",
+        "notes": "Sep 11–12; 9 PM–1 AM; no cover",
+        "source": "https://htoads.com/events/",
+        "source_url_or_path": "https://htoads.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "act": "Hollywood 5",
+        "notes": "9 PM–1 AM; no cover",
+        "source": "https://htoads.com/events/",
+        "source_url_or_path": "https://htoads.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "act": "Plastic Kings",
+        "notes": "Sep 18–19; 9 PM–1 AM; no cover (official; not on GDG p080 which only listed Hells Bells Sep 19)",
+        "source": "https://htoads.com/events/",
+        "source_url_or_path": "https://htoads.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "act": "Plastic Kings",
+        "notes": "9 PM–1 AM; no cover",
+        "source": "https://htoads.com/events/",
+        "source_url_or_path": "https://htoads.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "act": "Hells Bells",
+        "notes": "Bikefest; 10 PM–1 AM; no cover; AC/DC tribute",
+        "source": "https://htoads.com/events/",
+        "source_url_or_path": "https://htoads.com/events/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      }
+    ],
+    "socials": "—",
+    "schedule": [
+      {
+        "date": "2026-09-04",
+        "text": "Zero to Ninety — Sep 4–6 Labor Day weekend; 9 PM–1 AM; no cover (official)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "Zero to Ninety — 9 PM–1 AM; no cover",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "Zero to Ninety — 9 PM–1 AM; no cover",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "text": "Hollywood 5 — Sep 11–12; 9 PM–1 AM; no cover",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "text": "Hollywood 5 — 9 PM–1 AM; no cover",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "text": "Plastic Kings — Sep 18–19; 9 PM–1 AM; no cover (official; not on GDG p080 which only listed Hells Bells Sep 19)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "text": "Plastic Kings — 9 PM–1 AM; no cover",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "text": "Hells Bells — Bikefest; 10 PM–1 AM; no cover; AC/DC tribute",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "New Year's Eve 2026 at Camden on the Lake Resort - event card lists 'Bad Habit'; time and details 'coming soon'",
+        "source_url": "https://www.camdenonthelake.com/live-music-concerts",
+        "verification_status": "confirmed"
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official sites (checked 2026-12-15): htoads.com shows '7 Mile Marker' and lists only New Year's Eve; camdenonthelake.com/live-music-concerts lists New Year's Eve 2026 (Dec 31) with 'Bad Habit' on the event card, details/time 'coming soon', and a Jan 15-17 yoga retreat (not music). Address: htoads.com prints 2325 Bittersweet Rd, camdenonthelake.com prints 2359 Bittersweet Rd., Lake Ozark, MO 65049; both official, so both recorded (2359 kept as the resort/complex address). Toad Island is seasonal; Sep shows are past.",
+    "cross_category_note": "Eats + Live + Nights. Official htoads.com prints 2325 Bittersweet Rd, camdenonthelake.com prints 2359 Bittersweet Rd., Lake Ozark, MO 65049; both official, conflict stays flagged for HQ. Official fact placing it in Live: resort page lists live music/concerts as the venue's main draw (national acts, Fri/Sat headliners)."
+  },
+  {
+    "id": "landshark-margaritaville",
+    "category": "live",
+    "record_type": "place",
+    "name": "LandShark Bar & Grill (Margaritaville Resort)",
+    "source_url": "https://lakeoftheozarks.landsharkbarandgrill.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "26",
+      "arm": null,
+      "road": "494 Tan Tar A Drive",
+      "town": "Osage Beach",
+      "detail": "By water at mile marker 26 (official); arm not stated"
+    },
+    "address": "494 Tan Tar A Drive, Osage Beach, MO 65065",
+    "phone": "(573) 348-8593",
+    "website": "https://lakeoftheozarks.landsharkbarandgrill.com/",
+    "email": null,
+    "hours": "Official: Fri-Sat 11 AM-10 PM; Sun-Thu 11 AM-9 PM (undated).",
+    "price_range": null,
+    "status": "Open; two December events listed on official page",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/landshark-margaritaville.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-133.jpg",
+      "https://lakeoftheozarks.landsharkbarandgrill.com/",
+      "Official re-check 2026-12-15: https://lakeoftheozarks.landsharkbarandgrill.com/"
+    ],
+    "venue_type": "resort bar & grill / pool bar with live music (Tiki Hut Pool Bar + LandShark)",
+    "indoor_outdoor": "outdoor pool bar + bar & grill",
+    "boat_up": "yes",
+    "cover": "no cover for Dec 30 License to Chill show (official); otherwise unknown",
+    "schedule_notes": "Resort entertainment is also published at MargaritavilleResortLakeoftheOzarks.com (not re-checked this pass).",
+    "schedule_publish_channels": "Resort site: https://MargaritavilleResortLakeoftheOzarks.com (GDG QR: scan for entertainment schedule); LandShark site: https://lakeoftheozarks.landsharkbarandgrill.com/; GDG 2026 ad page-133",
+    "sep_2026_verified": [],
+    "socials": "—",
+    "verification_status": "updated",
+    "verification_note": "Official LandShark page (checked 2026-12-15): 'by water at mile marker 26', hours Fri-Sat 11 AM-10 PM and Sun-Thu 11 AM-9 PM, and a What's Happening list: Dec 30 'Those Guys - Clint and Harrison' at License to Chill, 7 PM, no cover; Dec 31 Margaritaville After Dark NYE Celebration (no details). The show is at License to Chill within Margaritaville Resort; the page does not say it is at the LandShark bar itself.",
+    "schedule": [
+      {
+        "date": "2026-12-30",
+        "text": "Those Guys - Clint and Harrison at License to Chill (Margaritaville Resort) - 7 PM, no cover",
+        "source_url": "https://lakeoftheozarks.landsharkbarandgrill.com/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Margaritaville After Dark NYE Celebration (no time or details on official page)",
+        "source_url": "https://lakeoftheozarks.landsharkbarandgrill.com/",
+        "verification_status": "confirmed"
+      }
+    ]
+  },
+  {
+    "id": "lazy-gators",
+    "category": "live",
+    "record_type": "place",
+    "name": "Lazy Gators",
+    "source_url": "https://www.lazygators.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "132 Sweet William Rd",
+      "town": "Lake Ozark",
+      "detail": "7 MM — adjacent to Shady Gators"
+    },
+    "address": "132 Sweet William Rd, Lake Ozark, MO 65049",
+    "phone": "(573) 365-6464",
+    "website": "https://www.lazygators.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "No concerts listed on official events page as of 2026-12-15",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/lazy-gators.md"
+    ],
+    "sources": [
+      "https://www.lazygators.com/events",
+      "https://www.shadygators.com/",
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-005.jpg",
+      "Official re-check 2026-12-15: https://www.lazygators.com/"
+    ],
+    "venue_type": "lakefront amphitheater / ultra pool lounge concert venue",
+    "indoor_outdoor": "outdoor amphitheater + pool lounge",
+    "boat_up": "yes",
+    "cover": "ticketed for named concerts",
+    "schedule_notes": "Official events page lists no items as of 2026-12-15; Sep 2026 concerts are past.",
+    "schedule_publish_channels": "Official: https://www.lazygators.com/events; Sister site listings on https://www.shadygators.com/; GDG 2026 calendar page-005 (Eli Young Band etc. May–Jun)",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-06",
+        "act": "Them Dirty Roses",
+        "notes": "Doors 7:30 PM (lazygators.com/events)",
+        "source": "https://www.lazygators.com/events",
+        "source_url_or_path": "https://www.lazygators.com/events",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-17",
+        "act": "Kolby Cooper",
+        "notes": "Listed on lazygators.com / shadygators.com upcoming events",
+        "source": "https://www.lazygators.com/events",
+        "source_url_or_path": "https://www.lazygators.com/events",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-17); not re-verifiable as upcoming."
+      }
+    ],
+    "socials": "—",
+    "schedule": [
+      {
+        "date": "2026-09-06",
+        "text": "Them Dirty Roses — Doors 7:30 PM (lazygators.com/events)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-17",
+        "text": "Kolby Cooper — Listed on lazygators.com / shadygators.com upcoming events",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-17); not re-verifiable as upcoming."
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official lazygators.com/events (checked 2026-12-15) shows 'No items found' (no concerts listed); site prints '7MM' and 'Adjacent to Shady Gators, Sweet William Rd, Lake Ozark, MO 65049'; street number 132 is taken from shadygators.com. Sep entries are past.",
+    "cross_category_note": "Same campus as Shady Gators (132 Sweet William Rd); official lazygators.com says 'Adjacent to Shady Gators'."
+  },
+  {
+    "id": "level-5",
+    "category": "live",
+    "record_type": "place",
+    "name": "LEVEL5",
+    "source_url": "https://www.level5loz.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1155 Jacks Way",
+      "town": "Osage Beach",
+      "detail": "above Backwater Jack's / same campus"
+    },
+    "address": "1155 Jacks Way, Osage Beach, MO 65065",
+    "phone": "(573) 692-5855",
+    "website": "https://www.level5loz.com/",
+    "email": "vip@level5loz.com",
+    "hours": null,
+    "price_range": null,
+    "status": "No upcoming events listed as of 2026-12-15; last listed event Sep 5, 2026",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/level-5.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-115.jpg",
+      "https://www.level5loz.com/",
+      "Official re-check 2026-12-15: https://www.level5loz.com/"
+    ],
+    "venue_type": "dedicated aquatic music venue / multi-level pool amphitheater (DJ/EDM)",
+    "indoor_outdoor": "outdoor multi-tier pools & stage",
+    "boat_up": "yes",
+    "cover": "unknown (tickets/door for named events; cabanas sold separately)",
+    "schedule_notes": "Official site lists no upcoming events; last event Sep 5, 2026.",
+    "schedule_publish_channels": "Official: https://www.level5loz.com/; Eventbrite / tickets via level5loz.com (anti-reseller warning published); GDG 2026 ad page-115",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-05",
+        "act": "Zero Ducks Given Pool Party feat. Country Night",
+        "notes": "Third-party listings (HappeningNext/VenuNite) describe season-close pool party with DJs; NOT on GDG p115 (no Sep dates). Treat as provisional until confirmed on level5loz.com/Eventbrite.",
+        "source": "Third-party event listings; confirm official",
+        "source_url_or_path": "https://www.level5loz.com/",
+        "source_type": "third_party_unverified",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      }
+    ],
+    "socials": "—",
+    "schedule": [
+      {
+        "date": "2026-09-05",
+        "text": "Zero Ducks Given Pool Party feat. Country Night — Third-party listings (HappeningNext/VenuNite) describe season-close pool party with DJs; NOT on GDG p115 (no Sep dates). Treat as provisional until confirmed on level5loz.com/Eventbrite.",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming. Still listed on the official calendar as of 2026-12-15."
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official level5loz.com (checked 2026-12-15): 'Upcoming events: No items found'; past-events list ends Sep 5, 2026 (Zero Ducks Given), so the Sep 5 entry is now officially listed (past). Phone corrected to (573) 692-5855 (earlier value was Backwater Jack's number); email vip@level5loz.com. Address matches.",
+    "cross_category_note": "Nights/Play overlap possible (DJ/EDM pool venue). Official site calls itself 'Lake of the Ozarks' only multi-level pool amphitheater' with concerts and DJs, which places it in Live."
+  },
+  {
+    "id": "marty-byrdes",
+    "category": "live",
+    "record_type": "place",
+    "name": "Marty Byrde's Gastropub",
+    "source_url": "https://martybyrde.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1286 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "Bagnell Dam Strip"
+    },
+    "address": "1286 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(573) 302-5151",
+    "website": "https://martybyrde.com/",
+    "email": null,
+    "hours": "Official, October-March: Mon closed; Tue-Thu 11 AM-1:30 AM; Fri-Sat 11 AM-1:30 AM; Sun 11 AM-12 AM.",
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/marty-byrdes.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-138.jpg",
+      "https://martybyrde.com/",
+      "Official re-check 2026-12-15: https://martybyrde.com/"
+    ],
+    "venue_type": "restaurant patio / gastropub with live music",
+    "indoor_outdoor": "scenic lake-view patio (published)",
+    "boat_up": "no",
+    "cover": "unknown",
+    "schedule_notes": "Official site claims live events nightly (music, DJs, themed nights); no dated lineup published. Club Byrde (separate nightlife/DJ concept) overlaps Ozarks Nights.",
+    "schedule_publish_channels": "GDG 2026 ad page-138; Website: https://martybyrde.com/; Note: Club Byrde (separate nightlife/DJ concept) is Ozarks Nights territory",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-04",
+        "act": "Duane Ramelot",
+        "notes": "Recurring: every Friday (patio)",
+        "source": "GDG 2026 render page-138",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-138.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "Duane Ramelot",
+        "notes": "Recurring: every Saturday (patio)",
+        "source": "GDG 2026 render page-138",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-138.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "act": "Duane Ramelot",
+        "notes": "Recurring Friday",
+        "source": "GDG 2026 render page-138",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-138.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "act": "Duane Ramelot",
+        "notes": "Recurring Saturday",
+        "source": "GDG 2026 render page-138",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-138.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "act": "Duane Ramelot",
+        "notes": "Recurring Friday",
+        "source": "GDG 2026 render page-138",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-138.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "act": "Duane Ramelot",
+        "notes": "Recurring Saturday; ALSO special 'LIVE ON Sep 19' callout with unnamed cowboy-hat performer (do not invent name)",
+        "source": "GDG 2026 render page-138",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-138.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "act": "(unnamed special performer)",
+        "notes": "GDG callout LIVE ON May 23 / July 4 / Sep 19 — cowboy-hat photo, name not readable/printed — unverified identity",
+        "source": "GDG 2026 render page-138",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-138.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-25",
+        "act": "Duane Ramelot",
+        "notes": "Recurring Friday",
+        "source": "GDG 2026 render page-138",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-138.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-25); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-26",
+        "act": "Duane Ramelot",
+        "notes": "Recurring Saturday",
+        "source": "GDG 2026 render page-138",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-138.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-26); not re-verifiable as upcoming."
+      }
+    ],
+    "socials": "—",
+    "schedule": [
+      {
+        "date": "2026-09-04",
+        "text": "Duane Ramelot — Recurring: every Friday (patio)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "Duane Ramelot — Recurring: every Saturday (patio)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "text": "Duane Ramelot — Recurring Friday",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "text": "Duane Ramelot — Recurring Saturday",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "text": "Duane Ramelot — Recurring Friday",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "text": "Duane Ramelot — Recurring Saturday; ALSO special 'LIVE ON Sep 19' callout with unnamed cowboy-hat performer (do not invent name)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "text": "(unnamed special performer) — GDG callout LIVE ON May 23 / July 4 / Sep 19 — cowboy-hat photo, name not readable/printed — unverified identity",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-25",
+        "text": "Duane Ramelot — Recurring Friday",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-25); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-26",
+        "text": "Duane Ramelot — Recurring Saturday",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-26); not re-verifiable as upcoming."
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official martybyrde.com (checked 2026-12-15) says 'Live Events Nightly - Music, DJs, Themed Nights' with no dated schedule, and publishes Oct-Mar hours. Duane Ramelot / Sep 19 acts come from the GDG ad and are not on the official site (past, unconfirmed). Address and phone match.",
+    "cross_category_note": "Eats + Nights (Club Byrde) overlap. Official site lists 'Live Events Nightly - Music, DJs, Themed Nights' so Live keeps the venue; Club Byrde stays with Nights."
+  },
+  {
+    "id": "nautifish-rum-bar",
+    "category": "live",
+    "record_type": "place",
+    "name": "Nautifish Rum Bar",
+    "source_url": "https://www.nautifishrumbar.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "3.5",
+      "arm": null,
+      "road": "1022 Nautica Rd",
+      "town": "Camdenton",
+      "detail": "3.5 mm per nautifishrumbar.com; street address not published on official site"
+    },
+    "address": "1022 Nautica Rd, Camdenton, MO",
+    "phone": "(573) 410-9211",
+    "website": "https://www.nautifishrumbar.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/nautifish-rum-bar.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-140.jpg",
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-141.jpg",
+      "https://www.nautifishrumbar.com/",
+      "Official re-check 2026-12-15: https://www.nautifishrumbar.com/"
+    ],
+    "venue_type": "waterfront bar / restaurant patio with live music",
+    "indoor_outdoor": "multi-level outdoor deck (published)",
+    "boat_up": "yes",
+    "cover": "unknown",
+    "socials": "Facebook @NAUTIFISHRUMBAR; Instagram; TikTok",
+    "schedule_notes": "No dated schedule on official site; Facebook @NAUTIFISHRUMBAR (not fetchable this pass) is the listed performer channel.",
+    "schedule_publish_channels": "Website: https://www.nautifishrumbar.com/ (QR for menu/events/specials on GDG p141); Facebook @NAUTIFISHRUMBAR (directory sources say check FB for performers); GDG 2026 band schedule page-140; amenity ad page-141",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-04",
+        "act": "The Nobodies Full Band",
+        "notes": "Fri 5:00 PM",
+        "source": "GDG 2026 render page-140",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-140.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "Blake Gardner",
+        "notes": "Sat 1:00 PM",
+        "source": "GDG 2026 render page-140",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-140.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "Steve Moore",
+        "notes": "Sat 5:00 PM",
+        "source": "GDG 2026 render page-140",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-140.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "Art Bentley",
+        "notes": "Sunday RumDays 1:00 PM",
+        "source": "GDG 2026 render page-140",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-140.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "Noe Palma",
+        "notes": "Sun 5:00 PM",
+        "source": "GDG 2026 render page-140",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-140.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "act": "Richie Allen",
+        "notes": "Fri 5:00 PM",
+        "source": "GDG 2026 render page-140",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-140.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "act": "Nathan Vegas",
+        "notes": "Sat 1:00 PM",
+        "source": "GDG 2026 render page-140",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-140.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-13",
+        "act": "Art Bentley",
+        "notes": "Sunday RumDays 1:00 PM",
+        "source": "GDG 2026 render page-140",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-140.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-13); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "act": "Kalani",
+        "notes": "Fri 5:00 PM — last dated act on GDG ad",
+        "source": "GDG 2026 render page-140",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-140.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      }
+    ],
+    "schedule": [
+      {
+        "date": "2026-09-04",
+        "text": "The Nobodies Full Band — Fri 5:00 PM",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "Blake Gardner — Sat 1:00 PM",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "Steve Moore — Sat 5:00 PM",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "Art Bentley — Sunday RumDays 1:00 PM",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "Noe Palma — Sun 5:00 PM",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "text": "Richie Allen — Fri 5:00 PM",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "text": "Nathan Vegas — Sat 1:00 PM",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-13",
+        "text": "Art Bentley — Sunday RumDays 1:00 PM",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-13); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "text": "Kalani — Fri 5:00 PM — last dated act on GDG ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official site (checked 2026-12-15) prints 'Lake Of The Ozarks 3.5 mm' and phone 573 410 9211, resolving the MM conflict (Eats 3.2, Live 3.3, Nights 3.5) to 3.5. The site gives no street address, schedule or season dates (page footer 2023; 'hiring for the upcoming 2026 season'), so address 1022 Nautica Rd is carried over unconfirmed (Nights lists 1022 N. Rutledge Rd, also unconfirmed). Sep entries are past.",
+    "cross_category_note": "Eats + Live + Nights. MM decided by the official site: 3.5 (Eats 3.2 and Live 3.3 superseded). Phone 573 410 9211 official (573-286-2226 not supported). Street address not on official site."
+  },
+  {
+    "id": "neon-taco",
+    "category": "live",
+    "record_type": "place",
+    "name": "Neon Taco",
+    "source_url": "https://www.theneontaco.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1076 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "On the Bagnell Dam Strip. No official MM; earlier values conflicted (Live 0, Eats 1.5)"
+    },
+    "address": "1076 Bagnell Dam Blvd, Lake Ozark, MO",
+    "phone": "(573) 964-6064",
+    "website": "https://www.theneontaco.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/neon-taco.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-142.jpg",
+      "https://www.theneontaco.com/",
+      "Official re-check 2026-12-15: https://www.theneontaco.com/"
+    ],
+    "venue_type": "restaurant patio / bar with DJ & live entertainment (Lakeside + Streetside stages)",
+    "indoor_outdoor": "Lakeside (on the water) + Streetside (Party Strip) — published on GDG ad",
+    "boat_up": "yes (official post: new dock reservation-only; two other docks first come, first served)",
+    "cover": "unknown",
+    "socials": "Instagram @THENEONTACO; Facebook @THENEONTACO",
+    "schedule_notes": "Official homepage: DJ Z, all summer; calendar link not readable this pass. No winter schedule published.",
+    "schedule_publish_channels": "Official site Calendar CTA: https://www.theneontaco.com/; Instagram / Facebook @THENEONTACO; GDG 2026 schedule ad page-142",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-03",
+        "act": "DJ Z",
+        "notes": "Thu Lakeside 5–9 PM (GDG); many TBA later in month",
+        "source": "GDG 2026 render page-142",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-142.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-03); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-04",
+        "act": "ParTV",
+        "notes": "Fri Lakeside + Streetside 6–10 PM (GDG)",
+        "source": "GDG 2026 render page-142",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-142.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "Mikey",
+        "notes": "Sat evening Lakeside + Streetside 6–10 PM (GDG); afternoon TBA",
+        "source": "GDG 2026 render page-142",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-142.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "Mikey",
+        "notes": "Sun Streetside 11 AM–3 PM (GDG); Lakeside TBA afternoon",
+        "source": "GDG 2026 render page-142",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-142.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-10",
+        "act": "DJ Z",
+        "notes": "Thu Lakeside 5–9 PM (GDG)",
+        "source": "GDG 2026 render page-142",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-142.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-10); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "act": "DJ Z",
+        "notes": "Fri Lakeside 6–10 PM (GDG); Streetside TBA",
+        "source": "GDG 2026 render page-142",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-142.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "act": "DJ Z",
+        "notes": "Sat Lakeside 12–4 PM (GDG); evening Lakeside/Streetside TBA",
+        "source": "GDG 2026 render page-142",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-142.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      }
+    ],
+    "schedule": [
+      {
+        "date": "2026-09-03",
+        "text": "DJ Z — Thu Lakeside 5–9 PM (GDG); many TBA later in month",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-03); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-04",
+        "text": "ParTV — Fri Lakeside + Streetside 6–10 PM (GDG)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "Mikey — Sat evening Lakeside + Streetside 6–10 PM (GDG); afternoon TBA",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "Mikey — Sun Streetside 11 AM–3 PM (GDG); Lakeside TBA afternoon",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-10",
+        "text": "DJ Z — Thu Lakeside 5–9 PM (GDG)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-10); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "text": "DJ Z — Fri Lakeside 6–10 PM (GDG); Streetside TBA",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "text": "DJ Z — Sat Lakeside 12–4 PM (GDG); evening Lakeside/Streetside TBA",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official site (checked 2026-12-15): address 1076 Bagnell Dam Blvd, Lake Ozark, MO 65049 and tel (573) 964-6064 match; homepage says 'Live Music ft DJ Z ... all summer long'; an official post says boats can dock (reservation-only new dock plus two first-come docks), so boat-up is published. No mile marker is published, and Live (0) and Eats (1.5) disagree, so MM is cleared to null. Calendar button is not readable (404 on /calendar); Facebook fetch timed out twice. Sep acts are past.",
+    "cross_category_note": "Eats + Live. MM conflict (Live 0 vs Eats 1.5): official site publishes no MM, so left blank in Live; Eats should not keep 1.5 without a source either."
+  },
+  {
+    "id": "ozarks-amphitheater",
+    "category": "live",
+    "record_type": "place",
+    "name": "Ozarks Amphitheater",
+    "source_url": "https://ozarksamphitheater.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "2629 North Business Route 5",
+      "town": "Camdenton",
+      "detail": "n/a (land venue)"
+    },
+    "address": "2629 North Business Route 5, Camdenton, MO 65020",
+    "phone": "(573) 346-0000",
+    "website": "https://ozarksamphitheater.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/ozarks-amphitheater.md"
+    ],
+    "sources": [
+      "https://ozarksamphitheater.com/events/ty-myers-the-legal-tour-2026/",
+      "https://ozarksamphitheater.com/events/whiskey-myers-2/",
+      "https://ozarksamphitheater.com/events/tracy-lawrence/",
+      "Official re-check 2026-12-15: https://ozarksamphitheater.com/"
+    ],
+    "venue_type": "amphitheater / ticketed concert venue",
+    "indoor_outdoor": "outdoor amphitheater",
+    "boat_up": "no",
+    "cover": "ticketed (varies by show)",
+    "schedule_notes": "No upcoming shows visible on ozarksamphitheater.com as of 2026-12-15 (static page fetch; list may load by script).",
+    "schedule_publish_channels": "Official events: https://ozarksamphitheater.com/; Ticket partners / lakeexpo calendar; GDG 2026 calendar page-005 (May–Jun sample)",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-06",
+        "act": "Ty Myers",
+        "notes": "The Legal Tour 2026; show 7:30 pm",
+        "source": "https://ozarksamphitheater.com/events/ty-myers-the-legal-tour-2026/",
+        "source_url_or_path": "https://ozarksamphitheater.com/events/ty-myers-the-legal-tour-2026/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "act": "Whiskey Myers",
+        "notes": "Show 6:30 pm",
+        "source": "https://ozarksamphitheater.com/events/whiskey-myers-2/",
+        "source_url_or_path": "https://ozarksamphitheater.com/events/whiskey-myers-2/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "act": "Tracy Lawrence",
+        "notes": "Show 7:00 pm; special guests Ingrid Andress and Jacob Smalley (lakeexpo/JamBase)",
+        "source": "https://ozarksamphitheater.com/events/tracy-lawrence/",
+        "source_url_or_path": "https://ozarksamphitheater.com/events/tracy-lawrence/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      }
+    ],
+    "socials": "—",
+    "schedule": [
+      {
+        "date": "2026-09-06",
+        "text": "Ty Myers — The Legal Tour 2026; show 7:30 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "text": "Whiskey Myers — Show 6:30 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-19",
+        "text": "Tracy Lawrence — Show 7:00 pm; special guests Ingrid Andress and Jacob Smalley (lakeexpo/JamBase)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-19); not re-verifiable as upcoming."
+      }
+    ],
+    "verification_status": "confirmed",
+    "verification_note": "Official site (checked 2026-12-15): address 2629 North Business Route 5, Camdenton and phone (573) 346-0000 match; homepage Upcoming Events and the events page show no listed shows. Sep 2026 shows are past."
+  },
+  {
+    "id": "papa-chubbys",
+    "category": "live",
+    "record_type": "place",
+    "name": "Papa Chubby's Lakeside Resort",
+    "source_url": "https://www.papachubbys.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "9 Peacemaker Drive",
+      "town": "Sunrise Beach",
+      "detail": "unknown"
+    },
+    "address": "9 Peacemaker Drive, Sunrise Beach, MO 65079 (official; GDG listed 820 Serene Valley Dr — prefer official)",
+    "phone": "(573) 374-8000",
+    "website": "https://www.papachubbys.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/papa-chubbys.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-167.jpg",
+      "https://www.papachubbys.com/events/",
+      "https://www.papachubbys.com/",
+      "Official re-check 2026-12-15: https://www.papachubbys.com/"
+    ],
+    "venue_type": "resort / restaurant patio with live music",
+    "indoor_outdoor": "lakeside outdoor stage (published)",
+    "boat_up": "yes",
+    "cover": "unknown",
+    "socials": "Facebook (site says follow for updates)",
+    "schedule_notes": "No dated schedule on official site; live bands Thu-Sun in peak season.",
+    "schedule_publish_channels": "Official events: https://www.papachubbys.com/events/; Downloadable events calendar mentioned on overview page; Facebook updates; GDG 2026 ad page-167 (URL stylized PappaChubbys.com)",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-03",
+        "act": "Tom Norton",
+        "notes": "Thu",
+        "source": "GDG 2026 render page-167",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-167.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-03); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-04",
+        "act": "AKA",
+        "notes": "Fri",
+        "source": "GDG 2026 render page-167",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-167.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "Kalani",
+        "notes": "Sat (also Defiance same day)",
+        "source": "GDG 2026 render page-167",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-167.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "act": "Defiance",
+        "notes": "Sat",
+        "source": "GDG 2026 render page-167",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-167.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "Raising Cane",
+        "notes": "Sun",
+        "source": "GDG 2026 render page-167",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-167.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "Phat Mike",
+        "notes": "Sun",
+        "source": "GDG 2026 render page-167",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-167.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-07",
+        "act": "The Human Beans",
+        "notes": "Mon Labor Day",
+        "source": "GDG 2026 render page-167",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-167.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-07); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-10",
+        "act": "Steven Moore",
+        "notes": "Thu",
+        "source": "GDG 2026 render page-167",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-167.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-10); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "act": "Missouri's Most Wanted",
+        "notes": "Fri",
+        "source": "GDG 2026 render page-167",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-167.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "act": "Smart Aces",
+        "notes": "Sat",
+        "source": "GDG 2026 render page-167",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-167.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-13",
+        "act": "Brody Alan",
+        "notes": "Sun — last dated act on GDG ad",
+        "source": "GDG 2026 render page-167",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-167.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-13); not re-verifiable as upcoming."
+      }
+    ],
+    "schedule": [
+      {
+        "date": "2026-09-03",
+        "text": "Tom Norton — Thu",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-03); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-04",
+        "text": "AKA — Fri",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "Kalani — Sat (also Defiance same day)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-05",
+        "text": "Defiance — Sat",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "Raising Cane — Sun",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "Phat Mike — Sun",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-07",
+        "text": "The Human Beans — Mon Labor Day",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-07); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-10",
+        "text": "Steven Moore — Thu",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-10); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "text": "Missouri's Most Wanted — Fri",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-12",
+        "text": "Smart Aces — Sat",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-12); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-13",
+        "text": "Brody Alan — Sun — last dated act on GDG ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-13); not re-verifiable as upcoming."
+      }
+    ],
+    "verification_status": "confirmed",
+    "verification_note": "Official events and home pages (checked 2026-12-15): 'During peak season, live bands take the stage Thursday through Sunday'; resort open year-round; address '9 Peace Maker Drive, Sunrise Beach, MO 65079' and phone match. No dated schedule published. Sep entries are past."
+  },
+  {
+    "id": "shady-gators",
+    "category": "live",
+    "record_type": "place",
+    "name": "Shady Gators",
+    "source_url": "https://www.shadygators.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "132 Sweet William Rd",
+      "town": "Lake Ozark",
+      "detail": "7 MM"
+    },
+    "address": "132 Sweet William Rd, Lake Ozark, MO 65049",
+    "phone": "(573) 365-6464",
+    "website": "https://www.shadygators.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "Closed for the season (official homepage banner, checked 2026-12-15)",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/shady-gators.md"
+    ],
+    "sources": [
+      "https://www.shadygators.com/",
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-005.jpg",
+      "Official re-check 2026-12-15: https://www.shadygators.com/"
+    ],
+    "venue_type": "bar / party venue with live music",
+    "indoor_outdoor": "indoor + outdoor decks",
+    "boat_up": "yes",
+    "cover": "unknown (ticketed for some special events)",
+    "schedule_notes": "Official events list shows only 2024 items; no current schedule.",
+    "schedule_publish_channels": "Official: https://www.shadygators.com/ (Upcoming Events); Lazy Gators concert series cross-posted; GDG 2026 calendar page-005",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-05",
+        "act": "Angrybaby",
+        "notes": "Lake of the Ozarks debut — listed on shadygators.com upcoming events",
+        "source": "https://www.shadygators.com/",
+        "source_url_or_path": "https://www.shadygators.com/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-15",
+        "act": "Bikefest",
+        "notes": "Sturgis Buffalo Chip experience at Shady Gators (event block)",
+        "source": "https://www.shadygators.com/",
+        "source_url_or_path": "https://www.shadygators.com/",
+        "source_type": "official",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-15); not re-verifiable as upcoming."
+      }
+    ],
+    "socials": "—",
+    "schedule": [
+      {
+        "date": "2026-09-05",
+        "text": "Angrybaby — Lake of the Ozarks debut — listed on shadygators.com upcoming events",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-05); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-15",
+        "text": "Bikefest — Sturgis Buffalo Chip experience at Shady Gators (event block)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-15); not re-verifiable as upcoming."
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official homepage (checked 2026-12-15) banner: 'CLOSED for the season!'. The page also carries stale/template content (2024 event listings, a 2027 copyright, placeholder text), so treat other details on it with caution. Address 132 Sweet William Rd, Lake Ozark, MO 65049 and phone confirmed, resolving the Eats address conflict.",
+    "cross_category_note": "Eats + Live. Official shadygators.com: 132 Sweet William Rd, Lake Ozark, MO 65049 (Live's address is right; Eats' 'campus' wording can be replaced)."
+  },
+  {
+    "id": "blue-cat-lounge",
+    "category": "live",
+    "record_type": "place",
+    "name": "The Blue CAT Lounge",
+    "source_url": "https://thealhonnaresort.com/blue-cat-lounge/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "8",
+      "arm": null,
+      "road": "677 Outer Dr",
+      "town": "Lake Ozark",
+      "detail": "Workman's Hollow Cove at the 8 mile marker on Horseshoe Bend (official); arm not stated"
+    },
+    "address": "677 Outer Drive, Lake Ozark, MO 65049",
+    "phone": "(573) 365-2634",
+    "website": "https://thealhonnaresort.com/blue-cat-lounge/",
+    "email": null,
+    "hours": "Official: closed all days until March 2027.",
+    "price_range": null,
+    "status": "Closed; returning March 2027 (official)",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/blue-cat-lounge.md"
+    ],
+    "sources": [
+      "https://thealhonnaresort.com/blue-cat-lounge/",
+      "Ozarks Eats starter catalog",
+      "Official re-check 2026-12-15: https://thealhonnaresort.com/blue-cat-lounge/"
+    ],
+    "venue_type": "lakeside lounge / bar with live music (Eats: American lakeside lounge)",
+    "indoor_outdoor": "unknown",
+    "boat_up": "yes (official: dock space for boats large and small)",
+    "cover": "unknown",
+    "schedule_notes": "Official: live music nearly every weekend Memorial Day through Labor Day, 'when the weather's right'.",
+    "schedule_publish_channels": "Resort page: https://thealhonnaresort.com/blue-cat-lounge/; GDG 2026 page-020 Summer Concert Series mention (discovery)",
+    "sep_2026_verified": [],
+    "socials": "—",
+    "verification_status": "updated",
+    "verification_note": "Official page (checked 2026-12-15): 'Returning in MARCH 2027'; all weekday hours show Closed; 'Live music all summer long ... Memorial Day through Labor Day ... nearly every weekend'; dock at 'Workman's Hollow Cove at the 8 mile marker on Horseshoe Bend'; phone (573) 365-2634 (Nights' 365-2635 is wrong); 677 Outer Dr.",
+    "cross_category_note": "Eats/Nights + Live. Official page: phone (573) 365-2634 (Live correct; Nights' 365-2635 wrong). Official page also lists 'Live music ... Memorial Day through Labor Day', which places it in Live; closed until March 2027.",
+    "schedule": []
+  },
+  {
+    "id": "encore-lakeside-grill",
+    "category": "live",
+    "record_type": "place",
+    "name": "The Encore Lakeside Grill & Sky Bar",
+    "source_url": "https://theencoregrill.com/the-encore-events/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "3076 Bagnell Dam Boulevard",
+      "town": "Lake Ozark",
+      "detail": "No MM published"
+    },
+    "address": "3076 Bagnell Dam Boulevard, Lake Ozark, MO 65049",
+    "phone": "(573) 693-9973",
+    "website": "https://www.theencoregrill.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "Open; live music calendar published Dec 2026 - Mar 2027",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/encore-lakeside-grill.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+      "https://www.theencoregrill.com/",
+      "Official re-check 2026-12-15: https://theencoregrill.com/the-encore-events/"
+    ],
+    "venue_type": "restaurant / sky bar with live music",
+    "indoor_outdoor": "indoor + outdoor (resort complex)",
+    "boat_up": "unknown",
+    "cover": "New Year's Eve (Dec 31, 2026): package required for Sky Bar and live music; dinner package $95 pp or late-night appetizer buffet 9:30-11:30 PM $45 pp, plus tax and gratuity (official). Regular nights: cover not published.",
+    "schedule_notes": "Official calendar: recurring weekly acts (Tue/Wed Jordan Isakson 6:30-9:30 PM; Thu and Mon Zach Simpson 6:30-9:30 PM; Fri/Sat Piano Nights with Krista Meadows 7-11 PM) plus dated specials.",
+    "schedule_publish_channels": "Official events: https://theencoregrill.com/the-encore-events/ (fetch timed out this pass); lakeexpo.com entertainment listings; GDG 2026 entertainment ad page-068",
+    "sep_2026_verified": [
+      {
+        "date": "2026-09-04",
+        "act": "Foreplay",
+        "notes": "Sep 4–5 (GDG)",
+        "source": "GDG 2026 render page-068",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-04",
+        "act": "Gracia",
+        "notes": "Sep 4–6 (GDG); lakeexpo also lists Gracia Sep 4–6 5–8 pm",
+        "source": "GDG 2026 render page-068 + lakeexpo",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "act": "The Cherry Pistols",
+        "notes": null,
+        "source": "GDG 2026 render page-068",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "act": "Trixie Delight",
+        "notes": "Sep 11–12",
+        "source": "GDG 2026 render page-068",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-13",
+        "act": "Faded Youth",
+        "notes": null,
+        "source": "GDG 2026 render page-068",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-13); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-15",
+        "act": "Phat Mike & The Bartenders",
+        "notes": null,
+        "source": "GDG 2026 render page-068",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-15); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-16",
+        "act": "Nathan Bryce & Loaded Dice",
+        "notes": "Sep 16–17",
+        "source": "GDG 2026 render page-068",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-16); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-17",
+        "act": "Kid Kentucky",
+        "notes": "Sep 17–19",
+        "source": "GDG 2026 render page-068",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-17); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "act": "Machine Gun Symphony",
+        "notes": "Sep 18–19",
+        "source": "GDG 2026 render page-068",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "act": "Marcus Words",
+        "notes": "Sep 18–19",
+        "source": "GDG 2026 render page-068",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-25",
+        "act": "Mikey Needleman Band",
+        "notes": "Sep 25–26",
+        "source": "GDG 2026 render page-068",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-25); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-27",
+        "act": "Faded Youth",
+        "notes": null,
+        "source": "GDG 2026 render page-068",
+        "source_url_or_path": "/workspace/ozarks-boats/_raw/gdg-2026/render/page-068.jpg",
+        "source_type": "gdg_2026_ad",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-27); not re-verifiable as upcoming."
+      }
+    ],
+    "socials": "—",
+    "schedule": [
+      {
+        "date": "2026-09-04",
+        "text": "Foreplay — Sep 4–5 (GDG)",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-04",
+        "text": "Gracia — Sep 4–6 (GDG); lakeexpo also lists Gracia Sep 4–6 5–8 pm",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-04); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-06",
+        "text": "The Cherry Pistols",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-06); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-11",
+        "text": "Trixie Delight — Sep 11–12",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-11); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-13",
+        "text": "Faded Youth",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-13); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-15",
+        "text": "Phat Mike & The Bartenders",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-15); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-16",
+        "text": "Nathan Bryce & Loaded Dice — Sep 16–17",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-16); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-17",
+        "text": "Kid Kentucky — Sep 17–19",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-17); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "text": "Machine Gun Symphony — Sep 18–19",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-18",
+        "text": "Marcus Words — Sep 18–19",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-18); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-25",
+        "text": "Mikey Needleman Band — Sep 25–26",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-25); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-09-27",
+        "text": "Faded Youth",
+        "verification_status": "unconfirmed",
+        "verification_note": "Past show (2026-09-27); not re-verifiable as upcoming."
+      },
+      {
+        "date": "2026-12-15",
+        "text": "Jordan Isakson (Tuesdays every week) - 6:30-9:30 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-16",
+        "text": "Jordan Isakson (every Wednesday) - 6:30-9:30 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-17",
+        "text": "Zach Simpson (every Thursday) - 6:30-9:30 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-18",
+        "text": "Zach Simpson - 7:00-11:00 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-18",
+        "text": "Piano Nights with Krista Meadows (every Friday) - 7:00-11:00 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-19",
+        "text": "Piano Nights with Krista Meadows (every Saturday) - 7:00-11:00 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-21",
+        "text": "Zach Simpson (every Monday) - 6:30-9:30 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-26",
+        "text": "Piano Nights with Krista Meadows (every Saturday) - 7:00-11:00 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-31",
+        "text": "New Year's Eve Party, 5 PM-1 AM, live music by The Mikey Needleman Band, Krista Meadows & Gracia; NYE package required for Sky Bar and live music (dinner package $95 pp or late-night appetizer buffet 9:30-11:30 PM $45 pp, plus tax and gratuity)",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Gracia - 5:00-8:00 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Piano Nights with Krista Meadows - 7:00-11:00 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Mikey Needleman Band - 8:00 PM-12:00 AM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-02-05",
+        "text": "SoulRoot - 8:00 PM-12:00 AM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-02-06",
+        "text": "SoulRoot - 8:00 PM-12:00 AM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-02-14",
+        "text": "Valentine's Day Dinner, 5 PM-12 AM, live music by SoulRoot & Krista Meadows (menu/pricing coming soon)",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-02-14",
+        "text": "Piano Nights with Krista Meadows - 7:00-11:00 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-02-19",
+        "text": "Mardi Gras Pub Crawl Weekend - Old Soul Savage, 5 PM-12 AM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-02-19",
+        "text": "I-70 Overdrive - 7:00-11:00 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-02-20",
+        "text": "Mardi Gras Pub Crawl Weekend - Old Soul Savage, 5 PM-12 AM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-02-20",
+        "text": "I-70 Overdrive - 7:00-11:00 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-03-12",
+        "text": "Whiskey Trio - 7:00-11:00 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-03-13",
+        "text": "St. Patrick's Day Party, 5 PM-12 AM, live music by i-Berrys",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-03-13",
+        "text": "i-Berrys - 8:00 PM-12:00 AM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      },
+      {
+        "date": "2027-03-28",
+        "text": "Easter Brunch 10 AM-3 PM; live music by Faded Youth 3-7 PM",
+        "source_url": "https://theencoregrill.com/the-encore-events/",
+        "verification_status": "confirmed"
+      }
+    ],
+    "verification_status": "updated",
+    "verification_note": "Official events page (checked 2026-12-15) lists dated live music Dec 15 through Mar 28, 2027; street address 3076 Bagnell Dam Boulevard (previously blank). Same operator/page as The Resort at Lake of the Ozarks (theresortlakeozark.com events page is identical), so not counted as a separate venue. NYE: a package is required for the Sky Bar and live music.",
+    "cross_category_note": "Eats + Live. Official events page at theencoregrill.com/the-encore-events/ is the live-music source; both www and non-www load, standardized to https://www.theencoregrill.com/. Same page is mirrored at theresortlakeozark.com (The Resort at Lake of the Ozarks)."
+  },
+  {
+    "id": "trophy-room-old-kinderhook",
+    "category": "live",
+    "record_type": "place",
+    "name": "The Trophy Room at Old Kinderhook",
+    "source_url": "https://oldkinderhook.com/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": "12",
+      "arm": null,
+      "road": "678 Old Kinderhook Drive",
+      "town": "Camdenton",
+      "detail": "12 MM Big Niangua (resort marina context from Eats)"
+    },
+    "address": "678 Old Kinderhook Drive, Camdenton, MO",
+    "phone": "(573) 317-3560",
+    "website": "https://oldkinderhook.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": null,
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/trophy-room-old-kinderhook.md"
+    ],
+    "sources": [
+      "/workspace/ozarks-boats/_raw/gdg-2026/render/page-153.jpg",
+      "https://oldkinderhook.com/",
+      "Official re-check 2026-12-15: https://oldkinderhook.com/"
+    ],
+    "venue_type": "resort dining room / course-side seating with live entertainment",
+    "indoor_outdoor": "indoor dining + outdoor course-side seating",
+    "boat_up": "yes",
+    "cover": "unknown",
+    "socials": "Facebook",
+    "schedule_notes": "Live entertainment + happy hour advertised; no dated Sep schedule on GDG ad.",
+    "schedule_publish_channels": "Resort site: https://oldkinderhook.com/; Facebook; GDG 2026 ad page-153 (LIVE ENTERTAINMENT claim only)",
+    "sep_2026_verified": [],
+    "verification_status": "unconfirmed",
+    "verification_note": "Could not re-confirm live entertainment: oldkinderhook.com home and dining pages (checked 2026-12-15) mention no live music or schedule. Address 678 Old Kinderhook Drive, Camdenton is official (Eats' 56 Club Place conflicts and is not supported); resort phone is 573-317-3500, while (573) 317-3560 is not on the pages read. MM 12 not published. The live-entertainment claim rests on the GDG ad only.",
+    "cross_category_note": "Eats + Live. Official oldkinderhook.com contact/footer: 678 Old Kinderhook Drive, Camdenton, MO 65020 (Live's address correct; Eats' 56 Club Place unsupported). Resort phone 573-317-3500; neither 317-3560 value is on the official pages read.",
+    "schedule": []
+  },
+  {
+    "id": "tuckers-shuckers",
+    "category": "live",
+    "record_type": "place",
+    "name": "Tucker's Shuckers Oysters & Tap",
+    "source_url": "https://tuckersshuckers.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1339 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": "Bagnell Dam Strip"
+    },
+    "address": "1339 Bagnell Dam Blvd, Lake Ozark, MO 65049",
+    "phone": "(573) 365-9769",
+    "website": "https://tuckersshuckers.com/",
+    "email": null,
+    "hours": "Official: Sun-Thu 11 AM-9 PM (Fri-Sat not shown on page read); happy hour Mon-Fri 3-5 PM.",
+    "price_range": null,
+    "status": "Open year-round per official site",
+    "bookability": null,
+    "tags": [],
+    "notes": null,
+    "source_files": [
+      "ozarks-live/starter-catalog.json",
+      "ozarks-live/venues/tuckers-shuckers.md"
+    ],
+    "sources": [
+      "https://tuckersshuckers.com/",
+      "Ozarks Eats starter catalog",
+      "Official re-check 2026-12-15: https://tuckersshuckers.com/"
+    ],
+    "venue_type": "oyster bar / taproom with live music",
+    "indoor_outdoor": "unknown",
+    "boat_up": "unknown",
+    "cover": "unknown",
+    "schedule_notes": "No live-music schedule published on tuckersshuckers.com.",
+    "schedule_publish_channels": "Website: https://tuckersshuckers.com/; Likely Facebook/Instagram for night-of acts (not confirmed this pass)",
+    "sep_2026_verified": [],
+    "socials": "—",
+    "verification_status": "updated",
+    "verification_note": "Official site (checked 2026-12-15): 'Open 7 Days a Week, Year Round'; Sun-Thu 11 AM-9 PM; page text says 'Live music ... enhance the energetic ambiance' but publishes no schedule. Address 1339 Bagnell Dam Blvd and phone 573-365-9769 match; the site shows ZIP both 65049 and 65064.",
+    "schedule": []
+  }
+]

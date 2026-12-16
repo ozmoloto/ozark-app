@@ -1,0 +1,5 @@
+{
+  "database": "postgres",
+  "projectDir": ".",
+  "secrets": ["ADMIN_TOKEN"]
+}

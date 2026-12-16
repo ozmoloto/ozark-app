@@ -1,0 +1,168 @@
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { beforeAll, describe, expect, it } from "vitest";
+import { migrate, openMemoryDatabase, type Db } from "./db";
+import { handleRequest, refreshCatalog, type AppContext } from "./http";
+import { seedIfEmpty } from "./store";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const token = "test-admin-token";
+
+let ctx: AppContext;
+
+beforeAll(async () => {
+  const db: Db = await openMemoryDatabase();
+  await migrate(db, root);
+  await seedIfEmpty(db, root);
+  ctx = { db, adminToken: token, root, offerings: [] };
+  await refreshCatalog(ctx);
+}, 120_000);
+
+async function call(pathname: string, init?: RequestInit): Promise<Response> {
+  return handleRequest(ctx, new Request(`http://ozarks.test${pathname}`, init));
+}
+
+const REQUESTS = [
+  "bachelorette night out for 14 adults Saturday, dinner then bars, need a party bus",
+  "birthday bar crawl for 20 people by boat and bus",
+  "night out for 8 adults and 2 kids ages 10 and 12 with dinner first",
+];
+
+describe("catalog API", () => {
+  it("answers health, version, and a public catalog with sources", async () => {
+    const health = await call("/v1/health");
+    expect(health.status).toBe(200);
+    const healthBody = (await health.json()) as { ok: boolean; vendors: number };
+    expect(healthBody.ok).toBe(true);
+    expect(healthBody.vendors).toBeGreaterThan(100);
+
+    const version = await call("/v1/version");
+    expect(version.status).toBe(200);
+    expect(await version.json()).toMatchObject({ api: "v1" });
+
+    const catalog = await call("/v1/catalog");
+    expect(catalog.status).toBe(200);
+    const body = (await catalog.json()) as {
+      offerings: {
+        id: string;
+        name: string;
+        source_url: string | null;
+        last_checked: string | null;
+        verificationStatus: string | null;
+        unconfirmed: boolean;
+        closed: boolean;
+      }[];
+    };
+    expect(body.offerings.length).toBeGreaterThan(100);
+    expect(body.offerings.every((item) => typeof item.source_url === "string" && item.source_url.startsWith("http"))).toBe(
+      true,
+    );
+    expect(body.offerings.every((item) => item.last_checked)).toBe(true);
+    expect(body.offerings.some((item) => item.unconfirmed && item.verificationStatus === "unconfirmed")).toBe(true);
+    expect(body.offerings.some((item) => item.closed)).toBe(true);
+    expect(body.offerings.some((item) => /demo|placeholder|sample listing|test item/i.test(item.name))).toBe(false);
+    const missing = ctx.offerings.filter((item) => !item.sourceUrl);
+    expect(missing.length).toBeGreaterThan(0);
+    expect(body.offerings.some((item) => missing.some((row) => row.id === item.id))).toBe(false);
+  });
+
+  it("hides past events and keeps a vendor detail", async () => {
+    const past = ctx.offerings.filter((item) => item.past);
+    expect(past.length).toBeGreaterThan(0);
+    const catalog = (await (await call("/v1/catalog")).json()) as { offerings: { id: string }[] };
+    expect(catalog.offerings.some((item) => past.some((row) => row.id === item.id))).toBe(false);
+    const sample = catalog.offerings[0];
+    expect(sample).toBeTruthy();
+    const detail = await call(`/v1/vendors/${encodeURIComponent(ctx.offerings.find((item) => item.id === sample?.id)?.vendorId ?? "")}`);
+    expect(detail.status).toBe(200);
+  });
+
+  it("rejects admin export without a token and returns the database with one", async () => {
+    expect((await call("/admin/export")).status).toBe(401);
+    expect((await call("/admin/export", { headers: { authorization: "Bearer wrong" } })).status).toBe(401);
+    const allowed = await call("/admin/export", { headers: { authorization: `Bearer ${token}` } });
+    expect(allowed.status).toBe(200);
+    const dump = (await allowed.json()) as { tables: { vendors: unknown[]; offerings: unknown[] } };
+    expect(dump.tables.vendors.length).toBeGreaterThan(100);
+    expect(dump.tables.offerings.length).toBeGreaterThan(100);
+    const imported = await call("/admin/import", {
+      method: "POST",
+      headers: { authorization: `Bearer ${token}`, "content-type": "application/json" },
+      body: JSON.stringify(dump),
+    });
+    expect(imported.status).toBe(200);
+    expect((await call("/admin/import", { method: "POST", body: "{}" })).status).toBe(401);
+  });
+});
+
+describe("night-out plans", () => {
+  it.each(REQUESTS)("plans %s from real listings", async (text) => {
+    const response = await call("/v1/plan", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ text }),
+    });
+    expect(response.status).toBe(200);
+    const body = (await response.json()) as {
+      plan: {
+        lines: {
+          offeringId: string;
+          name: string;
+          category: string;
+          sourceUrl: string;
+          lastChecked?: string;
+          verificationStatus?: string;
+          capacity?: number;
+          unit?: string | null;
+          unitPriceCents: number | null;
+          fitNote: string | null;
+        }[];
+        kids: number | null;
+      };
+      audit: {
+        demoListings: string[];
+        capacityClaimsWithoutSource: string[];
+        adultPriceChargedToKid: string[];
+        unlabeledUnconfirmed: string[];
+      };
+    };
+    expect(body.plan.lines.length).toBeGreaterThan(0);
+    expect(body.audit).toEqual({
+      demoListings: [],
+      capacityClaimsWithoutSource: [],
+      adultPriceChargedToKid: [],
+      unlabeledUnconfirmed: [],
+    });
+    const closed = new Set(ctx.offerings.filter((item) => item.closed).map((item) => item.id));
+    const unconfirmed = new Set(
+      ctx.offerings.filter((item) => item.verificationStatus === "unconfirmed").map((item) => item.id),
+    );
+    for (const line of body.plan.lines) {
+      expect(line.sourceUrl.startsWith("http")).toBe(true);
+      expect(line.lastChecked).toBeTruthy();
+      expect(closed.has(line.offeringId)).toBe(false);
+      if (unconfirmed.has(line.offeringId)) expect(line.verificationStatus).toBe("unconfirmed");
+      if (line.fitNote?.includes("Capacity unconfirmed")) expect(line.capacity).toBeUndefined();
+    }
+    expect(body.plan.lines.some((line) => line.category === "nightlife" || line.category === "dining")).toBe(true);
+  });
+
+  it("asks for a quote for kids and does not bill them an adult rate", async () => {
+    const response = await call("/v1/plan", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({
+        text: "night out for 8 adults and 2 kids ages 10 and 12 with dinner first",
+        party: { adults: 8, childAges: [10, 12] },
+      }),
+    });
+    const body = (await response.json()) as {
+      plan: { kids: number | null; lines: { category: string; tierNote: string | null; unit: string | null; unitPriceCents: number | null }[] };
+    };
+    expect(body.plan.kids).toBe(2);
+    const dinner = body.plan.lines.find((line) => line.category === "dining");
+    expect(dinner).toBeTruthy();
+    expect(dinner?.unitPriceCents).toBeNull();
+    expect(dinner?.tierNote).toMatch(/Quote needed for kids/);
+  });
+});

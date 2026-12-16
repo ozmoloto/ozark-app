@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "adventure-boat-rentals",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Adventure Boat Rentals",
+    "source_url": "https://adventureboatrentals.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "3",
+      "arm": null,
+      "road": "17 Aschoff Rd",
+      "town": "Eldon",
+      "detail": "Main channel / Birdsong Hollow Cove area; Adventure 3 Marina ~3 MM; Raven Marina; 3 MM (Adventure 3 / FunLake listing Birdsong Hollow Cove); Raven location mile marker unknown on official homepage"
+    },
+    "address": "17 Aschoff Rd, Eldon, MO 65026 (Adventure 3); 40 Raven Rd, MO 65026 (Raven Marina)",
+    "phone": "(573) 964-1999",
+    "website": "https://adventureboatrentals.com/",
+    "email": null,
+    "hours": "FunLake listing: Memorial Day–Labor Day 8 am–6:30 pm; by appt March, April & Oct",
+    "price_range": "from $560 (day rental); captain + boat from $1,050 (homepage, Dec 15, 2026)",
+    "status": "Operating (official site live; 2026 season messaging; online booking)",
+    "bookability": "Online booking on official site; phone (573) 964-1999",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "party boat"
+    ],
+    "notes": "Self-drive fleet already in starter-catalog; captained product only here",
+    "source_files": [
+      "ozarks-boats/starter-catalog.json",
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://adventureboatrentals.com/",
+      "https://adventureboatrentals.com/faq/",
+      "https://funlake.com/water-sports/boat-rentals?rec=1913"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon"
+    ],
+    "rates_summary": "Homepage (Dec 15, 2026): Day Rental from $560; Captain + Boat Rental (dockside) from $1,050. Prior tiers (Sep 5, 2026: one-day tritoon $495/4hr, $595/6hr, $695/8hr; multi-day from $1,350; captained from $900) could not be re-verified: that rate page now returns 404.",
+    "published_rates": true,
+    "rates_as_of": "2026-12-15",
+    "rates_source": "https://adventureboatrentals.com/",
+    "deposit": "$650 security deposit hold (credit/debit) day of rental",
+    "fuel_policy": "Full tank out; renter pays to top off on return",
+    "insurance_waiver": "unknown",
+    "age_license": "Renter must be 25+ with valid driver’s license; ages 21–24 allowed only with a designated sole operator who is 25+ (FAQ). Boating safety card required for operators born on/after Jan 1, 1984. Daylight-hours operation only (insurance).",
+    "cancellation": "4/6/8hr: ≥48 hours for refund minus 9%; multi-day: ≥5 days minus 9%",
+    "included": "USCG safety gear implied; coolers/float saddles/lily pads/tubes available as add-ons",
+    "season_hours": "FunLake listing: Memorial Day–Labor Day 8 am–6:30 pm; by appt March, April & Oct",
+    "how_to_book": "Online booking on official site; phone (573) 964-1999",
+    "operating_status": "Operating (official site live; 2026 season messaging; online booking)",
+    "area_of_lake": "Main channel / Birdsong Hollow Cove area; Adventure 3 Marina ~3 MM; Raven Marina",
+    "capacity": "12 passengers maximum (Missouri law limit, FAQ)",
+    "verification_status": "updated",
+    "verification_note": "Homepage now shows Day Rental from $560 and Captain + Boat from $1,050 (record had $495/$595/$695 tritoon one-day and captained from $900); the one-day rate subpage now returns 404 so the old per-hour tiers were not re-verified. FAQ re-matched $650 deposit, 48h/5-day cancellation and 12-passenger cap; added the 25+ age rule. FunLake hours (third-party) not re-verified on the official site."
+  },
+  {
+    "id": "aqua-toys-rentals",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Aqua Toys Rentals",
+    "source_url": "https://aquatoysrentals.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "20.5",
+      "arm": null,
+      "road": "5645 Slope Lane",
+      "town": "Osage Beach",
+      "detail": "20.5 mile marker on the Main Channel (homepage); near Grand Glaize Bridge / Party Cove"
+    },
+    "address": "5645 Slope Lane, Osage Beach, MO 65065 (official homepage)",
+    "phone": "(573) 348-1144",
+    "website": "https://aquatoysrentals.com/",
+    "email": null,
+    "hours": "Open 7 days a week, 8:00 a.m.–7:00 p.m. (homepage, 2026 season messaging)",
+    "price_range": null,
+    "status": "Operating (official site; family-owned 34+ years; 2026 season CTA)",
+    "bookability": "Online Book Now; phone (573) 348-1144",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "jet ski/PWC"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://aquatoysrentals.com/",
+      "https://aquatoysrentals.com/rental-prices/",
+      "https://aquatoysrentals.com/rentals/waverunners/",
+      "https://aquatoysrentals.com/requirements/"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "jet ski/PWC"
+    ],
+    "rates_summary": "24' pontoon 4hr $275 / 8hr $450 (Sat/hol $300/$500); 28' 4hr $325 / 8hr $550 (Sat/hol $350/$600); 32' 4hr $325 / 8hr $565 (Sat/hol 8hr $615). WR Sunrise $199 gas incl.; 2hr $185 + tax, gas included.",
+    "published_rates": true,
+    "rates_as_of": "2026-12-15",
+    "rates_source": "https://aquatoysrentals.com/rental-prices/",
+    "deposit": "$300 security deposit (pontoon requirements & WR pages)",
+    "fuel_policy": "Pontoon full tank out; must return full. WR: gas included on rental-prices/waverunners pages.",
+    "insurance_waiver": "Tubes/kneeboards/skis/aqua pads only with pontoon rentals due to insurance",
+    "age_license": "18+ to sign contract; 21+ to drive pontoon (insurance); boater safety ID if born on/after Jan 1, 1984; valid DL + boater license for WR drivers",
+    "cancellation": "Cancel at least 48 hours before reservation or be charged the entire rental; changes/cancellations by phone only (not text/voicemail). Weather: if cancelled before leaving the dock you are not charged (requirements page).",
+    "included": "24/28/32 ft tritoons; Yamaha WaveRunners; watersport add-ons with pontoons",
+    "season_hours": "Open 7 days a week, 8:00 a.m.–7:00 p.m. (homepage, 2026 season messaging)",
+    "how_to_book": "Online Book Now; phone (573) 348-1144",
+    "operating_status": "Operating (official site; family-owned 34+ years; 2026 season CTA)",
+    "area_of_lake": "20.5 MM near Grand Glaize Bridge / Party Cove",
+    "capacity": "Pontoon max 12 passengers (46 USC; requirements page)",
+    "verification_status": "updated",
+    "verification_note": "All published rates, $300 deposit and 20.5 MM re-matched. Added hours (homepage: open 7 days 8am–7pm), cancellation (48h, phone only) and 12-passenger pontoon cap from official pages."
+  },
+  {
+    "id": "aquatic-cowboy",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Aquatic Cowboy",
+    "source_url": "https://aquaticcowboy.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "401 Camp Bagnell",
+      "town": "Eldon",
+      "detail": "Dam-to-dam service; dock/private pickup (official FAQ)"
+    },
+    "address": "401 Camp Bagnell, Eldon, MO 65026",
+    "phone": "(314) 330-3794",
+    "website": "https://aquaticcowboy.com/",
+    "email": null,
+    "hours": "Fri/Sat/holiday 8hr min; mid-week flexible",
+    "price_range": null,
+    "status": "Operating",
+    "bookability": "Call/text Booker",
+    "tags": [
+      "party boat",
+      "water shuttle"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://aquaticcowboy.com/services/party-boat-charters/",
+      "https://aquaticcowboy.com/contact-us/"
+    ],
+    "craft_types": "party boat; water shuttle",
+    "published_rates": false,
+    "age_license": "Captain-driven; alcohol 21+",
+    "cancellation": "Full ≥30d; 50% 15–29d; none within 14d",
+    "included": "Boat, captain, fuel, ice, mat/saddles, pickup coordination",
+    "capacity": "13",
+    "season_hours": "Fri/Sat/holiday 8hr min; mid-week flexible",
+    "how_to_book": "Call/text Booker",
+    "operating_status": "Operating",
+    "verification_status": "updated",
+    "verification_note": "Location corrected: official contact page gives 401 Camp Bagnell, Eldon, MO 65026 (record had road = \"MO 65026\"). Capacity 13, 8-hour Fri/Sat/holiday minimum and cancellation tiers (30d full / 15–29d 50% / none inside 14d) re-matched. No prices published (pricing depends on length/group)."
+  },
+  {
+    "id": "big-foot-boat-rentals",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Big Foot Boat Rentals",
+    "source_url": "https://www.bigfootboatrentals.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "8",
+      "arm": null,
+      "road": "677 Outer Dr",
+      "town": "Lake Ozark",
+      "detail": "Alhonna Resort dock; Horseshoe Bend / HH (FunLake historically ~8 MM); unknown on official pages (Alhonna / Horseshoe Bend; FunLake Alhonna listing historically MM 8)"
+    },
+    "address": "677 Outer Dr, Lake Ozark, MO 65049",
+    "phone": "(417) 671-1061",
+    "website": "https://www.bigfootboatrentals.com/",
+    "email": null,
+    "hours": "Mon–Sun 7am–8pm; May 20–September 10 season band on Lake Ozark page footer",
+    "price_range": null,
+    "status": "Operating (official site live; Alhonna Resort partnership page)",
+    "bookability": "Official site / phone (417) 671-1061; dock pickup at Alhonna or delivery for a fee; Alhonna Resort partners to Big Foot",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "jet ski/PWC",
+      "fishing",
+      "other"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.bigfootboatrentals.com/",
+      "https://www.bigfootboatrentals.com/lake-ozark-rentals",
+      "https://thealhonnaresort.com/activities/"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "jet ski/PWC",
+      "fishing",
+      "other"
+    ],
+    "rates_summary": "No static craft dollar table on official Big Foot pages fetched. Call/site for pricing. Third-party aggregator tables not used.",
+    "published_rates": false,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://www.bigfootboatrentals.com/lake-ozark-rentals",
+    "deposit": "unknown",
+    "fuel_policy": "unknown on official pages",
+    "insurance_waiver": "unknown",
+    "age_license": "unknown on official pages fetched",
+    "cancellation": "unknown",
+    "included": "Boat, life vests, safety gear; tubes/skis/knee boards/lily pads advertised; USCG captains via Bearded Boat Captain partner",
+    "season_hours": "Mon–Sun 7am–8pm; May 20–September 10 season band on Lake Ozark page footer",
+    "how_to_book": "Official site / phone (417) 671-1061; dock pickup at Alhonna or delivery for a fee; Alhonna Resort partners to Big Foot",
+    "operating_status": "Operating (official site live; Alhonna Resort partnership page)",
+    "area_of_lake": "Alhonna Resort dock; Horseshoe Bend / HH (FunLake historically ~8 MM)",
+    "verification_status": "confirmed",
+    "verification_note": "Season May 20–Sep 10 daily, 7am–8pm hours, address 677 Outer Dr and phone re-matched on official pages. No dollar rates published (still)."
+  },
+  {
+    "id": "big-thunder-boat-rentals",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Big Thunder Boat Rentals",
+    "source_url": "https://www.bigthunderboatrentals.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "1 MM and 3 MM (GDG 2026 p.90)",
+      "arm": null,
+      "road": "500 Yacht Club Landing Drive (1 MM) — GDG 2026 p.90 / official marina listings",
+      "town": "Lake Ozark",
+      "detail": "Two docks: Ozark Yacht Club (Osage arm, minutes from main channel) and Glencove Marina (near Bagnell Dam strip). MM 1 and 3 per GDG 2026 p.90, not stated on official site."
+    },
+    "address": "Ozark Yacht Club, 500 Yacht Club Landing Dr., Lake Ozark, MO 65049 (Osage arm); Glencove Marina, 233 Glencove Blvd., Lake Ozark, MO 65049",
+    "phone": "(573) 692-8005 (GDG rental ad / Iconic booking line also uses this number — charter vs self-drive share line)",
+    "website": "https://www.bigthunderboatrentals.com/",
+    "email": null,
+    "hours": "Standard rental times: half-day 9:00 AM–1:00 PM or 2:00 PM–6:00 PM; full-day 9:00 AM–5:00 PM; extended hours may be available (FAQ). Season dates not stated on page.",
+    "price_range": null,
+    "status": "Operating (dedicated rental site live; GDG 2026 p.90 advertiser; also dealer Big Thunder Marine)",
+    "bookability": "Online Book Now on bigthunderboatrentals.com; GDG QR / call (573) 692-8005",
+    "tags": [
+      "tritoon"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.bigthunderboatrentals.com/",
+      "https://bigthundermarine.com/boat-rentals/",
+      "/workspace/ozarks-boats/gaps/gdg-2026-boat-ads.md"
+    ],
+    "craft_types": [
+      "tritoon"
+    ],
+    "rates_summary": "No static craft dollar table on official rental site; Book Now widget. Fleet: Viaggio Lago X 24' tritoon (12 identical boats, up to 12 guests). Full tank included. GDG ad has no dollars.",
+    "published_rates": false,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://www.bigthunderboatrentals.com/",
+    "deposit": "unknown",
+    "fuel_policy": "Boat leaves dock with full tank; refill on return or buy the fuel inclusion package",
+    "insurance_waiver": "unknown",
+    "age_license": "unknown on fetched rental homepage",
+    "cancellation": "Cancel 48+ hours before rental: full refund; within 48 hours: non-refundable; weather-related cancellations rescheduled at no charge (FAQ)",
+    "included": "Life jackets for all passengers and a hands-on safety briefing; add-ons (tubes, water skis, wakeboards, lily pads, water saddles, ice coolers) cost extra",
+    "season_hours": "Standard rental times: half-day 9:00 AM–1:00 PM or 2:00 PM–6:00 PM; full-day 9:00 AM–5:00 PM; extended hours may be available (FAQ). Season dates not stated on page.",
+    "how_to_book": "Online Book Now on bigthunderboatrentals.com; GDG QR / call (573) 692-8005",
+    "operating_status": "Operating (dedicated rental site live; GDG 2026 p.90 advertiser; also dealer Big Thunder Marine)",
+    "area_of_lake": "Glencove Marina ~3 MM; Ozark Yacht Club ~1 MM (Jennings Branch Cove)",
+    "capacity": "12 passengers per Viaggio Lago X 24’ tritoon (12 identical boats)",
+    "verification_status": "updated",
+    "verification_note": "Added from official FAQ: rental times, 48h cancellation, 12-guest cap, fuel and inclusions. Two docks named: Ozark Yacht Club (500 Yacht Club Landing Dr, Osage arm) and Glencove Marina (233 Glencove Blvd). Mile markers (1 and 3) come from GDG 2026 and are not on the official site. A promo code on the page was not recorded. Dollar rates still not published (Book Now widget)."
+  },
+  {
+    "id": "boat-goat",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Boat Goat Captain Service",
+    "source_url": "https://www.boatgoatcaptain.com/rates",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Lake of the Ozarks",
+      "detail": null
+    },
+    "address": null,
+    "phone": "(417) 372-0075",
+    "website": "https://www.boatgoatcaptain.com/rates",
+    "email": "BoatGoatJW@gmail.com",
+    "hours": "Fri–Sat peak 6–8hr min; Sun–Thu 4hr min",
+    "price_range": "$60/$75/$100 per hr by boat type; 6hr $1140 / 8hr $1290; 4hr $725 / 6hr $1100 / 8hr $1240",
+    "status": "Operating",
+    "bookability": "Phone/email",
+    "tags": [
+      "captain service",
+      "party boat"
+    ],
+    "notes": "Site states rates are typical among partnered captains and may vary",
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://www.boatgoatcaptain.com/rates"
+    ],
+    "craft_types": "captain service; party boat",
+    "rates_summary": "2027 rates (official /rates page): captain only $60/hr on rental boats, $75/hr on privately owned boats up to 40 ft, $100/hr over 40 ft. Captain + boat + fuel packages: Fri–Sat in season (Memorial Day–Labor Day, 6 or 8 hr only) 6 hr $1,170 / 8 hr $1,340; Sun–Thu and off-season 4 hr $775 / 5 hr $950 / 6 hr $1,130 / 8 hr $1,240. Boat-only (captain and fuel not included): tritoons 4 hr $450–$500, 6 hr $550–$650, 8 hr $650–$750; cruisers/yachts by quote.",
+    "published_rates": true,
+    "age_license": "Captain-driven",
+    "cancellation": "Deposit $100 + booking fee $35 = $135 at booking; no further cancellation terms found on the rates page",
+    "included": "Packages: captain + boat + fuel (two payments)",
+    "capacity": "13 passengers maximum per boat",
+    "season_hours": "Fri–Sat in season (Memorial Day–Labor Day): 6 or 8 hr only; Sun–Thu and off-season 4 hr minimum; most charters end by 6 PM",
+    "how_to_book": "Phone/email",
+    "operating_status": "Operating",
+    "rates_as_of": "2026-12-15",
+    "rates_source": "https://www.boatgoatcaptain.com/rates",
+    "deposit": "$100 captain deposit (applied to charter cost) + $35 non-refundable booking fee; boat rental companies typically require a separate vessel deposit",
+    "verification_status": "updated",
+    "verification_note": "Rates page now titled 2027: captain rates $60/$75/$100 per hour; package prices changed (record had 6hr $1140/8hr $1290 and 4hr $725/6hr $1100/8hr $1240); booking fee now $35 (record said $25); 13-passenger cap re-matched. Location still not published beyond \"Lake of the Ozarks\" (incomplete)."
+  },
+  {
+    "id": "bombay-boat-rental",
+    "category": "boats",
+    "record_type": "service",
+    "name": "BomBay Boat Rental Company",
+    "source_url": "https://www.bombayboatrental.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "3 MM / 7 MM / 12 MM / 18 MM (official location list)",
+      "arm": null,
+      "road": "Primary contact locations include 315 Four Seasons Drive",
+      "town": "Lake Ozark",
+      "detail": "Multi-location: Village Marina 3MM; Camden on the Lake 7MM; Lodge of Four Seasons 12MM; Dog Days 18MM | GDG 2026: Village Marina 3 MM; Camden on the Lake 7 MM; Lodge of Four Seasons 13 MM; Dog Days 19 MM"
+    },
+    "address": "Docks: Village Marina, 107 Village Marina Road Suite 1, Eldon (3 MM); Camden on the Lake, 2359 Bittersweet Road, Lake Ozark (7 MM); Lodge of Four Seasons, 315 Four Seasons Drive, Lake Ozark (12 MM); Dog Days Bar & Grill, 1232 Jeffries Road, Osage Beach (18 MM)",
+    "phone": "(573) 723-3502",
+    "website": "https://www.bombayboatrental.com/",
+    "email": null,
+    "hours": "Spring and fall 9 AM–4 PM; Memorial Day–Labor Day 8 AM–6 PM at every dock. Lodge of Four Seasons opens first (about March) and closes last (about October); Village Marina and Dog Days run about Memorial Day–Labor Day. Dates depend on weather; call to confirm.",
+    "price_range": null,
+    "status": "Operating (official multi-location site; Lodge of Four Seasons partnership page live)",
+    "bookability": "Phone 573-723-3502; rate-sheet form; Lodge of Four Seasons marina page also lists BomBay",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "ski/wake",
+      "jet ski/PWC"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.bombayboatrental.com/",
+      "https://4seasonsresort.com/marina/"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "ski/wake",
+      "jet ski/PWC"
+    ],
+    "rates_summary": "Starting prices (homepage \"The 2026 rates\", Dec 15, 2026): Yamaha VX WaveRunner (2 seats) $99 / 1 hr; Sylvan Mirage tritoon (12 seats) $470 / 2 hr; X-Series tritoon (12) $499 / 2 hr; Cobalt CS23 (12) $750 / 4 hr; Cobalt R3 (12) $1,200 / 24 hr; Cobalt R4 (12) $1,299 / 24 hr. Hourly/daily/multi-day table is in an interactive widget (not captured). Senior, military, preferred-customer and volume discounts advertised.",
+    "published_rates": true,
+    "rates_as_of": "2026-12-15",
+    "rates_source": "https://www.bombayboatrental.com/",
+    "deposit": "Per rental choose daily protection plan or refundable deposit: tritoons and Cobalt ski boats $65/day (covers up to $2,000 damage) or $2,000 deposit; WaveRunners $35/day (covers up to $750) or $750 deposit. Goofy Goose dock: deposits $1,000 boats / $500 WaveRunners. Deposits return to card in about 7–10 days.",
+    "fuel_policy": "unknown",
+    "insurance_waiver": "unknown",
+    "age_license": "Renters and drivers must be 21+ (insurance). Bring Missouri boater ID card and driver’s license; temporary 7-day certificate $9.00 available at the dock.",
+    "cancellation": "unknown",
+    "included": "Skis & tubes available; delivery offered; captain service via Lodge marina partnership",
+    "season_hours": "Spring and fall 9 AM–4 PM; Memorial Day–Labor Day 8 AM–6 PM at every dock. Lodge of Four Seasons opens first (about March) and closes last (about October); Village Marina and Dog Days run about Memorial Day–Labor Day. Dates depend on weather; call to confirm.",
+    "how_to_book": "Call (573) 723-3502 or send an online booking request (a request does not reserve; BomBay confirms by phone/email). Boat delivery with 2 days’ notice.",
+    "operating_status": "Operating (official multi-location site; Lodge of Four Seasons partnership page live)",
+    "area_of_lake": "Multi-location: Village Marina 3MM; Camden on the Lake 7MM; Lodge of Four Seasons 12MM; Dog Days 18MM | GDG 2026: Village Marina 3 MM; Camden on the Lake 7 MM; Lodge of Four Seasons 13 MM; Dog Days 19 MM",
+    "capacity": "Tritoons and Cobalt ski boats 12 seats; WaveRunners 2 seats; fleet 72 tritoons, 18 Cobalt ski boats, 46 WaveRunners at 5 pickup docks",
+    "verification_status": "updated",
+    "verification_note": "Homepage now publishes starting rates, hours, protection-plan/deposit terms and the 21+ rule (record said rates form-gated; hours, deposit, age unknown). Full rate table is in an interactive widget so only starting prices recorded. Homepage also lists a \"Goofy Goose dock\" and goofygooseboatrental.com now redirects here. Camden on the Lake dock (7 MM) is 2359 Bittersweet Rd, the same address as Lake of the Ozarks Water Taxi."
+  },
+  {
+    "id": "captain-bobs",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Captain Bob's Boat Rentals & Charters",
+    "source_url": "https://www.lakeozarkboatrental.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "19",
+      "arm": null,
+      "road": "1233 Jeffries Road",
+      "town": "Osage Beach",
+      "detail": "Across from Dog Days; ~19 MM mentioned for Boat House lodging; unknown (office landside; delivery/dockside pickup advertised)"
+    },
+    "address": "1233 Jeffries Road, Osage Beach, MO 65065",
+    "phone": "(573) 365-7000",
+    "website": "https://www.lakeozarkboatrental.com/",
+    "email": null,
+    "hours": "7 days 9:00am–6:00pm; call anytime for reservations",
+    "price_range": null,
+    "status": "Operating (official site; 2026 booking CTA; Labor Day messaging)",
+    "bookability": "Online form / phone; dockside delivery advertised",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "ski/wake"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.lakeozarkboatrental.com/",
+      "https://www.lakeozarkboatrental.com/rentals"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "ski/wake"
+    ],
+    "rates_summary": "Rentals starting at $425 (2, 4, 6 and 8-hour options; fuel, taxes and fees included); water toys starting at $35 (homepage, Dec 15, 2026). Prior: 27’ tritoon half day $425 / 4 hours (Sep 5, 2026; subpage now 404).",
+    "published_rates": true,
+    "rates_as_of": "2026-12-15",
+    "rates_source": "https://www.lakeozarkboatrental.com/",
+    "deposit": "unknown",
+    "fuel_policy": "Fuel, taxes and fees included (homepage fall specials)",
+    "insurance_waiver": "unknown",
+    "age_license": "unknown",
+    "cancellation": "unknown",
+    "included": "Life jackets, safety equipment, walkthrough; tubes/skis/wakeboards/Maui mats add-ons",
+    "season_hours": "7 days 9:00am–6:00pm; call anytime for reservations",
+    "how_to_book": "Online form / phone; dockside delivery advertised",
+    "operating_status": "Operating (official site; 2026 booking CTA; Labor Day messaging)",
+    "area_of_lake": "Across from Dog Days; ~19 MM mentioned for Boat House lodging",
+    "verification_status": "updated",
+    "verification_note": "Homepage re-matched address, phone, 9am–6pm hours, starting $425 and water toys from $35. Added: 2/4/6/8-hour options and \"fuel, taxes and fees included\". The /rentals subpage in the record now returns 404, so the detailed 27’ tritoon half-day wording was not re-verified."
+  },
+  {
+    "id": "captain-bobs-captained",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Captain Bob's — Captained Charters",
+    "source_url": "https://lakeozarkboatrental.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Osage Beach",
+      "detail": null
+    },
+    "address": null,
+    "phone": "(573) 365-7000",
+    "website": "https://lakeozarkboatrental.com/",
+    "email": null,
+    "hours": null,
+    "price_range": null,
+    "status": "Operating (ask for captained)",
+    "bookability": "Phone; ask for captained",
+    "tags": [
+      "party boat"
+    ],
+    "notes": "Self-drive in starter-catalog; captained product only here",
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://lakeozarkboatrental.com/"
+    ],
+    "craft_types": "party boat",
+    "published_rates": false,
+    "age_license": "Captain-driven when selected",
+    "included": "Licensed captain when captained option booked",
+    "capacity": "up to 12 (event boats)",
+    "how_to_book": "Phone; ask for captained",
+    "operating_status": "Operating (ask for captained)",
+    "verification_status": "confirmed",
+    "verification_note": "Homepage states \"Captain available for your lake day\"; same address/phone as the Captain Bob’s rental record. No captained-specific prices or location published. Location remains incomplete (Osage Beach only)."
+  },
+  {
+    "id": "captain-lake-ozark",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Captain Lake Ozark",
+    "source_url": "https://www.captainlakeozark.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Lake of the Ozarks",
+      "detail": null
+    },
+    "address": null,
+    "phone": "(573) 584-1845",
+    "website": "https://www.captainlakeozark.com/",
+    "email": "captainlakeozark@gmail.com",
+    "hours": null,
+    "price_range": "$1050 ($175/hr); $1280 ($160/hr); $700 ($175/hr); $2000 fuel not included",
+    "status": "Operating",
+    "bookability": "Phone/email",
+    "tags": [
+      "party boat",
+      "yacht charter"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://www.captainlakeozark.com/"
+    ],
+    "craft_types": "party boat; yacht charter",
+    "rates_summary": "$1050 ($175/hr); $1280 ($160/hr); $700 ($175/hr); $2000 fuel not included",
+    "published_rates": true,
+    "age_license": "Captain-driven",
+    "included": "Captain; fuel on party boat packages; toys/coolers/stereo",
+    "how_to_book": "Phone/email",
+    "operating_status": "Operating",
+    "verification_status": "confirmed",
+    "verification_note": "Rates ($700 4hr Sun–Thu; $1,050 6hr and $1,280 8hr Fri/Sat/holiday), phone and dockside pickup re-matched. Location still not published beyond \"Lake of the Ozarks\" (incomplete)."
+  },
+  {
+    "id": "captain-tom",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Captain Tom Charters",
+    "source_url": "http://capttomcharters.com",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "3",
+      "arm": null,
+      "road": null,
+      "town": "Lake of the Ozarks",
+      "detail": "3 MM cited in photo caption"
+    },
+    "address": null,
+    "phone": "(573) 723-0244; Amanda (573) 723-0190",
+    "website": "http://capttomcharters.com",
+    "email": "tom@CaptTomCharters.com",
+    "hours": null,
+    "price_range": null,
+    "status": "Operating",
+    "bookability": "Email/phone",
+    "tags": [
+      "yacht charter"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "http://capttomcharters.com"
+    ],
+    "craft_types": "yacht charter",
+    "published_rates": false,
+    "age_license": "Captain-driven",
+    "included": "Captained outings",
+    "capacity": "LUCY 28ft Sea Ray",
+    "how_to_book": "Email/phone",
+    "operating_status": "Operating",
+    "verification_status": "confirmed",
+    "verification_note": "Site live (© 2026); phones (573) 723-0244 and Amanda (573) 723-0190 re-matched; \"Sunset from the 3MM\". Page is minimal: no prices, address or arm published. Location remains incomplete."
+  },
+  {
+    "id": "celebration",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Celebration Cruises",
+    "source_url": "https://cruiselakeoftheozarks.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1009 Bagnell Dam Blvd",
+      "town": "Lake Ozark",
+      "detail": null
+    },
+    "address": "1009 Bagnell Dam Blvd, Lake Ozark, MO 65049 (header also 1006 — conflict)",
+    "phone": "(573) 480-3212",
+    "website": "https://cruiselakeoftheozarks.com/",
+    "email": "celebrationcruisesjsh@gmail.com",
+    "hours": "Office Tue–Sun 9–5",
+    "price_range": "same $40/$20 structure as Tropic Island; lunch/dinner packages published; $60/person 21+; $2,300; food from $27/person",
+    "status": "Operating",
+    "bookability": "Online/phone/email",
+    "tags": [
+      "yacht cruise",
+      "water shuttle",
+      "private charter"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://cruiselakeoftheozarks.com/events/",
+      "https://cruiselakeoftheozarks.com/contact/"
+    ],
+    "craft_types": "yacht cruise; water shuttle; private charter",
+    "rates_summary": "same $40/$20 structure as Tropic Island; lunch/dinner packages published; $60/person 21+; $2,300; food from $27/person",
+    "published_rates": true,
+    "age_license": "Bar Hopper/NYE 21+",
+    "cancellation": "Public non-refundable",
+    "included": "Captained yacht; bar; climate control; Lake Hopper bathroom",
+    "capacity": "130 mixers; salon 80",
+    "season_hours": "Office Tue–Sun 9–5",
+    "how_to_book": "Online/phone/email",
+    "operating_status": "Operating",
+    "rates_kids": "Child prices published: $20.00 per child (noon narrated cruise, with $40 adult) and $35.00 per child (with $55 adult), per cruiselakeoftheozarks.com",
+    "verification_status": "confirmed",
+    "verification_note": "Rates, Tue–Sun 9–5 office hours (Mon closed) and phone re-matched. Address conflict persists on the official site: homepage shows 1006 Bagnell Dam Blvd, contact page shows 1009. For the Boats vs Weddings conflict I used the official contact page (cruiselakeoftheozarks.com/contact/): 1009. The $60/person, $2,300 and $27 figures in the old record were not re-seen on the pages fetched."
+  },
+  {
+    "id": "cove-charters",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Cove Charters",
+    "source_url": "https://www.covecharters.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Lake of the Ozarks (Osage Beach / Lake Ozark / Sunrise Beach / Rocky Mount)",
+      "detail": null
+    },
+    "address": null,
+    "phone": "(816) 641-5800",
+    "website": "https://www.covecharters.com/",
+    "email": "info@covecharters.com",
+    "hours": null,
+    "price_range": "Shown in live booking planner; static HTML 2026-09-12 had no dollar table. FAQ: estimate may add weekday discount, holiday/event surcharge, cleaning, tax, fuel deposit. Request is not payment.",
+    "status": "Operating",
+    "bookability": "Site request/planner; (816) 641-5800; info@covecharters.com",
+    "tags": [
+      "yacht charter"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://www.covecharters.com/",
+      "https://covecharters.com/our-boats/",
+      "https://covecharters.com/listing/hose-monkey/"
+    ],
+    "craft_types": "yacht charter",
+    "rates_summary": "Shown in live booking planner; static HTML 2026-09-12 had no dollar table. FAQ: estimate may add weekday discount, holiday/event surcharge, cleaning, tax, fuel deposit. Request is not payment.",
+    "published_rates": false,
+    "age_license": "Captain-driven",
+    "included": "Approved captain (guest-selected from boat list); yacht amenities marketed per vessel",
+    "capacity": "6 or 13 guests by boat (official cards)",
+    "how_to_book": "Site request/planner; (816) 641-5800; info@covecharters.com",
+    "operating_status": "Operating",
+    "verification_status": "confirmed",
+    "verification_note": "Fleet pages and 816-641-5800 re-matched; 6–13 guests by boat; prices only in the live booking planner (not captured). Pickup areas named (Osage Beach, Lake Ozark, Sunrise Beach, Rocky Mount; private docks, marinas). No home MM/arm published (incomplete location)."
+  },
+  {
+    "id": "dirty-duck-boat-rentals",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Dirty Duck Boat Rentals",
+    "source_url": "https://www.dirtyduckboatrental.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "19",
+      "arm": null,
+      "road": "4905 Robins Circle",
+      "town": "Osage Beach",
+      "detail": "19 mile marker; near Grand Glaize Bridge; 19 MM"
+    },
+    "address": "4905 Robins Circle, Osage Beach, MO 65065",
+    "phone": "(573) 302-7299",
+    "website": "https://www.dirtyduckboatrental.com/",
+    "email": null,
+    "hours": "unknown",
+    "price_range": null,
+    "status": "Operating (official site copyright 1999–2025; phone reservations)",
+    "bookability": "Phone only reservations (573) 302-7299",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "jet ski/PWC"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.dirtyduckboatrental.com/",
+      "https://www.dirtyduckboatrental.com/pontoon_rentals",
+      "https://www.dirtyduckboatrental.com/waverunner_rentals",
+      "https://www.dirtyduckboatrental.com/cancellations"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "jet ski/PWC"
+    ],
+    "rates_summary": "Pontoon/tritoon Early Bird 4hr $290–$425 / Late Bird 4hr $375–$520 / 8hr $425–$680 by size/HP; WR 2hr $140 / 4hr $260. Call for off-season & holiday rates.",
+    "published_rates": true,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://www.dirtyduckboatrental.com/pontoon_rentals",
+    "deposit": "$500 security deposit any watercraft; $1000 overnight/multi-day",
+    "fuel_policy": "10¢/gal discount when renting (must mention homepage ad); other fuel policy unknown",
+    "insurance_waiver": "Bareboat/demise charter noted; USCG pamphlet linked",
+    "age_license": "Must be 21 with valid DL and major credit card; boaters certification if born after Jan 1, 1984",
+    "cancellation": "Phone only; cancel ≥48h before scheduled day/time or 50% fee (waived if re-rented that day); weather cancel mutual agreement; no early-return refunds",
+    "included": "Life vests & anchors (tritoon terms); radios on boats (not guaranteed); independent drivers available separately",
+    "season_hours": "unknown",
+    "how_to_book": "Phone only reservations (573) 302-7299",
+    "operating_status": "Operating (official site copyright 1999–2025; phone reservations)",
+    "area_of_lake": "19 mile marker; near Grand Glaize Bridge",
+    "verification_status": "confirmed",
+    "verification_note": "All pontoon/tritoon/WaveRunner rates, $500/$1,000 deposits, phone-only reservations and MM 19 re-matched. Site footer still reads copyright 1999–2025. Hours still not published."
+  },
+  {
+    "id": "franky-and-louies-boat-rentals",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Franky & Louie's Boat Rentals",
+    "source_url": "https://www.frankyandlouies.com/boat-rentals",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "10",
+      "arm": null,
+      "road": "1028 Deer Valley Rd",
+      "town": "Sunrise Beach",
+      "detail": "Sunrise Beach (Deer Valley Rd); 10 MM / Lynch Hollow Cove (FunLake discovery listing — confirm with operator)"
+    },
+    "address": "1028 Deer Valley Rd, Sunrise Beach, MO 65079",
+    "phone": "(573) 374-5750 (official boat-rentals page footer)",
+    "website": "https://www.frankyandlouies.com/boat-rentals",
+    "email": null,
+    "hours": "FunLake listing: March–October; Sun–Fri 10 am–5 pm, Sat 9:30 am–5 pm (confirm; not on official boat-rentals page)",
+    "price_range": null,
+    "status": "Operating (official boat-rentals page advertises new tritoons)",
+    "bookability": "Phone / call for rates: (573) 374-5750 (official)",
+    "tags": [
+      "pontoon",
+      "tritoon"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.frankyandlouies.com/boat-rentals",
+      "https://funlake.com/on-the-water?rec=1699"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon"
+    ],
+    "rates_summary": "Call for weekly rental rates and availability; no dollar table published (reconfirmed firm-up 2026-09-05).",
+    "published_rates": false,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://www.frankyandlouies.com/boat-rentals",
+    "deposit": "unknown",
+    "fuel_policy": "unknown",
+    "insurance_waiver": "unknown",
+    "age_license": "Must be 21 years of age or older to rent",
+    "cancellation": "unknown",
+    "included": "12 adult life jackets with new 25ft Tritoon 150HP boats",
+    "season_hours": "FunLake listing: March–October; Sun–Fri 10 am–5 pm, Sat 9:30 am–5 pm (confirm; not on official boat-rentals page)",
+    "how_to_book": "Phone / call for rates: (573) 374-5750 (official)",
+    "operating_status": "Operating (official boat-rentals page advertises new tritoons)",
+    "area_of_lake": "Sunrise Beach (Deer Valley Rd)",
+    "capacity": "New 25 ft tritoons (150HP) with 12 adult life jackets (official page)",
+    "verification_status": "updated",
+    "verification_note": "Phone set to the official (573) 374-5750; the LOZlocal number (573) 207-0811 is not on the official site. Official page: new 25 ft tritoons with 150HP and 12 adult life jackets; renter must be 21+; call for weekly rates. Hours/season (Mar–Oct; Sun–Fri 10–5, Sat 9:30–5) and MM 10 / Lynch Hollow Cove come only from FunLake (third party), not the official page."
+  },
+  {
+    "id": "goofy-goose-boat-rental",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Goofy Goose Boat Rental",
+    "source_url": "https://goofygooseboatrental.com/",
+    "last_checked": "2026-09-05",
+    "location": {
+      "mile_marker": "7",
+      "arm": null,
+      "road": "132 Sweet William Rd",
+      "town": "Lake Ozark",
+      "detail": "Horseshoe Bend at Shady Gators (~7 MM per GDG Shady Gators ads; official address only); unknown on official homepage (GDG: located at Shady Gators; Shady Gators ads elsewhere cite 7 MM)"
+    },
+    "address": "132 Sweet William Rd, Lake Ozark, MO 65049",
+    "phone": "(573) 745-4757; reservation alt (573) 745-4759 on some fleet pages",
+    "website": "https://goofygooseboatrental.com/",
+    "email": null,
+    "hours": "Daily 8am–5pm (homepage)",
+    "price_range": null,
+    "status": "Operating (official site live; GDG 2026 p.121 advertiser)",
+    "bookability": "Phone (573) 745-4757 / (573) 745-4759; website forms on fleet pages",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "ski/wake",
+      "jet ski/PWC"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://goofygooseboatrental.com/",
+      "https://goofygooseboatrental.com/tritoons/",
+      "https://goofygooseboatrental.com/faqs/",
+      "https://goofygooseboatrental.com/about-us/",
+      "/workspace/ozarks-boats/gaps/gdg-2026-boat-ads.md"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "ski/wake",
+      "jet ski/PWC"
+    ],
+    "rates_summary": "No static craft dollar table; homepage/form: ask Goofy / request info for pricing. GDG 2026 ad rate tease is slogan-only (CHEAP) — ad-only, not catalog dollars.",
+    "published_rates": false,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://goofygooseboatrental.com/",
+    "deposit": "unknown",
+    "fuel_policy": "Full tank out; renter fills on return (FAQ)",
+    "insurance_waiver": "unknown",
+    "age_license": "18+ to rent boat or waverunner; 14+ to operate (FAQ). Missouri boater cert if born after Jan 1, 1984 (FAQ notice).",
+    "cancellation": "unknown",
+    "included": "Life jackets (12) and flotation on boats; 50-point checklist fleet; dogs allowed; tubes/skiers OK behind boats not behind WRs; delivery for rentals ≥2 days within radius (FAQ)",
+    "season_hours": "Daily 8am–5pm (homepage)",
+    "how_to_book": "Phone (573) 745-4757 / (573) 745-4759; website forms on fleet pages",
+    "operating_status": "Unclear: official domain now redirects to BomBay Boat Rental (Goofy Goose dock referenced there); original Goofy Goose details not re-confirmed",
+    "area_of_lake": "Horseshoe Bend at Shady Gators (~7 MM per GDG Shady Gators ads; official address only)",
+    "verification_status": "unconfirmed",
+    "verification_note": "goofygooseboatrental.com now redirects (HTTP 301) to bombayboatrental.com, and every page (/tritoons/, /faqs/, /about-us/) shows BomBay Boat Rental content. BomBay’s page mentions a \"Goofy Goose dock\" (deposits $1,000 boats / $500 WaveRunners), but the record’s phone (573) 745-4757, address 132 Sweet William Rd and hours (8am–5pm) are not on any official page. Kept; see the BomBay record. last_checked left at the old date."
+  },
+  {
+    "id": "hose-monkey",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Hose Monkey Charters",
+    "source_url": "https://www.hosemonkeycharters.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1680 Autumn Lane",
+      "town": "Osage Beach",
+      "detail": null
+    },
+    "address": "Boarding: Shorty Pants Marina and Lounge, 1680 Autumn Lane, Osage Beach, Missouri 65020 (as published; arrive 30 minutes early)",
+    "phone": "(573) 286-1776",
+    "website": "https://www.hosemonkeycharters.com/",
+    "email": "hosemonkeyllc@gmail.com",
+    "hours": null,
+    "price_range": "$1988.09 / $2475.11 / $2853.89; $2096.32 / $2637.44 / $2962.12; included to 40 miles; then $12/mile",
+    "status": "Operating",
+    "bookability": "Call/text / site booking",
+    "tags": [
+      "yacht charter"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://www.hosemonkeycharters.com/"
+    ],
+    "craft_types": "yacht charter",
+    "rates_summary": "Official site (Dec 15, 2026): $250 per hour; four-hour charters starting at $1,000; sunset cruises available; optional charcuterie. Prior Sep 12, 2026 figures ($1,988.09–$2,962.12, fuel to 40 miles then $12/mile) not re-verified.",
+    "published_rates": true,
+    "age_license": "Captain-driven",
+    "included": "Boat, captain, fuel to 40 miles; Hose Monkey amenities (cabins, A/C, lily pad, saddles, coolers)",
+    "capacity": "Up to 13 guests (Cove Charters listing: 45’ Sea Ray 450 Sundancer)",
+    "how_to_book": "Call/text / site booking",
+    "operating_status": "Operating",
+    "rates_as_of": "2026-12-15",
+    "rates_source": "https://www.hosemonkeycharters.com/",
+    "verification_status": "updated",
+    "verification_note": "Official site now publishes $250/hour and four-hour charters from $1,000, boarding at Shorty Pants Marina and Lounge, 1680 Autumn Lane, Osage Beach, MO (site prints zip 65020). The record’s Sep 12 figures ($1,988–$2,962, 40 miles included then $12/mile) are not on the site now and were not re-verified. 13-guest capacity per the Cove Charters listing."
+  },
+  {
+    "id": "iconic-yacht",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Iconic Yacht Charters (Big Thunder Marine)",
+    "source_url": "https://www.iconic-yachtcharters.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": "Lake of the Ozarks",
+      "detail": "All charters depart from the operator’s marina at Lake of the Ozarks; exact location and dock instructions given on booking (FAQ). Part of the Big Thunder Marine family."
+    },
+    "address": null,
+    "phone": "(573) 692-8005",
+    "website": "https://www.iconic-yachtcharters.com/",
+    "email": "bookings@bigthundermarine.com",
+    "hours": "Peak May–September",
+    "price_range": null,
+    "status": "Operating",
+    "bookability": "Phone/email/form",
+    "tags": [
+      "yacht charter"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://www.iconic-yachtcharters.com/",
+      "https://www.iconic-yachtcharters.com/faq"
+    ],
+    "craft_types": "yacht charter",
+    "published_rates": false,
+    "age_license": "Captain-driven; life jackets required under 12",
+    "cancellation": "Weather cancellation: reschedule at no charge, or refund option if captain calls off the day (FAQ); other terms not itemized",
+    "included": "Captain/crew, fuel, ice, insurance, sound system, white-glove; BYOB food/drinks",
+    "capacity": "Aeris (42’ Jeanneau DB43) up to 10 guests; Velare (42’ Invictus TT420) up to 12; Escape (54’ Sea Ray 540 Sundancer) up to 13",
+    "season_hours": "Peak May–September",
+    "how_to_book": "Phone/email/form",
+    "operating_status": "Operating",
+    "fuel_policy": "Fuel not included; USCG-licensed captain paid directly and separately; ice and a case of water included",
+    "deposit": "Deposit required to secure booking, balance due before charter (amount not published)",
+    "verification_status": "updated",
+    "verification_note": "Capacity corrected: three yachts, 10–13 guests (Aeris 10, Velare 12, Escape 13); record said 12 per yacht. Fuel not included; captain paid separately; deposit required (amount not published). All charters depart \"from our marina at Lake of the Ozarks\"; exact dock given on booking, so location stays incomplete. Shares (573) 692-8005 with Big Thunder Boat Rentals."
+  },
+  {
+    "id": "jolly-calypso",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Jolly Charters — Pirate Ship Calypso",
+    "source_url": "https://www.jollyrogersgrubandgrog.com/the-calypso",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "4.5",
+      "arm": "Gravois Arm",
+      "road": "28443 Polk Drive",
+      "town": "Rocky Mount",
+      "detail": "Gravois Arm 4.5 MM (FunLake)"
+    },
+    "address": "28443 Polk Drive, Rocky Mount, MO 65072 (FunLake also 28449 — conflict)",
+    "phone": "(573) 392-0700",
+    "website": "https://www.jollyrogersgrubandgrog.com/the-calypso",
+    "email": "charterinfo@jollycharters.com",
+    "hours": "Treasure hunt weekends Memorial Day–Labor Day (FunLake)",
+    "price_range": "$31.50 ages 3+; $15 under 3; call for quote",
+    "status": "Closed for the 2026 season (official page banner, Dec 15, 2026); seasonal",
+    "bookability": "Online tickets / phone for private",
+    "tags": [
+      "pirate"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://www.jollyrogersgrubandgrog.com/the-calypso",
+      "https://tickets.jollycharters.com/"
+    ],
+    "craft_types": "pirate",
+    "rates_summary": "Treasure Hunt Excursion tickets: adults and children 3 or older $31.50; private charters, shuttles, fireworks/sunset cruises: call for quote",
+    "published_rates": true,
+    "age_license": "Captain-driven; under-7 PFD; minors with adult; THC prohibited",
+    "included": "Captained USCG vessel; ice water; BYOB 21+ on applicable cruises",
+    "capacity": "44 USCG; private up to 45 marketed",
+    "season_hours": "Treasure hunt weekends Memorial Day–Labor Day (FunLake)",
+    "how_to_book": "Online tickets / phone for private",
+    "operating_status": "Closed for the 2026 season (official page banner, Dec 15, 2026); seasonal",
+    "rates_kids": "Under 3 including infants $15.00 (ages 3+ pay $31.50)",
+    "verification_status": "updated",
+    "verification_note": "Official page banner: \"Closed for the 2026 Season!\" (seasonal closure, not permanent). Ticket price $31.50 (adults and children 3+) and $15 under 3, address and phone re-matched."
+  },
+  {
+    "id": "lake-breeze-resort",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Lake Breeze Resort",
+    "source_url": "https://www.lakebreezeresort.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "91 Breeze Dr",
+      "town": "Camdenton",
+      "detail": "Camdenton / Niangua corridor (near Cave Bar / bridge area per resort marketing); unknown on official boat rental pages fetched"
+    },
+    "address": "91 Breeze Dr, Camdenton, MO 65020",
+    "phone": "(573) 873-5343",
+    "website": "https://www.lakebreezeresort.com/",
+    "email": null,
+    "hours": "Office opens 9:30am daily for paperwork; rental hours begin 8:00am, return by 6:30pm unless agreed (terms page)",
+    "price_range": null,
+    "status": "Operating (official site live with published rates; GDG 2026 p.101 advertiser)",
+    "bookability": "Online Check Availability & Book on boat pages; phone (573) 873-5343; counter checkout ~30 min before rental",
+    "tags": [
+      "tritoon",
+      "pontoon",
+      "fishing",
+      "other"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.lakebreezeresort.com/",
+      "https://www.lakebreezeresort.com/tritoon-boat-rentals-lake-of-the-ozarks/",
+      "https://www.lakebreezeresort.com/fishing-boat-rentals-lake-of-the-ozarks/",
+      "https://www.lakebreezeresort.com/rental-terms-and-conditions/",
+      "https://www.lakebreezeresort.com/fun-things-to-do-rent-boats-kayaks-paddle-boards-and-more/",
+      "/workspace/ozarks-boats/gaps/gdg-2026-boat-ads.md"
+    ],
+    "craft_types": [
+      "tritoon",
+      "pontoon",
+      "fishing",
+      "other"
+    ],
+    "rates_summary": "Fishin' Barge Tritoon: 4hr $350 / 8hr $500 / all-day $700 (+ multi-day ladder to 7-day $3500). Social Barge Tritoon: 4hr $400 / 8hr $600 / all-day $750 (+ multi-day to 7-day $3850). Fishing boats (Tracker 17.5' 90HP): 4hr $250 / 8hr $375 / all-day $425 (+ multi-day to 7-day $2100). Guest stay discounts 10–15% published; fishing stay packages with promo codes.",
+    "published_rates": true,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://www.lakebreezeresort.com/tritoon-boat-rentals-lake-of-the-ozarks/",
+    "deposit": "$100 deposit at booking applied to balance (motorboat policy); lake tubes $15 damage deposit",
+    "fuel_policy": "Full tank out; renter refuels before return; gas not included; resort can refill at set price on return",
+    "insurance_waiver": "Contract signers responsible for damage; in-house repair language on tritoon FAQ",
+    "age_license": "Authorized driver 21+ with valid DL + credit card on file; boater cert if born after 1984",
+    "cancellation": "Cancellations/modifications charged 20% of total price up to deposit amount; weather cancel mutual agreement returns deposit (motorboat policy)",
+    "included": "Life vests, safety flag, anchors; ropes/fenders/maps/registration; Social Barge tow bar for tubing; Fishin' Barge fishing chairs/livewell",
+    "season_hours": "Office opens 9:30am daily for paperwork; rental hours begin 8:00am, return by 6:30pm unless agreed (terms page)",
+    "how_to_book": "Online Check Availability & Book on boat pages; phone (573) 873-5343; counter checkout ~30 min before rental",
+    "operating_status": "Operating (official site live with published rates; GDG 2026 p.101 advertiser)",
+    "area_of_lake": "Camdenton / Niangua corridor (near Cave Bar / bridge area per resort marketing)",
+    "verification_status": "confirmed",
+    "verification_note": "All published tritoon/fishing-boat rates (12 price points) and the 91 Breeze Dr address and phone re-matched on official pages. Two subpages (tritoon rates, activities) timed out, so terms/hours lines were not re-read this pass."
+  },
+  {
+    "id": "loz-state-park-marina",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Lake of the Ozarks State Park Marina",
+    "source_url": "https://lotospmarina.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "2",
+      "arm": "Grand Glaize Arm",
+      "road": "Grand Glaize / PB2: 711 Public Beach Road",
+      "town": "Osage Beach",
+      "detail": "Grand Glaize Arm ~2 MM (PB2); Public Beach 1 (PB1 Brumley); ~2 MM Grand Glaize Arm (homepage); boundary map on tritoon page"
+    },
+    "address": "Grand Glaize / PB2: 711 Public Beach Road, Osage Beach, MO 65065; PB1: 257 Public Beach Drive, Brumley, MO 65017",
+    "phone": "PB2 (573) 348-1233; PB1 (573) 302-1044",
+    "website": "https://lotospmarina.com/",
+    "email": null,
+    "hours": "PB2 Grand Glaize: peak (5/17/24–Labor Day) daily 8:00–6:00; off-season (Apr/Sep/Oct) Wed–Sun 9–5; winter (Feb/Mar/Nov) Fri–Sun 9–5; Dec/Jan closed. PB1: peak daily 8:00–5:00; off-season (Mar/Apr/Sep/Oct) Fri–Sun 9–5, Mon–Thu closed; Nov–Feb closed. (lotospmarina.com/locations; peak date range on the page still reads 5/17/24)",
+    "price_range": null,
+    "status": "Operating (Missouri State Parks concession marina; official site live)",
+    "bookability": "Phone / website",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "fishing",
+      "other"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://lotospmarina.com/",
+      "https://lotospmarina.com/locations/",
+      "https://mostateparks.com/park/lake-ozarks/boating"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "fishing",
+      "other"
+    ],
+    "rates_summary": "Craft types listed; no dollar rates on site pages. Call PB2 (573) 348-1233 or PB1 (573) 302-1044 (reconfirmed firm-up).",
+    "published_rates": false,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://lotospmarina.com/tritoon-boats/",
+    "deposit": "unknown",
+    "fuel_policy": "Fuel docks at marinas; rental fuel policy unknown",
+    "insurance_waiver": "Safety video required before renting",
+    "age_license": "unknown (USCG max 12 passengers noted)",
+    "cancellation": "unknown",
+    "included": "unknown",
+    "season_hours": "PB2 Grand Glaize: peak (5/17/24–Labor Day) daily 8:00–6:00; off-season (Apr/Sep/Oct) Wed–Sun 9–5; winter (Feb/Mar/Nov) Fri–Sun 9–5; Dec/Jan closed. PB1: peak daily 8:00–5:00; off-season (Mar/Apr/Sep/Oct) Fri–Sun 9–5, Mon–Thu closed; Nov–Feb closed. (lotospmarina.com/locations; peak date range on the page still reads 5/17/24)",
+    "how_to_book": "Phone / website",
+    "operating_status": "Operating (Missouri State Parks concession marina; official site live)",
+    "area_of_lake": "Grand Glaize Arm ~2 MM (PB2); Public Beach 1 (PB1 Brumley)",
+    "capacity": "USCG maximum 12 passengers per vessel (tritoon page)",
+    "verification_status": "updated",
+    "verification_note": "Hours corrected from the marina’s own locations page. PB2 (Grand Glaize): peak 5/17/24–Labor Day daily 8–6; Apr/Sep/Oct Wed–Sun 9–5; Feb/Mar/Nov Fri–Sun 9–5; Dec/Jan closed. PB1: peak daily 8–5; Mar/Apr/Sep/Oct Fri–Sun 9–5 (Mon–Thu closed); Nov–Feb closed. Boats vs Play conflict: Play’s hours/address/website describe the state park (mostateparks.com); the marina is a concession with its own official site lotospmarina.com, which I used. No dollar rates published."
+  },
+  {
+    "id": "loz-water-taxi",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Lake of the Ozarks Water Taxi®",
+    "source_url": "https://www.lakeozarkswatertaxi.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "Homepage Dam–16 MM + Gravois; FAQ Dam–14 MM (conflict)",
+      "arm": null,
+      "road": "2359 Bittersweet Rd",
+      "town": "Lake Ozark",
+      "detail": null
+    },
+    "address": "2359 Bittersweet Rd, Lake Ozark, MO 65049",
+    "phone": "(573) 880-8294",
+    "website": "https://www.lakeozarkswatertaxi.com/",
+    "email": null,
+    "hours": "Published Fri–Sat 11am–2am; Sun–Thu appt — CLOSED remainder of 2026",
+    "price_range": "$20/person + $20/mile (mileage divided for boat)",
+    "status": "Closed remainder of 2026 season; return May 2027",
+    "bookability": "Text/call when operating",
+    "tags": [
+      "water taxi"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://www.lakeozarkswatertaxi.com/",
+      "https://www.lakeozarkswatertaxi.com/faqs"
+    ],
+    "craft_types": "water taxi",
+    "rates_summary": "$20/person + $20/mile (mileage divided for boat)",
+    "published_rates": true,
+    "age_license": "Captain-driven",
+    "included": "Dock pickup in service area",
+    "season_hours": "Published Fri–Sat 11am–2am; Sun–Thu appt — CLOSED remainder of 2026",
+    "how_to_book": "Text/call when operating",
+    "operating_status": "Closed for off-season (homepage, Dec 15, 2026); text for 2027 quote and reservation",
+    "capacity": "Two boats have an active USCG Certificate of Inspection to carry 13 passengers (FAQ)",
+    "verification_status": "updated",
+    "verification_note": "Added capacity: two boats have a USCG Certificate of Inspection for 13 passengers (FAQ). Rates ($20/person + $20/mile, same for off-peak May/Jun/Sep and peak Jul/Aug/holiday weekends), hours and address re-matched. Homepage says \"Currently closed ... off-season\"; text for a 2027 quote. Service-area conflict persists on the official site: homepage Dam–16 MM + Gravois Arm vs FAQ Dam–14 MM. Same street address (2359 Bittersweet Rd) as BomBay’s Camden on the Lake 7 MM dock."
+  },
+  {
+    "id": "lamplighter-jet-ski",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Lamplighter Resort Sea-Doo Jet Ski Rentals",
+    "source_url": "https://www.lamplighterresort.com/jet-ski-rental",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "210 Lamplighter Drive",
+      "town": "Camdenton",
+      "detail": "Camdenton / Lamplighter Resort lakeside docks; unknown"
+    },
+    "address": "210 Lamplighter Drive, Camdenton, MO 65020",
+    "phone": "(573) 873-5150",
+    "website": "https://www.lamplighterresort.com/jet-ski-rental",
+    "email": null,
+    "hours": "7 days/week rentals; page previously noted ready by Aug 1 — confirm current season timing",
+    "price_range": null,
+    "status": "Operating (official rental page with live rates)",
+    "bookability": "Online book CTA on jet-ski page; public rentals (need not stay)",
+    "tags": [
+      "jet ski/PWC"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.lamplighterresort.com/jet-ski-rental",
+      "https://www.lamplighterresort.com/"
+    ],
+    "craft_types": [
+      "jet ski/PWC"
+    ],
+    "rates_summary": "Sea-Doo: 1hr $99; 2hr $180; 3hr $270; 4hr $350.",
+    "published_rates": true,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://www.lamplighterresort.com/jet-ski-rental",
+    "deposit": "unknown",
+    "fuel_policy": "unknown",
+    "insurance_waiver": "unknown",
+    "age_license": "Operators born after Jan 1, 1984 need Missouri Boating Safety ID or equivalent",
+    "cancellation": "unknown",
+    "included": "Basic operating instructions/safety guidelines; guided Ha Ha Tonka tours available certain days",
+    "season_hours": "7 days/week rentals; page previously noted ready by Aug 1 — confirm current season timing",
+    "how_to_book": "Online book CTA on jet-ski page; public rentals (need not stay)",
+    "operating_status": "Operating (official rental page with live rates)",
+    "area_of_lake": "Camdenton / Lamplighter Resort lakeside docks",
+    "verification_status": "confirmed",
+    "verification_note": "Sea-Doo rates ($99/1hr, $180/2hr, $270/3hr, $350/4hr), 210 Lamplighter Dr and phone re-matched; public rentals by reservation. Season timing/hours still not published."
+  },
+  {
+    "id": "loto-boat-rental",
+    "category": "boats",
+    "record_type": "service",
+    "name": "LOTO Boat Rental",
+    "source_url": "https://lotoboatrental.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "5142 Osage Beach Pkwy",
+      "town": "Osage Beach",
+      "detail": "Glaize Arm area (homepage: Dog Days to Park Place Condos, zero to 6 MM on the Glaize Arm); dockside at Inn at the Grand Glaize. FunLake (third party) lists MM 2."
+    },
+    "address": "5142 Osage Beach Pkwy, Osage Beach, MO 65065 (Inn at the Grand Glaize Hotel)",
+    "phone": "(573) 365-2628",
+    "website": "https://lotoboatrental.com/",
+    "email": null,
+    "hours": "Boat rentals 9am–5pm daily; reservations line 9am–9pm daily (homepage). FunLake lists Mar–Oct season.",
+    "price_range": null,
+    "status": "Operating (2026 season reservations open on official rate page)",
+    "bookability": "Phone / online reservation request; walk-ups welcome per FunLake listing",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "other"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://lotoboatrental.com/boat-rental-rates/",
+      "https://funlake.com/water-sports/boat-rentals?rec=536"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "other"
+    ],
+    "rates_summary": "150HP 12-pass Tritoon peak 2–8hr $231–$895; 115HP 10-pass peak $210–$735; Gilligan early-bird specials; kayak/SUP/tube/mat add-ons published.",
+    "published_rates": true,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://lotoboatrental.com/boat-rental-rates/",
+    "deposit": "Damage deposit $400 (150hp) / $300 (115hp); advance reservation fee $200 typical; down payment policies published",
+    "fuel_policy": "Gas extra; full-day packages note gas extra",
+    "insurance_waiver": "unknown",
+    "age_license": "Must be 18 to rent/drive; boaters safety if born after Jan 1, 1984",
+    "cancellation": "Published No Fault policy with overlapping 24hr/48hr/6%/3.5% texts — see gaps",
+    "included": "PFDs noted for kayak/SUP; water toys optional; driver pool available",
+    "season_hours": "Boat rentals 9am–5pm daily; reservations line 9am–9pm daily (homepage). FunLake lists Mar–Oct season (third party).",
+    "how_to_book": "Phone / online reservation request; walk-ups welcome per FunLake listing",
+    "operating_status": "Operating (2026 season reservations open on official rate page)",
+    "area_of_lake": "Inn at the Grand Glaize / Grand Glaize area",
+    "verification_status": "updated",
+    "verification_note": "Homepage hours now: boat rentals 9a–5p, reservations line 9a–9p daily (record said open 8–6, rental 9–5). Homepage still shows \"Reservations Now Open for the 2026 Season\" in December (stale). Rates page figures and $400/$300 deposits re-matched; no-fault cancellation text still differs (24h/6% on homepage, 48h on rates page). FunLake (third party) lists MM 2; the official page says Glaize Arm zero to 6 MM, so MM left blank."
+  },
+  {
+    "id": "mermaid-cove-marina",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Mermaid Cove Marina & RV Resort",
+    "source_url": "https://mermaidcovemarinarvresort.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "5.5",
+      "arm": "Gravois Arm",
+      "road": "16319 P Rd",
+      "town": "Gravois Mills",
+      "detail": "Gravois Arm 5.5 MM; protected no-wake cove off Highway P; 5.5 MM (Gravois Arm)"
+    },
+    "address": "16319 P Rd, Gravois Mills, MO 65037",
+    "phone": "(573) 372-6112; (865) 992-3091 (both shown in official site header/contact page)",
+    "website": "https://mermaidcovemarinarvresort.com/",
+    "email": null,
+    "hours": "Marina office Mon–Fri 9:00 AM–3:00 PM (homepage). Gas Dock & Sea Store (weather permitting, May–Oct): high season (Memorial Day–Labor Day) Mon–Wed 9–5, Thu 9–6, Fri 9–7, Sat 8–7, Sun 9–5; low season Fri 12–6, Sat 10–6, Sun 10–2. Tiki bar closed after Labor Day.",
+    "price_range": null,
+    "status": "Operating (official marina site advertises pontoon rentals; member/RV resort context)",
+    "bookability": "Website Reserve CTAs / phone (573) 372-6112 or (865) 992-3091",
+    "tags": [
+      "pontoon"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://mermaidcovemarinarvresort.com/",
+      "https://mermaidcovemarinarvresort.com/marina-resort/",
+      "https://mermaidcovemarinarvresort.com/off-season-boat-rentals/",
+      "https://mermaidcovemarinarvresort.com/contact/"
+    ],
+    "craft_types": [
+      "pontoon"
+    ],
+    "rates_summary": "Pontoon rentals advertised; no craft dollar table on fetched official pages. Call office to book.",
+    "published_rates": false,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://mermaidcovemarinarvresort.com/marina-resort/",
+    "deposit": "unknown",
+    "fuel_policy": "Gas dock 87 & 91 octane May–October (hours published); rental fuel policy unknown",
+    "insurance_waiver": "unknown",
+    "age_license": "unknown on pages fetched",
+    "cancellation": "unknown",
+    "included": "Pontoons marketed with Bluetooth, swim ladder, anchor; dockside pickup",
+    "season_hours": "Marina office Mon–Fri 9:00 AM–3:00 PM (homepage). Gas Dock & Sea Store (weather permitting, May–Oct): high season (Memorial Day–Labor Day) Mon–Wed 9–5, Thu 9–6, Fri 9–7, Sat 8–7, Sun 9–5; low season Fri 12–6, Sat 10–6, Sun 10–2.",
+    "how_to_book": "Website Reserve CTAs / phone (573) 372-6112 or (865) 992-3091",
+    "operating_status": "Operating (official marina site advertises pontoon rentals; member/RV resort context)",
+    "area_of_lake": "Gravois Arm 5.5 MM; protected no-wake cove off Highway P",
+    "verification_status": "updated",
+    "verification_note": "Hours conflict resolved from the official site: homepage MARINA OFFICE Mon–Fri 9–3 and Sea Store (Mon–Thu closed, Fri 12–6, Sat 10–6, Sun 10–2); the marina-resort page lists Gas Dock & Sea Store hours May–Oct (high season Mon–Wed 9–5, Thu 9–6, Fri 9–7, Sat 8–7, Sun 9–5; low season Fri 12–6, Sat 10–6, Sun 10–2). The Marinas record’s hours are the gas dock/sea store; my old Boats hours were an older office schedule. Phones (573) 372-6112 and (865) 992-3091 both appear in the official site header/contact. The off-season rental page is still 2025 text (closed as of Sep 30, reopening April). Pontoon rentals advertised; no dollar rates."
+  },
+  {
+    "id": "montego-bay-marina",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Montego Bay Marina & Resort",
+    "source_url": "https://www.montegobaymarina.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "5.5",
+      "arm": null,
+      "road": "1629 Resorts Rd",
+      "town": "Camdenton",
+      "detail": "5.5 MM at junction Little & Big Niangua (stated on older site copy / directory; confirm); 5.5 MM (historical/marketing claim — reconfirm with operator)"
+    },
+    "address": "1629 Resorts Rd, Camdenton, MO 65020",
+    "phone": "(573) 212-4099 (Call Today on rental-fees page); other 573-212 numbers may appear in markup",
+    "website": "https://www.montegobaymarina.com/",
+    "email": null,
+    "hours": "Business hours on rental-fees: roughly Sun–Thu/Mon–Thu 9 am–6 pm, Fri–Sat 9 am–7 pm (markup shows overlapping day sets — confirm)",
+    "price_range": null,
+    "status": "Operating (official site copyright 2026; family-owned since 2001 messaging)",
+    "bookability": "Online Storable portal rentals.montegobaymarina.com; contact form; pickup or delivery",
+    "tags": [
+      "pontoon",
+      "ski/wake",
+      "fishing",
+      "jet ski/PWC"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.montegobaymarina.com/",
+      "https://www.montegobaymarina.com/rental-fees",
+      "https://rentals.montegobaymarina.com/"
+    ],
+    "craft_types": [
+      "pontoon",
+      "ski/wake",
+      "fishing",
+      "jet ski/PWC"
+    ],
+    "rates_summary": "Craft $ portal-gated (Storable; $0 until slot). Deposits/fees published: delivery $75 each way; damage $200 boats/$400 WR; 10% service fee; multi-day promo codes. Call (573) 212-4099 or portal with dates.",
+    "published_rates": false,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://rentals.montegobaymarina.com/",
+    "deposit": "$200 damage deposit on boats; $400 per Wave runner (portal policies)",
+    "fuel_policy": "Competitive fuel pricing advertised; rental fuel policy unknown on static pages",
+    "insurance_waiver": "unknown",
+    "age_license": "Must be at least 25 to rent and operate any boat or waverunner; boaters safety if born after Jan 1, 1984; no boats after sunset or before sunrise",
+    "cancellation": "Cancel advance reservations ≥48 hours for refunds minus 10% (portal policies)",
+    "included": "Water toys (skis, tubes, etc.) advertised historically; confirm current",
+    "season_hours": "Business hours on rental-fees: roughly Sun–Thu/Mon–Thu 9 am–6 pm, Fri–Sat 9 am–7 pm (markup shows overlapping day sets — confirm)",
+    "how_to_book": "Online Storable portal rentals.montegobaymarina.com; contact form; pickup or delivery",
+    "operating_status": "Operating (official site copyright 2026; family-owned since 2001 messaging)",
+    "area_of_lake": "5.5 MM at junction Little & Big Niangua (stated on older site copy / directory; confirm)",
+    "verification_status": "confirmed",
+    "verification_note": "Phone (573) 212-4099, address 1629 Resorts Rd, 25+ age rule, boater-card and sunrise-to-sunset rules, $75 each-way delivery re-matched. Hours on the official page still show overlapping day sets (Mon–Thu vs Sun–Thu 9–6, Fri–Sat to 7), so hours remain unresolved. Craft prices are portal-only (rentals.montegobaymarina.com shows empty slots); $200/$400 damage deposits and the 48h/10% cancellation are portal policies not re-read. Boats vs Marinas: phone and address match; used the official site."
+  },
+  {
+    "id": "ozark-boat-rentals",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Ozark Boat Rentals",
+    "source_url": "https://www.ozarkboatrentals.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": null,
+      "town": null,
+      "detail": "No address or mile marker published on official homepage"
+    },
+    "address": null,
+    "phone": "(573) 262-8464",
+    "website": "https://www.ozarkboatrentals.com/",
+    "email": null,
+    "hours": "unknown",
+    "price_range": null,
+    "status": "Operating (official site live; GDG 2026 p.106 advertiser)",
+    "bookability": "Phone (573) 262-8464",
+    "tags": [
+      "pontoon",
+      "tritoon"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.ozarkboatrentals.com/",
+      "/workspace/ozarks-boats/gaps/gdg-2026-boat-ads.md"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon"
+    ],
+    "rates_summary": "No static dollar table; call for reservation. GDG ad low-rates claim is ad-only.",
+    "published_rates": false,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://www.ozarkboatrentals.com/",
+    "deposit": "unknown",
+    "fuel_policy": "unknown",
+    "insurance_waiver": "unknown",
+    "age_license": "Boater cert if born after Jan 1, 1984 (site NOTICE)",
+    "cancellation": "unknown",
+    "included": "Claims yearly fleet rotation; 200HP or 300HP Mercury; captains available",
+    "season_hours": "unknown",
+    "how_to_book": "Phone (573) 262-8464",
+    "operating_status": "Operating (official site live; GDG 2026 p.106 advertiser)",
+    "area_of_lake": "unknown on homepage",
+    "verification_status": "updated",
+    "verification_note": "Site live with (573) 262-8464; no address, hours, rates or arm published. Location fields held the literal string \"unknown\"; reset to null per schema. Fleet note (yearly rotation, 200HP/300HP Mercury, captains available) re-matched."
+  },
+  {
+    "id": "paradise-marina-watersports",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Paradise Marina & Watersports",
+    "source_url": "https://www.paradisemarinaandwatersports.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "1100 Bagnell Dam Boulevard",
+      "town": "Lake Ozark",
+      "detail": "Bagnell Dam Blvd / Dam Strip area; rentals not permitted beyond 15 MM (near the toll bridge) — travel limit, not the marina MM; marina MM not published on official pages"
+    },
+    "address": "1100 Bagnell Dam Boulevard, Lake Ozark, MO 65049",
+    "phone": "(573) 745-0700",
+    "website": "https://www.paradisemarinaandwatersports.com/",
+    "email": null,
+    "hours": "Open May–September (official contact/boats footer)",
+    "price_range": null,
+    "status": "Operating (official site with online booking and published rates)",
+    "bookability": "Online booking; multi-day/captain by phone",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "jet ski/PWC",
+      "other"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.paradisemarinaandwatersports.com/",
+      "https://www.paradisemarinaandwatersports.com/boats/",
+      "https://www.paradisemarinaandwatersports.com/contact/"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "jet ski/PWC",
+      "other"
+    ],
+    "rates_summary": "26' Tritoon: 2hr $250; 4hr $400; 6hr $540; 8hr $680; captain $50/hr; aquamat/towables $50/day.",
+    "published_rates": true,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://www.paradisemarinaandwatersports.com/boats/",
+    "deposit": "$600 security deposit per boat",
+    "fuel_policy": "Gas not included; charged for fuel used",
+    "insurance_waiver": "unknown",
+    "age_license": "18+ with valid DL to drive; boaters license if born after Jan 1, 1984",
+    "cancellation": "Weekday 48h; weekend/holiday 7 days; call only",
+    "included": "Boat safety orientation ~20 min; life jackets implied; parasail/kayak/SUP also offered",
+    "season_hours": "Open May–September (official contact/boats footer)",
+    "how_to_book": "Online booking; multi-day/captain by phone",
+    "operating_status": "Operating (official site with online booking and published rates)",
+    "area_of_lake": "Bagnell Dam Blvd / Dam Strip area",
+    "verification_status": "updated",
+    "verification_note": "Mile marker corrected: the official boats page says rentals \"are not permitted beyond the 15 mm (near the toll bridge)\", a travel limit, not the marina’s location, so the record’s mile_marker 15 is removed (the marina’s own MM is not published; the Marinas record lists 0/1 as conflicting). Address 1100 Bagnell Dam Blvd, hours (open May–September), 26’ tritoon rates ($250/$400/$540/$680), $600 deposit, captain $50/hr and cancellation re-matched. New: 30-minute boat rides $40 per person (may not run in peak season)."
+  },
+  {
+    "id": "parrot-tiki",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Parrot Tiki / Aqua Tiki",
+    "source_url": "https://theaquatiki.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "18",
+      "arm": null,
+      "road": "Partner docks 3/7/12/18 MM (BomBay)",
+      "town": "Lake Ozark / BomBay partner docks",
+      "detail": "3 / 7 / 12 / 18 MM partner docks"
+    },
+    "address": "Partner docks 3/7/12/18 MM (BomBay)",
+    "phone": "(573) 746-8616",
+    "website": "https://theaquatiki.com/",
+    "email": null,
+    "hours": "7 days 11:00am–12:00am (Parrot Tiki)",
+    "price_range": null,
+    "status": "Operating",
+    "bookability": "Call (573) 746-8616",
+    "tags": [
+      "tiki",
+      "party boat"
+    ],
+    "notes": "Same reservation phone on Parrot Tiki and BomBay Aqua Tiki pages — one product family until clarified",
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://theaquatiki.com/",
+      "https://www.bombayboatrental.com/aqua-tiki-charter.html"
+    ],
+    "craft_types": "tiki; party boat",
+    "published_rates": false,
+    "age_license": "Captain-driven; alcohol included",
+    "included": "Bathroom, alcohol, fuel, captain, mate, bartender",
+    "capacity": "30 (BomBay); 12 min private (Parrot Tiki)",
+    "season_hours": "7 days 11:00am–12:00am (Parrot Tiki)",
+    "how_to_book": "Call (573) 746-8616",
+    "operating_status": "Operating",
+    "verification_status": "confirmed",
+    "verification_note": "theaquatiki.com hours (11am–12am), (573) 746-8616 and BomBay’s Aqua Tiki page (30 passengers, captain + mate, full bar, 4/6/8-hour charters, daily sunset cruises sold by phone) re-matched. Dock MMs per BomBay: Village Marina 3 MM, Lodge of Four Seasons 12 MM."
+  },
+  {
+    "id": "pirates-point",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Pirate's Point Marina & Gas Dock",
+    "source_url": "https://piratespoint.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "35",
+      "arm": "Osage Arm",
+      "road": "64 Water Ct",
+      "town": "Sunrise Beach",
+      "detail": "35 MM Osage Arm; 35 MM"
+    },
+    "address": "64 Water Ct, Sunrise Beach, MO 65079",
+    "phone": "(573) 374-1260",
+    "website": "https://piratespoint.com/",
+    "email": null,
+    "hours": "Memorial–Labor Day 8 am–8 pm daily; Spring/Fall 9 am–5 pm weather permitting; off-season by phone",
+    "price_range": null,
+    "status": "Operating (official site live; accepting reservations for Lowe tritoons)",
+    "bookability": "Phone (573) 374-1260; online form; meet at Red Office Trailer",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "ski/wake",
+      "jet ski/PWC",
+      "other"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://piratespoint.com/",
+      "https://piratespoint.com/rental-boats-waverunners/",
+      "https://piratespoint.com/rental-price-list/",
+      "https://piratespoint.com/wp-content/uploads/2025/05/Rental-Price-List-Price-Sheet.pdf"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "ski/wake",
+      "jet ski/PWC",
+      "other"
+    ],
+    "rates_summary": "Tritoon 12 (27'/200hp): 4hr $600 / 8hr $750 / overnight $850; Tritoon 10: 4hr $450 / 8hr $600; Speedboat 10: 4hr $600 / 8hr $750; PWC: 2hr $150 / 4hr $300 / 8hr $450. Deposit $500. Off-season Oct–Apr 10% off.",
+    "published_rates": true,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://piratespoint.com/wp-content/uploads/2025/05/Rental-Price-List-Price-Sheet.pdf",
+    "deposit": "$500 on boats/PWC; $200 on towables/non-motorized (PDF)",
+    "fuel_policy": "unknown",
+    "insurance_waiver": "Electronic waivers",
+    "age_license": "Must be 18 with valid US DL; boaters certification if born after Jan 1, 1984 (includes PWC)",
+    "cancellation": "unknown",
+    "included": "Life jackets for all incl. small children, fire extinguisher, throwable, anchor, buoys, ropes, paddle; tubes/skis/mats/kayaks/paddle boards/knee boards/wakeboards available",
+    "season_hours": "Memorial–Labor Day 8 am–8 pm daily; Spring/Fall 9 am–5 pm weather permitting; off-season by phone",
+    "how_to_book": "Phone (573) 374-1260; online form; meet at Red Office Trailer",
+    "operating_status": "Operating (official site live; accepting reservations for Lowe tritoons)",
+    "area_of_lake": "35 MM Osage Arm",
+    "verification_status": "confirmed",
+    "verification_note": "The official price-list PDF linked from the live site (Rental-Price-List-Price-Sheet.pdf) re-matched every record rate and the $500 deposit; hours (Memorial–Labor Day 8–8, 9–5 otherwise, off-season by phone), 35 MM Osage Arm / Hurricane Deck Bridge and the 18+ rule re-matched. The price-list web page itself is image-only."
+  },
+  {
+    "id": "playin-hooky",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Playin Hooky Water Taxi & Charters LLC",
+    "source_url": "https://playinhookyatthelake.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "14",
+      "arm": "Gravois Arm",
+      "road": null,
+      "town": "Lake of the Ozarks (Main Channel)",
+      "detail": "Bagnell Dam to 14 MM & Gravois Arm (water taxi page)"
+    },
+    "address": null,
+    "phone": "(573) 434-2627",
+    "website": "https://playinhookyatthelake.com/",
+    "email": "PlayinHookyAtTheLake@yahoo.com",
+    "hours": "May 1–Oct 1, 7 days, 10:00am–1:30am",
+    "price_range": "$15/person + $15/mile for the group; $500/hr, 4hr min, fuel included; $675/hr, 4hr min, fuel included; $900/hr, 4hr min, fuel included; $15/mile pickup/drop-off; +$50/hr holiday weekends",
+    "status": "Operating (seasonal)",
+    "bookability": "Phone/email/site",
+    "tags": [
+      "water taxi",
+      "party boat"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://playinhookyatthelake.com/",
+      "https://playinhookyatthelake.com/water-taxi-charters/"
+    ],
+    "craft_types": "water taxi; party boat",
+    "rates_summary": "Water taxi (36 passengers): $15.00 per person + $15.00 per mile for the group. Charters (4-hour minimum, fuel included): 36 passengers $525/hr; 49 passengers $725/hr; 43 passengers $925/hr; $15.00 per mile deadhead for pickup/drop-off; additional $50/hr on holiday weekends.",
+    "published_rates": true,
+    "age_license": "Captain-driven; under-7 PFD required",
+    "cancellation": "No refunds for taxis or charters cancelled within 30 days of departure",
+    "included": "USCG captains; fuel on charters; PFDs; safety orientation",
+    "capacity": "36 taxi; charter vessels 36/49/43",
+    "season_hours": "May 1–Oct 1, 7 days, 10:00am–1:30am",
+    "how_to_book": "Phone/email/site",
+    "operating_status": "Operating (seasonal)",
+    "rates_as_of": "2026-12-15",
+    "rates_source": "https://playinhookyatthelake.com/water-taxi-charters/",
+    "deposit": "50% deposit at booking; full payment before departure",
+    "verification_status": "updated",
+    "verification_note": "Charter rates changed on the official page (page timestamp Dec 4, 2026): 36-passenger $525/hr, 49-passenger $725/hr, 43-passenger $925/hr, 4-hour minimum, fuel included (record had $500/$675/$900). Water taxi $15/person + $15/mile, $15/mile deadhead, +$50/hr holiday weekends and May 1–Oct 1 10am–1:30am hours re-matched. The 4% card fee and under-7 PFD wording from the old record were not re-seen."
+  },
+  {
+    "id": "port-of-indecision-marina",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Port of Indecision Marina (Margaritaville Lake Resort)",
+    "source_url": "https://www.margaritavilleresortlakeoftheozarks.com/play/marina",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "494 Tan Tar A Drive",
+      "town": "Osage Beach",
+      "detail": "Tan-Tar-A / Margaritaville resort marina (historical Tan-Tar-A); unknown (resort near ~26 MM area commonly cited; official marina page does not publish MM)"
+    },
+    "address": "494 Tan Tar A Drive, Osage Beach, MO 65065",
+    "phone": "(573) 348-8421 (call the marina for boat rentals); marina phone also shown as (573) 348-3131; resort reservations 1-800-826-8272",
+    "website": "https://www.margaritavilleresortlakeoftheozarks.com/play/marina",
+    "email": null,
+    "hours": "Seasonal: closed now, reopening Spring 2027; daily hours not published on marina page",
+    "price_range": null,
+    "status": "Closed for the season; reopens Spring 2027 (marina page notice, Dec 15, 2026)",
+    "bookability": "Marina phone 573-348-8421",
+    "tags": [
+      "pontoon",
+      "jet ski/PWC",
+      "other"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.margaritavilleresortlakeoftheozarks.com/play/marina"
+    ],
+    "craft_types": [
+      "pontoon",
+      "jet ski/PWC",
+      "other"
+    ],
+    "rates_summary": "24' pontoon $100/hr, $350/4hr, $650/8hr + gas; WaveRunner $90/hr + gas; paddleboat $15/half hr; accessories $15/hr.",
+    "published_rates": true,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://www.margaritavilleresortlakeoftheozarks.com/play/marina",
+    "deposit": "Deposits required (amount unknown)",
+    "fuel_policy": "Plus gas consumed",
+    "insurance_waiver": "unknown",
+    "age_license": "Operators 21+ with valid DL; boating safety cert if born after Jan 1, 1984",
+    "cancellation": "unknown",
+    "included": "Life jackets / safety equipment provided",
+    "season_hours": "Seasonal: closed now, reopening Spring 2027; daily hours not published on marina page",
+    "how_to_book": "Marina phone 573-348-8421",
+    "operating_status": "Closed for the season; reopens Spring 2027 (marina page notice, Dec 15, 2026)",
+    "area_of_lake": "Tan-Tar-A / Margaritaville resort marina (historical Tan-Tar-A)",
+    "verification_status": "updated",
+    "verification_note": "Official marina page: \"See you next boating season ... reopen in Spring 2027\" (closed for the season). 24’ pontoon $100/hr, $350/4hr, $650/8hr plus gas, 10-passenger max and marina line (573) 348-8421 re-matched; the marina phone is also printed as 573-348-3131 (resort main). The WaveRunner $90/hr line was not in the page text fetched. Boats vs Marinas: used the resort marina page (margaritavilleresortlakeoftheozarks.com/play/marina); daily hours not published."
+  },
+  {
+    "id": "quickys-boat-rentals",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Quicky's Boat Rentals & Gas Dock",
+    "source_url": "https://www.quickysboatrentals.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": null,
+      "arm": null,
+      "road": "4430 Sunset Dr.",
+      "town": "Osage Beach",
+      "detail": "Osage Beach quiet cove (exact MM unknown on official page); unknown"
+    },
+    "address": "4430 Sunset Dr., Osage Beach, MO 65065",
+    "phone": "(573) 552-8151",
+    "website": "https://www.quickysboatrentals.com/",
+    "email": null,
+    "hours": "Mon–Sun 8:00 am – 6:00 pm",
+    "price_range": null,
+    "status": "Closed for the season (homepage banner, Dec 15, 2026)",
+    "bookability": "Phone; same-day often available",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "jet ski/PWC",
+      "other"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.quickysboatrentals.com/boat-rentals",
+      "https://www.quickysboatrentals.com/"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "jet ski/PWC",
+      "other"
+    ],
+    "rates_summary": "27' Tritoon $650/day ($600 multi-day); 29' Envision open bow $725/day ($700 multi-day).",
+    "published_rates": true,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://www.quickysboatrentals.com/boat-rentals",
+    "deposit": "$650 credit card hold",
+    "fuel_policy": "Full tank out; renter fills on return",
+    "insurance_waiver": "unknown",
+    "age_license": "Boater’s certification if born after Jan 1, 1984",
+    "cancellation": "Single-day ≥48h: only 8.5% processing; multi-day ≥5 days: only 8.5%; late cancel loses full payment",
+    "included": "Captains available upon request; water toys offered",
+    "season_hours": "Mon–Sun 8:00 am – 6:00 pm",
+    "how_to_book": "Phone; same-day often available",
+    "operating_status": "Closed for the season (homepage banner, Dec 15, 2026); business hours Mon–Sun 8:00 am–6:00 pm",
+    "area_of_lake": "Osage Beach quiet cove (exact MM unknown on official page)",
+    "verification_status": "updated",
+    "verification_note": "Homepage banner: \"Closed For The Season!\" (seasonal). Rates ($650/day 27’ tritoon, $600 multi-day; $725/$700 29’ Envision), $650 hold, cancellation (8.5% fee at 48h/5 days), hours Mon–Sun 8–6, address and phone re-matched."
+  },
+  {
+    "id": "scooters-rental",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Scooters Rental",
+    "source_url": "https://scooters-rental.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "4",
+      "arm": null,
+      "road": "67-R Cherokee Court",
+      "town": "Lake Ozark",
+      "detail": "Mile Marker 4 off Horseshoe Bend (lakeside of historic Duck restaurant); 4 MM"
+    },
+    "address": "67-R Cherokee Court, Lake Ozark, MO 65049",
+    "phone": "(573) 552-8996",
+    "website": "https://scooters-rental.com/",
+    "email": null,
+    "hours": "unknown (book online; gas dock/c-store advertised)",
+    "price_range": null,
+    "status": "Operating (official site live; published rates; Horseshoe Bend MM4)",
+    "bookability": "Online booking on scooters-rental.com; phone (573) 552-8996",
+    "tags": [
+      "tritoon",
+      "jet ski/PWC",
+      "pontoon",
+      "other"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://scooters-rental.com/",
+      "https://scooters-rental.com/activities/waverunner-rentals/",
+      "https://scooters-rental.com/activities/bennington-tritoon-rental/",
+      "https://scooters-rental.com/activities/flagship-tritoon-rental/",
+      "https://scooters-rental.com/sea-doo-switch/",
+      "https://scooters-rental.com/crest-classic-250-slrc/"
+    ],
+    "craft_types": [
+      "tritoon",
+      "jet ski/PWC",
+      "pontoon",
+      "other"
+    ],
+    "rates_summary": "WR: 1hr $120 / 2hr $200 / 4hr $325 / 8hr $590. Bennington Tritoon: 4hr $450 / 8hr $730. Flagship 27' 350HP: 4hr $480 / 8hr $800. Sea-Doo Switch: 4hr $400 / 8hr $600. Crest Classic 250: 4hr $440 / 8hr $690 (+ multi-day ladders).",
+    "published_rates": true,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://scooters-rental.com/activities/waverunner-rentals/",
+    "deposit": "Credit card hold for deposit and rental fee required (dollar amount not stated on activity pages)",
+    "fuel_policy": "Gas dock on site; rental fuel policy details not fully published on activity pages",
+    "insurance_waiver": "Missouri waiver link on homepage; electronic waivers implied",
+    "age_license": "18+ to rent; DL/ID matching credit card; 18+ to drive PWC; children passengers PWC min 44\" height; boater cert if born after Jan 1, 1984 (Missouri law; site notes Scooters does not require but fine risk)",
+    "cancellation": "Cancellations must occur within 72 hours of rental start (page wording); cancelled within 48 hours of scheduled reservation is 100% non-refundable",
+    "included": "Life jackets / safety training noted; tubes & safety gear with Bennington; Switch lists safety training, life jackets, GPS",
+    "season_hours": "unknown (book online; gas dock/c-store advertised)",
+    "how_to_book": "Online booking on scooters-rental.com; phone (573) 552-8996",
+    "operating_status": "Operating (official site live; published rates; Horseshoe Bend MM4)",
+    "area_of_lake": "Mile Marker 4 off Horseshoe Bend (lakeside of historic Duck restaurant)",
+    "verification_status": "confirmed",
+    "verification_note": "From-prices (WaveRunner from $120, tritoons from $450/$480, Sea-Doo Switch and Crest pages), MM 4 off Horseshoe Bend, 18+/21+ age lines, 44-inch child rule and 72h/48h cancellation wording re-matched; 13-person cap on the Flagship page. Credit-card hold amount still not published."
+  },
+  {
+    "id": "soul-waters",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Soul Waters LLC",
+    "source_url": "https://soulwatersllc.fun/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "32",
+      "arm": null,
+      "road": "MO 65020",
+      "town": "Camdenton",
+      "detail": "32 MM HQ"
+    },
+    "address": "2399 Twin Rivers Point, Camdenton, MO 65020",
+    "phone": "(816) 589-5792; (573) 280-8870",
+    "website": "https://soulwatersllc.fun/",
+    "email": "SoulWatersLLC@gmail.com",
+    "hours": "Peak Jun–Aug 10am–close; shoulder by arrangement",
+    "price_range": "$100 call-out + $10/mile; $125/hr + $5/mile fuel; $115/hr + $5/mile fuel; $200 flat; $175 flat",
+    "status": "Operating",
+    "bookability": "Phone/email",
+    "tags": [
+      "water taxi",
+      "party boat"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://soulwatersllc.fun/"
+    ],
+    "craft_types": "water taxi; party boat",
+    "rates_summary": "$100 call-out + $10/mile; $125/hr + $5/mile fuel; $115/hr + $5/mile fuel; $200 flat; $175 flat",
+    "published_rates": true,
+    "age_license": "Captain-driven",
+    "included": "Charter includes tubing or lily pad; Bluetooth",
+    "capacity": "6",
+    "season_hours": "Peak Jun–Aug 10am–close; shoulder by arrangement",
+    "how_to_book": "Phone/email",
+    "operating_status": "Operating",
+    "verification_status": "confirmed",
+    "verification_note": "Rates ($100 call-out + $10/mile; $125/hr Fri–Sun and $115/hr Mon–Thu + $5/mile fuel; $200/$175 flat 1-hour), 6-guest capacity, base at 32 MM (Camdenton), Jun–Aug 10am–close hours re-matched. Street address not published."
+  },
+  {
+    "id": "station-46-marina",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Station 46 Marina",
+    "source_url": "https://www.station46marina.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "46.5",
+      "arm": null,
+      "road": "1719 Cup Tree Rd",
+      "town": "Gravois Mills",
+      "detail": "Homepage: located at 46.5 mm; boat ramp 6 miles off Hwy 135 on Cup Tree Rd"
+    },
+    "address": "1719 Cup Tree Rd, Gravois Mills, MO 65037",
+    "phone": "(573) 895-6001 (marina); (573) 895-6005 (vacation rentals)",
+    "website": "https://www.station46marina.com/",
+    "email": null,
+    "hours": "Marina store & fuel: Sat 10–4, Sun 10–2, Mon–Fri closed; open year round (homepage, Dec 15, 2026)",
+    "price_range": null,
+    "status": "Operating (official marina site with rental sections and hours)",
+    "bookability": "Call marina",
+    "tags": [
+      "pontoon",
+      "jet ski/PWC"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.station46marina.com/services",
+      "https://www.station46marina.com/"
+    ],
+    "craft_types": [
+      "pontoon",
+      "jet ski/PWC"
+    ],
+    "rates_summary": "Wave Runner and Pontoon rental sections exist; dollar rates not on services page. Aggregator GoWondo lists pontoon terms — not used as official rates.",
+    "published_rates": false,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://www.station46marina.com/services",
+    "deposit": "unknown",
+    "fuel_policy": "Fuel dock advertised",
+    "insurance_waiver": "unknown",
+    "age_license": "unknown",
+    "cancellation": "unknown",
+    "included": "unknown",
+    "season_hours": "Marina store & fuel: Sat 10–4, Sun 10–2, Mon–Fri closed; open year round (homepage, Dec 15, 2026)",
+    "how_to_book": "Call marina",
+    "operating_status": "Operating (official marina site with rental sections and hours)",
+    "area_of_lake": "46 MM / 46.5 MM area (site markup)",
+    "verification_status": "updated",
+    "verification_note": "Hours corrected from the official homepage: marina store and fuel Sat 10–4, Sun 10–2, Mon–Fri closed, open year round (record had Fri–Sun 8–8, Mon 8–5). Homepage gives 46.5 MM; pontoon and SeaDoo rentals and daily slips listed; no rental dollar rates. Phones 573-895-6001 (marina) and 573-895-6005 (vacation rentals) re-matched."
+  },
+  {
+    "id": "surdyke-boat-rentals",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Surdyke Boat Rentals",
+    "source_url": "https://www.surdykeboatrental.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "26 MM and 20 MM (phones labeled)",
+      "arm": null,
+      "road": "5395 Spruce Lane",
+      "town": "Osage Beach",
+      "detail": "Surdyke Yamaha ~26 MM; Port 20 ~20 MM"
+    },
+    "address": "5395 Spruce Lane, Osage Beach, MO 65065 (Yamaha location listed on rate page)",
+    "phone": "(573) 348-9283 (Yamaha/26 MM); (573) 348-3178 (Port 20 / 20 MM)",
+    "website": "https://www.surdykeboatrental.com/",
+    "email": null,
+    "hours": "Tue–Sat 9:00 AM–6:00 PM during summer (homepage); also open select holiday dates listed",
+    "price_range": null,
+    "status": "Operating (official site; Best of the Lake 2022–2023 claim; rate page live)",
+    "bookability": "Online / phone",
+    "tags": [
+      "pontoon",
+      "ski/wake",
+      "jet ski/PWC"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://www.surdykeboatrental.com/",
+      "https://www.surdykeboatrental.com/rental-prices"
+    ],
+    "craft_types": [
+      "pontoon",
+      "ski/wake",
+      "jet ski/PWC"
+    ],
+    "rates_summary": "WR $80–$500; sport boats $130–$1000; 175HP pontoon $120–$800; tube $50/day.",
+    "published_rates": true,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://www.surdykeboatrental.com/rental-prices",
+    "deposit": "unknown",
+    "fuel_policy": "unknown",
+    "insurance_waiver": "unknown",
+    "age_license": "unknown",
+    "cancellation": "unknown",
+    "included": "Lily pad with pontoons; life jackets on WR; tube add-on $50/day",
+    "season_hours": "Tue–Sat 9:00 AM–6:00 PM during summer (homepage); also open select holiday dates listed",
+    "how_to_book": "Online / phone",
+    "operating_status": "Operating (official site; Best of the Lake 2022–2023 claim; rate page live)",
+    "area_of_lake": "Surdyke Yamaha ~26 MM; Port 20 ~20 MM",
+    "verification_status": "confirmed",
+    "verification_note": "Rate page (7 of 7 record price points matched), Tue–Sat 9–6 summer hours, and the 26 MM (Yamaha) and 20 MM (Port 20) phone labels re-matched."
+  },
+  {
+    "id": "the-getaway",
+    "category": "boats",
+    "record_type": "service",
+    "name": "The Getaway Watercraft Rentals",
+    "source_url": "https://getawayatthelake.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "17.5",
+      "arm": null,
+      "road": "1192 Lakeshore Drive",
+      "town": "Osage Beach",
+      "detail": "17.5 MM; near Party Cove; 17.5 MM"
+    },
+    "address": "1192 Lakeshore Drive, Osage Beach, MO 65065",
+    "phone": "(573) 348-6677",
+    "website": "https://getawayatthelake.com/",
+    "email": null,
+    "hours": "No driving 7pm–7am (insurance); other public hours unknown",
+    "price_range": null,
+    "status": "Operating (official site live; online book CTA)",
+    "bookability": "Online via rentals.getawayatthelake.com; phone (573) 348-6677",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "jet ski/PWC",
+      "deck",
+      "ski/wake"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://getawayatthelake.com/",
+      "https://getawayatthelake.com/pontoon-boat-rental-lake-ozarks.asp",
+      "https://www.getawayatthelake.com/jet-ski-rental-lake-of-the-ozarks.asp",
+      "https://rentals.getawayatthelake.com/"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "jet ski/PWC",
+      "deck",
+      "ski/wake"
+    ],
+    "rates_summary": "Portal-only craft $ (Storable at rentals.getawayatthelake.com — select dates for real-time pricing). FAQ unlocks deposit $250/$500, tubes $40/$25, pet $25. Gas not included.",
+    "published_rates": false,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://rentals.getawayatthelake.com/",
+    "deposit": "$250 per piece of equipment; $500 credit-card deposit on brand-new waverunners (FAQ)",
+    "fuel_policy": "Gas not included in rental price",
+    "insurance_waiver": "unknown",
+    "age_license": "18+ to rent jet ski; 21+ to rent a boat; valid DL + credit card in renter name; boaters certification if born after Jan 1, 1984",
+    "cancellation": ">7 days: refund minus $10 (call only). <7 days: FAQ Q8 says full payment charged; page footer says forfeit deposit — CONFLICT unresolved. No-call/no-show full rate.",
+    "included": "Life jackets and USCG-required safety equipment included; tubes rent $40/day or $25/half day; pets $25 fee",
+    "season_hours": "No driving 7pm–7am (insurance); other public hours unknown",
+    "how_to_book": "Online via rentals.getawayatthelake.com; phone (573) 348-6677",
+    "operating_status": "Operating (official site live; online book CTA)",
+    "area_of_lake": "17.5 MM; near Party Cove",
+    "verification_status": "confirmed",
+    "verification_note": "1192 Lakeshore Dr, (573) 348-6677, 18+ jet ski / 21+ boat, $250 per piece ($500 new WaveRunners) deposit, tubes $40/$25, pets $25 and the 7pm–7am no-driving rule re-matched. Cancellation wording still differs between pages (unchanged). Craft prices are portal-only (rentals.getawayatthelake.com)."
+  },
+  {
+    "id": "tropic-island",
+    "category": "boats",
+    "record_type": "service",
+    "name": "Tropic Island Cruises",
+    "source_url": "https://tropicislandcruises.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "26",
+      "arm": null,
+      "road": "494 Tan Tara Estate Drive",
+      "town": "Osage Beach",
+      "detail": "~26 MM (FunLake)"
+    },
+    "address": "494 Tan Tara Estate Drive, Osage Beach, MO 65065",
+    "phone": "(573) 480-3212",
+    "website": "https://tropicislandcruises.com/",
+    "email": "celebrationcruisesjsh@gmail.com",
+    "hours": "1.5hr noon and sundowner; demand-based sailings",
+    "price_range": "$40 adult / $20 child; $55 adult / $35 child; $40 adult / $20 child; $65 adult / $45 child; email for pricing",
+    "status": "Operating",
+    "bookability": "Online advance; day-of phone",
+    "tags": [
+      "yacht cruise",
+      "private charter"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/catalog/water-taxi-party-boats.json"
+    ],
+    "sources": [
+      "https://tropicislandcruises.com/"
+    ],
+    "craft_types": "yacht cruise; private charter",
+    "rates_summary": "$40 adult / $20 child; $55 adult / $35 child; $40 adult / $20 child; $65 adult / $45 child; email for pricing",
+    "published_rates": true,
+    "age_license": "Captain-driven",
+    "cancellation": "Public non-refundable; operator cancel → full refund",
+    "included": "Captain/crew; climate salon; bar for purchase; restrooms; no outside F&B",
+    "capacity": "132",
+    "season_hours": "1.5hr noon and sundowner; demand-based sailings",
+    "how_to_book": "Online advance; day-of phone",
+    "operating_status": "Operating",
+    "rates_kids": "Child prices published: $20.00 (noon cruise, with $40 adult) and $35.00 (with $55 adult); $45 child with $65 adult per prior record",
+    "verification_status": "updated",
+    "verification_note": "Phone corrected: the official site lists +1 (573) 480-3212 (same number as Celebration Cruises; email celebrationcruisesjsh@gmail.com); the record’s (573) 348-0083 does not appear on the official page. Address (Margaritaville Resort, 494 Tan Tara Estate Dr), 75’ yacht up to 132 guests, and the $40/$20, $55/$35 cruise prices re-matched; all six record price points were found. Boats vs Play hours: noon cruise 12:00 board / 12:30 depart / 2:00 return per official page."
+  },
+  {
+    "id": "wfo-watersports",
+    "category": "boats",
+    "record_type": "service",
+    "name": "WFO Watersports",
+    "source_url": "https://wfowatersports.com/",
+    "last_checked": "2026-12-15",
+    "location": {
+      "mile_marker": "17.5",
+      "arm": null,
+      "road": "4415 Sky Harbor Drive",
+      "town": "Osage Beach",
+      "detail": "17.5 MM Backwater Jack's Cove; 17.5 MM"
+    },
+    "address": "4415 Sky Harbor Drive, Osage Beach, MO 65065",
+    "phone": "(573) 302-0744",
+    "website": "https://wfowatersports.com/",
+    "email": null,
+    "hours": "Not before 7 a.m.; must be docked a half hour before sunset (FAQ/insurance). Half/full-day rentals advertised.",
+    "price_range": null,
+    "status": "Operating (official site/FAQ live)",
+    "bookability": "Online Book Now; phone; email RentBoats@wfowatersports.com",
+    "tags": [
+      "pontoon",
+      "tritoon",
+      "deck",
+      "ski/wake",
+      "jet ski/PWC",
+      "other"
+    ],
+    "notes": null,
+    "source_files": [
+      "ozarks-boats/starter-catalog.json"
+    ],
+    "sources": [
+      "https://wfowatersports.com/",
+      "https://wfowatersports.com/boat-rentals/",
+      "https://wfowatersports.com/faqs/"
+    ],
+    "craft_types": [
+      "pontoon",
+      "tritoon",
+      "deck",
+      "ski/wake",
+      "jet ski/PWC",
+      "other"
+    ],
+    "rates_summary": "Portal/widget-only craft $ (Peek + BookingCentral / GoToWFO.com). Half/full-day; WR 2hr & 4hr options (FAQ). No static dollar table (reconfirmed firm-up).",
+    "published_rates": false,
+    "rates_as_of": "2026-09-05",
+    "rates_source": "https://wfowatersports.com/boat-rentals/",
+    "deposit": "$300 credit hold per boat; $500 per Yamaha WaveRunner",
+    "fuel_policy": "Full tank out; pay for fuel used; marina refills for renters",
+    "insurance_waiver": "No insurance coverage offered; lessee responsible",
+    "age_license": "18+ to rent/sign boat; 21+ to rent/sign WaveRunner; 18+ to drive boat or jet ski; boater safety if born on/after Jan 1, 1984",
+    "cancellation": ">7 days: full refund minus $20; <7 days: forfeit deposit; no-show full rate",
+    "included": "USCG life jackets and required safety equipment; cooler allowed; pet-friendly; Kids Zone amenities",
+    "season_hours": "Not before 7 a.m.; must be docked a half hour before sunset (FAQ/insurance). Half/full-day rentals advertised.",
+    "how_to_book": "Online Book Now; phone; email RentBoats@wfowatersports.com",
+    "operating_status": "Operating (official site/FAQ live)",
+    "area_of_lake": "17.5 MM Backwater Jack's Cove",
+    "verification_status": "confirmed",
+    "verification_note": "Address 4415 Sky Harbor Dr, (573) 302-0744 and 17.5 MM re-matched; craft rates are portal/widget-only so none recorded. Deposit, age and cancellation lines from the FAQ were not re-read this pass."
+  }
+]
